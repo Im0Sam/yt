@@ -18,6 +18,8 @@ The voice model and font are in the repo (`models/`, `engine/fonts/`). Nothing e
 ## 1. Count the votes (if the last posted episode has a `choice`)
 Samir's rule: **count the votes on every platform, add them up, and the option with the most votes wins.**
 Find the most recently posted episode in `log.json` → `episodes` that has `choice`. If it already has `vote.result`, skip.
+**Skip counting (and posting) if it was posted less than 20 h ago or before its `vote_count_on_or_after` date**: then the
+run only builds its two branches (step 3) so they are ready for the next run.
 1. Pull its comments from all three platforms with Windsor `get_data` (date range covering the post date, e.g. `last_7dT`):
    - YouTube: `connector "youtube"`, fields `comment_video_id, comment_id, comment_text, comment_author, comment_published_at`.
    - TikTok: `connector "tiktok_organic"`, fields `comment_video_id, comment_id, comment_text, comment_username, comment_parent_id`.
@@ -53,11 +55,13 @@ Account and channel ids are in `series/log.json` → `accounts`. Two connectors 
    - **YouTube (Buffer)**: channel `accounts.buffer.channels.youtube`, `text` = publish.description,
      `assets [{video:{url}}]`, `metadata.youtube {type "short", title: publish.title + " #Shorts" (100 characters or fewer),
      categoryId "1", madeForKids false, privacy "public", isAiGenerated false}`.
-   - **TikTok (Buffer)**: channel `accounts.buffer.channels.tiktok`, `text` = a TikTok caption (description's first lines +
-     the A/B question + "Fictional story, original characters." + publish.hashtags, 2200 characters or fewer),
-     `assets [{video:{url}}]`, `metadata.tiktok {title: publish.title}`.
+   - **TikTok (Buffer)**: channel `accounts.buffer.channels.tiktok`, `text` = a TikTok caption starting "A or B? 👇 Most votes
+     decides Episode n+1." + the hook + "A = ..., B = ..." + "Send this to the friend who would open it 👀" +
+     "Fictional story, original characters." + hashtags (BIBLE rule 13), 2200 characters or fewer),
+     `assets [{video:{url, metadata:{thumbnailOffset: <scare-face ms>}}}]`, `metadata.tiktok {title: publish.title}`.
    - **Instagram (Windsor)**: `connector "instagram"`, `action "create_video_post"`, with params `video_url`, `caption`
-     (description + hashtags, 2200 characters or fewer) and `share_to_feed true`. Then `create_comment` with `media_id` and
+     ("A or B? 👇 ..." first line, then description + hashtags, 2200 characters or fewer), `share_to_feed true` and
+     `thumb_offset` = the scare-face time in ms. Then `create_comment` with `media_id` and
      `message` = publish.pinned_comment.
    - If Buffer fails for a platform, mark it `PENDING` (or, for TikTok only, send Samir the file with SendUserFile and a
      ready-to-paste caption, recording `tiktok: "MANUAL"`). Do not fall back to Windsor `upload_video` for YouTube: it was
@@ -76,7 +80,7 @@ store them in `log.json` → `analytics.<slug>` with the date. Headline numbers 
 if new data contradicts a rule, update the rule.
 
 ## 3. Build what tomorrow needs
-- **If the episode you just posted has a `choice`:** build **both branches** of the next episode: `<next>-a-<word>` for
+- **If the episode you just posted (or the most recent posted episode) has a `choice` and its two branches don't exist yet:** build **both branches** of the next episode: `<next>-a-<word>` for
   option A and `<next>-b-<word>` for option B, each with `branch_of: <posted slug>` and `branch: "A"/"B"` in log.json.
   Each branch opens on the consequence of its choice and has its own new rule, scare, clue and A/B choice.
   (Example: ns01 posted → build `ns02-a-...` and `ns02-b-...`; tomorrow the votes on ns01 pick one.)
@@ -88,7 +92,7 @@ For each episode to build:
 1. Write the brief for yourself: the rule, frame 1 (moving, loud), hook text (= the rule), recap line + badge
    ("EP n · YOU VOTED: A" when it follows a vote), beats, the jump scare, the clue, the A/B choice and the loop.
 2. Create `episodes/<slug>/`:
-   - `script.json`: copy the shape of `episodes/ns01-the-knock/script.json`: `duration` (30–38 s), `style`, `hook`,
+   - `script.json`: copy the shape of `episodes/ns01-the-knock/script.json`: `duration` (24–28 s, see BIBLE growth rules 9–13), `style`, `hook`,
      `lines` (narration `text`, on-screen `caption` in CAPS, `hl` highlight words, `anchor` seconds, optional `speed`
      0.9–1.35, and for the Visitor `voice "bm_lewis"`, `pitch -3`, `fx "whisper"`, `fill "#ff2b2b"`), `choice` (with
      `keywords` for A and B, e.g. A ["OPEN IT", "OPEN"], B ["DON'T OPEN", "DON'T"], and `tie_break`),

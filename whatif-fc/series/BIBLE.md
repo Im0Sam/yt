@@ -81,6 +81,24 @@ first 5 seconds; viewers who reach 8 s stay.**
    `video_view_retention_*`; YouTube views/likes/comments from Buffer `get_post includeMetrics`) and record them in
    `log.json` → `analytics`. Track **comments (votes) and shares per 1k views** as the headline numbers for this lane.
 
+## Growth rules (2026-11-29 analysis, Samir: "more views") — these override the formula above where they differ
+Data: TikTok stalls at 620–760 views every time (first test batch, ~100% For You, 80–95% Sweden) because likes ~1%,
+comments/shares/follows ~0. YouTube is biggest (1.2–1.8k per Short, 97% Shorts feed, US-led worldwide). Only 9–17% of
+viewers reach 25 s, but every episode spent its last 8–9 s on the question card, so almost nobody saw the call to act.
+9. **Length 24–28 s** (was 30–38). Cut setup lines; the vote card is **4–5 s max** and starts by ~21 s.
+10. **Ask for the vote at the scare, not after it:** at the jump scare put a top caption "A OR B? COMMENT NOW" so the
+    ~20% still watching see it at peak emotion; repeat it on the vote card.
+11. **3-second hold target ≥ 60% on TikTok.** Frame 1 shows a face, figure or something moving toward camera, plus the
+    rule as text. Never a prop/object (ep004's pen-on-contract: 36% at 3 s, 7.2 s avg watch; ep003's best hook: 61%).
+12. **Make it sendable:** caption line "Send this to the friend who would open it 👀" (shares), and the pinned comment
+    teases the next episode ("Ep 2 drops tomorrow. Follow so you don't miss what's behind the door.") (follows).
+13. **Metadata:** YouTube title keyword-first ("Never Open the Door After 3 AM | Night Shift Rules Ep n #Shorts");
+    TikTok/IG captions start with "A or B? 👇" then the hook; hashtags `#horror #scary #creepy #scarystories #horrortok`
+    on TikTok (`#horrorstories` instead of `#horrortok` on IG). Cover frame = the scare face (`thumbnailOffset` /
+    `thumb_offset` in ms) on TikTok and Instagram.
+14. **Track it:** every run records TikTok retention at 1/3/5/8 s and comments + shares per 1k views per platform.
+    If a rule here stops paying off, change it and note why.
+
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,
   or famous horror IP (no Slender-type, SCP, Backrooms or movie-monster lookalikes).

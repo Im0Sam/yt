@@ -1,6 +1,6 @@
 """Procedural sound bed from script.json['sound'] + ducked narration -> build/sound.wav (48k stereo).
 Event types: hit, thump, whoosh, whistle, splash, footsteps, heartbeat (ep001), and for horror:
-sting (jump scare), knock (n knocks), creak, static, riser. Continuous beds: rain, crowd, drone, buzz (fluorescent hum).
+sting (jump scare), knock (n knocks), creak, static, riser, ring (desk phone). Continuous beds: rain, crowd, drone, buzz (fluorescent hum).
 Usage: python3 tools/sound.py episodes/epXXX-slug"""
 import json, sys, pathlib
 import numpy as np, soundfile as sf
@@ -153,6 +153,13 @@ for e in snd.get('events', []):
         add(static(e.get('dur', 0.5)), st, g, pan)
     elif ty == 'riser':
         add(riser(e.get('dur', 2.0)), st, g, pan)
+    elif ty == 'ring':   # old desk phone: two-tone bell bursts (2 s on, 'gap' off)
+        k = 0
+        while k < int(e.get('n', 2)):
+            tt = np.arange(int(e.get('on', 1.4) * SR)) / SR
+            bell = (np.sin(2 * np.pi * 440 * tt) + np.sin(2 * np.pi * 480 * tt)) * (np.sin(2 * np.pi * 20 * tt) > 0)
+            add(bp(bell, 300, 4000) * np.minimum(1, tt * 60) * 0.5, st + k * (e.get('on', 1.4) + e.get('gap', 0.6)), g, pan)
+            k += 1
     elif ty == 'heartbeat':
         tb, per = st, float(e.get('period', 0.9))
         while tb < float(e['until']):

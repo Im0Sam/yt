@@ -34,6 +34,11 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
 - **The Rules note** (`RULES` in ns01's episode.py): 1. Never open the office door after 3 a.m. 2. Room 9 is empty; if its
   light is on, don't look. 3. If someone says your name, don't answer. Signed "- HALE". **P.S. I always have my key.**
   Later episodes can reveal more rules (a torn-off bottom half of the note, rules scratched into a wall, etc).
+- **Hale's key ring:** a brass ring with 12 keys, each with a paper tag (1-12). Key 9 is missing; only its tag is left
+  (ns02-a). `horror.key_ring` / `key_ring_gap`.
+- **Room 9:** right-hand door at z=15 in `corridor` (its number plate is drawn by `horror.room_door`). Inside (CAM 07):
+  bed, nightstand, lamp, a beige phone whose receiver can hang off the stand (`horror.room9_cam`). The office has a beige
+  desk phone with a green LCD caller display (`horror.desk_phone`) and a CRT security monitor (`horror.crt` + `offscreen`).
 - New characters get a one-line visual description here.
 
 ## Episode formula (horror + vote)
@@ -78,7 +83,7 @@ first 5 seconds; viewers who reach 8 s stay.**
 8. Re-check every run (Windsor `get_data`: instagram `media_views`, `media_reel_skip_rate`, `media_reel_avg_watch_time`,
    `media_comments_count`, `media_shares`, `media_saved`; tiktok_organic `video_views_count`,
    `video_average_time_watched`, `video_full_watched_rate`, `video_comments`, `video_shares`, `video_new_followers`,
-   `video_view_retention_*`; YouTube views/likes/comments from Buffer `get_post includeMetrics`) and record them in
+   `video_view_retention_second` + `video_view_retention_percentage` (one row per second; filter by `video_id`); YouTube views/likes/comments from Buffer `get_post includeMetrics`) and record them in
    `log.json` → `analytics`. Track **comments (votes) and shares per 1k views** as the headline numbers for this lane.
 
 ## Growth rules (2026-11-29 analysis, Samir: "more views") — these override the formula above where they differ
@@ -96,7 +101,11 @@ viewers reach 25 s, but every episode spent its last 8–9 s on the question car
     TikTok/IG captions start with "A or B? 👇" then the hook; hashtags `#horror #scary #creepy #scarystories #horrortok`
     on TikTok (`#horrorstories` instead of `#horrortok` on IG). Cover frame = the scare face (`thumbnailOffset` /
     `thumb_offset` in ms) on TikTok and Instagram.
-14. **Track it:** every run records TikTok retention at 1/3/5/8 s and comments + shares per 1k views per platform.
+14. **Data 2026-11-29 (ns01, first horror ep):** YouTube 5 comments on 1.1k views in 8 h (4.4/1k, all earlier eps 0-0.7):
+    the vote format works there. TikTok 3 s hold 39% (77% at 1 s, 52% at 2 s): the grey, small CCTV opener lost people.
+    From ns02: frame 1 is the Visitor's face, big and lit, with a hit at 0.3 s; a hard cut by 1.3 s. Vote card helper:
+    `horror.vote_card`; scare banner: `horror.ask_now`.
+15. **Track it:** every run records TikTok retention at 1/3/5/8 s and comments + shares per 1k views per platform.
     If a rule here stops paying off, change it and note why.
 
 ## Guardrails (hard rules)

@@ -1,0 +1,505 @@
+{
+ "id": "ns02-b",
+ "slug": "ns02-b-stayed",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns01-the-knock",
+ "branch": "B",
+ "title_internal": "Night Shift Rules 2B: The Call",
+ "duration": 26.0,
+ "voice": "am_michael",
+ "seed": 103,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 2 · YOU VOTED: B",
+  "badge_until": 3.2
+ },
+ "hook": {
+  "line1": "YOU DIDN'T",
+  "line2": "OPEN THE DOOR.",
+  "until": 1.4,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "You didn't open the door.",
+   "caption": "YOU DIDN'T OPEN THE DOOR.",
+   "hl": [
+    "DOOR."
+   ],
+   "anchor": 0.3,
+   "speed": 1.2
+  },
+  {
+   "text": "It walked away, into Room 9.",
+   "caption": "IT WALKED AWAY… INTO ROOM 9.",
+   "hl": [
+    "9."
+   ],
+   "anchor": 1.45,
+   "speed": 1.25
+  },
+  {
+   "text": "At 3:17, the desk phone rang.",
+   "caption": "3:17 A.M. THE DESK PHONE RANG.",
+   "hl": [
+    "RANG."
+   ],
+   "anchor": 3.5,
+   "speed": 1.25
+  },
+  {
+   "text": "The call was from Room 9.",
+   "caption": "THE CALL WAS FROM ROOM 9.",
+   "hl": [
+    "9."
+   ],
+   "anchor": 5.75,
+   "speed": 1.2
+  },
+  {
+   "text": "Rule two. Room 9 is empty.",
+   "caption": "RULE 2: ROOM 9 IS EMPTY.",
+   "hl": [
+    "EMPTY."
+   ],
+   "anchor": 7.7,
+   "speed": 1.2
+  },
+  {
+   "text": "It's Hale. Don't open that door.",
+   "caption": "\"IT'S HALE. DON'T OPEN THAT DOOR.\"",
+   "hl": [
+    "DOOR."
+   ],
+   "anchor": 9.95,
+   "speed": 1.0,
+   "voice": "bm_lewis",
+   "pitch": -3,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "But on Room 9's camera, nobody was holding the phone.",
+   "caption": "BUT ON ROOM 9'S CAMERA, NOBODY WAS HOLDING THE PHONE.",
+   "hl": [
+    "NOBODY"
+   ],
+   "anchor": 12.7,
+   "speed": 1.3
+  },
+  {
+   "text": "Then it said your name.",
+   "caption": "THEN IT SAID YOUR NAME.",
+   "hl": [
+    "NAME."
+   ],
+   "anchor": 15.45,
+   "speed": 1.15
+  },
+  {
+   "text": "Say it.",
+   "caption": "\"SAY IT.\"",
+   "hl": [
+    "IT."
+   ],
+   "anchor": 16.8,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "Rule three says don't answer. Do you?",
+   "caption": "RULE 3 SAYS DON'T ANSWER. DO YOU?",
+   "hl": [
+    "ANSWER."
+   ],
+   "anchor": 18.95,
+   "speed": 1.25
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode three.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 3.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 20.8,
+   "speed": 1.35
+  },
+  {
+   "text": "Watch where it went before you vote.",
+   "caption": "WATCH WHERE IT WENT BEFORE YOU VOTE.",
+   "hl": [
+    "WENT"
+   ],
+   "anchor": 23.85,
+   "speed": 1.25
+  }
+ ],
+ "choice": {
+  "question": "It said your name. Do you answer?",
+  "A": "ANSWER",
+  "B": "HANG UP",
+  "keywords": {
+   "A": [
+    "ANSWER",
+    "ANSWER IT",
+    "SAY IT",
+    "SAY MY NAME",
+    "TALK",
+    "REPLY",
+    "RESPOND"
+   ],
+   "B": [
+    "HANG UP",
+    "HANGUP",
+    "HANG",
+    "DON'T ANSWER",
+    "DONT ANSWER",
+    "DO NOT ANSWER",
+    "NOT ANSWER",
+    "DON'T",
+    "IGNORE",
+    "UNPLUG"
+   ]
+  },
+  "tie_break": "B"
+ },
+ "sound": {
+  "rain": 0.3,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    1.3,
+    0.3
+   ],
+   [
+    1.35,
+    0.5
+   ],
+   [
+    3.35,
+    0.5
+   ],
+   [
+    3.4,
+    0.15
+   ],
+   [
+    7.6,
+    0.15
+   ],
+   [
+    7.65,
+    0
+   ],
+   [
+    9.8,
+    0
+   ],
+   [
+    9.85,
+    0.15
+   ],
+   [
+    16.6,
+    0.15
+   ],
+   [
+    16.65,
+    0
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.3,
+    0.12
+   ],
+   [
+    4.2,
+    0.16
+   ],
+   [
+    9.8,
+    0.22
+   ],
+   [
+    12.6,
+    0.28
+   ],
+   [
+    15.4,
+    0.1
+   ],
+   [
+    16.7,
+    0.4
+   ],
+   [
+    18.9,
+    0.2
+   ],
+   [
+    26,
+    0.15
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.3,
+    41.2
+   ],
+   [
+    9.8,
+    41.2
+   ],
+   [
+    12.6,
+    43.7
+   ],
+   [
+    16.7,
+    46.2
+   ],
+   [
+    18.9,
+    41.2
+   ],
+   [
+    26,
+    41.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "static",
+    "t": 0.0,
+    "gain": 0.6,
+    "dur": 0.3
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.2
+   },
+   {
+    "type": "thump",
+    "t": 0.3,
+    "gain": 0.6,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "static",
+    "t": 1.3,
+    "gain": 0.45,
+    "dur": 0.25
+   },
+   {
+    "type": "footsteps",
+    "t": 1.4,
+    "n": 8,
+    "step": 0.2,
+    "gain": 0.25
+   },
+   {
+    "type": "creak",
+    "t": 2.6,
+    "gain": 0.35,
+    "dur": 0.8,
+    "f0": 150,
+    "f1": 230
+   },
+   {
+    "type": "thump",
+    "t": 3.4,
+    "gain": 0.4,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "thump",
+    "t": 3.72,
+    "gain": 0.25,
+    "dur": 0.12,
+    "f": 900
+   },
+   {
+    "type": "ring",
+    "t": 4.15,
+    "n": 2,
+    "on": 1.4,
+    "gap": 0.6,
+    "gain": 0.6
+   },
+   {
+    "type": "thump",
+    "t": 5.6,
+    "gain": 0.3,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "whoosh",
+    "t": 7.5,
+    "gain": 0.25,
+    "dur": 0.4,
+    "lo": 2500,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 7.6,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "thump",
+    "t": 9.85,
+    "gain": 0.4,
+    "dur": 0.2,
+    "f": 300
+   },
+   {
+    "type": "riser",
+    "t": 10.0,
+    "gain": 0.2,
+    "dur": 2.4
+   },
+   {
+    "type": "static",
+    "t": 12.6,
+    "gain": 0.35,
+    "dur": 0.3
+   },
+   {
+    "type": "heartbeat",
+    "t": 12.8,
+    "until": 16.6,
+    "period": 0.95,
+    "gain": 0.35
+   },
+   {
+    "type": "static",
+    "t": 15.4,
+    "gain": 0.15,
+    "dur": 1.2
+   },
+   {
+    "type": "riser",
+    "t": 15.9,
+    "gain": 0.35,
+    "dur": 0.8
+   },
+   {
+    "type": "sting",
+    "t": 16.75,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "static",
+    "t": 16.75,
+    "gain": 0.7,
+    "dur": 0.6
+   },
+   {
+    "type": "thump",
+    "t": 16.75,
+    "gain": 0.7,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "whoosh",
+    "t": 18.85,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 18.95,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 22.4,
+    "gain": 0.2,
+    "dur": 0.4
+   },
+   {
+    "type": "static",
+    "t": 23.8,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "static",
+    "t": 25.4,
+    "gain": 0.4,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "Never Answer the Phone From Room 9 | Night Shift Rules Ep 2",
+  "description": "You didn't open the door. It walked away, into Room 9. At 3:17 the desk phone rang. The call was from Room 9, and Room 9 is empty.\nNight Shift Rules, Episode 2. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nIt said your name. Do you answer? Comment A (answer) or B (hang up). Most votes decides Episode 3 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "room 9",
+   "3am"
+  ],
+  "hook": "You didn't open the door. At 3:17 the desk phone rang. The call was from Room 9, and Room 9 is empty.",
+  "cover_offset_ms": 17100,
+  "pinned_comment": "Watch the monitor at 0:02 👀 where did it go? Then vote: A = ANSWER, B = HANG UP. Most votes decides Episode 3. Follow so you don't miss who's on the line."
+ }
+}

@@ -199,7 +199,10 @@ def scare_face(c, cx, cy, sc, t, open_=1.0, tilt=-11):
     p.setShader(rad_shader(-40, -80, 560, [('#000000', 0.0), ('#000000', 0.25), ('#000000', 0.9)], [0, 0.45, 1]))
     c.drawPath(face, p)
     # hair: thin grey strands hanging over the forehead
-    c.drawOval(skia.Rect(-340, -560, 340, -300), paint('#77736b', 1, blur=8))
+    hair = skia.Path()   # thin grey hair plastered to the skull (was a soft blurred oval)
+    hair.moveTo(-300, -230); hair.quadTo(-330, -520, 0, -540); hair.quadTo(330, -520, 300, -230)
+    hair.quadTo(150, -330, 0, -320); hair.quadTo(-150, -330, -300, -230); hair.close()
+    c.drawPath(hair, paint('#6b675f', 1, blur=3))
     r = rng_for(77)
     for k in range(26):
         x0 = -260 + k * 21 + r.random() * 10
@@ -372,3 +375,290 @@ def note(c, x, y, ang, sc, lines, a=1.0, tape=True):
             c.drawRect(skia.Rect(-70, -22, 70, 22), paint('#e8e2c0', 0.75 * a))
             c.restore()
     c.restore()
+
+
+# ================================================================ added for ns02 (vote card, keys, Room 9, phone, monitor)
+RULES_NOTE = [("NIGHT SHIFT RULES", 70, '#141414'),
+              ("1. NEVER OPEN THE OFFICE", 46, '#1b1b1b'), ("    DOOR AFTER 3 A.M.", 46, '#1b1b1b'),
+              ("2. ROOM 9 IS EMPTY. IF ITS", 46, '#1b1b1b'), ("    LIGHT IS ON, DON'T LOOK.", 46, '#1b1b1b'),
+              ("3. IF SOMEONE SAYS YOUR", 46, '#1b1b1b'), ("    NAME, DON'T ANSWER.", 46, '#1b1b1b'),
+              ("", 20, '#000000'),
+              ("- HALE", 52, '#1b1b1b'),
+              ("", 30, '#000000'),
+              ("P.S. I ALWAYS HAVE MY KEY.", 44, '#9a1a1a')]
+
+
+def rules_focus(c, t, lt, rule_rows=(3, 4), dur=2.0, seed=301):
+    """The rules note on the desk, flashlight settling on the given rows (indices into RULES_NOTE), others dimmed red."""
+    rows = [(txt, sz, ('#b01818' if i in rule_rows else colr)) for i, (txt, sz, colr) in enumerate(RULES_NOTE)]
+    c.save()
+    k = ease_out(seg(lt, 0, 0.5))
+    zoom(c, 1.7 - 0.25 * k + 0.03 * lt, 540, 820)
+    c.drawRect(FULL, paint('#17110d'))
+    r = rng_for(seed)
+    for i in range(40):
+        y = i * 52 + r.random() * 20
+        c.drawLine(-100, y, W + 100, y + r.random() * 30 - 15, paint('#22180f', 0.9, stroke=4))
+    note(c, 540, 900, -2.5, 1.12, rows)
+    c.restore()
+    # flashlight centred on the rule rows
+    ry = 900 - 330 * 1.12 + sum(sz * 1.05 + 6 for _, sz, _ in RULES_NOTE[:rule_rows[0]]) * 1.12
+    ry = 820 + (ry - 820) * (1.7 - 0.25 * k)
+    darkness(c, 520 + 15 * math.sin(t * 2), ry + 30, 420, dark=0.9)
+
+
+def zoom(c, z, cx, cy):
+    c.translate(cx, cy); c.scale(z, z); c.translate(-cx, -cy)
+
+
+def ask_now(c, t, lt, text='A OR B? COMMENT NOW'):
+    """Top banner shown at the jump scare (growth rule 10)."""
+    a = ease_out(seg(lt, 0.0, 0.15))
+    pulse = 1 + 0.06 * math.sin(t * 10)
+    f = skia.Font(FONT, 104)
+    w = f.measureText(text)
+    c.save()
+    c.translate(540, 245); c.scale(pulse * (0.8 + 0.2 * a), pulse * (0.8 + 0.2 * a)); c.rotate(-2)
+    rr = skia.RRect.MakeRectXY(skia.Rect(-w / 2 - 34, -86, w / 2 + 34, 44), 18, 18)
+    c.drawRRect(rr, paint('#000000', 0.6 * a, blur=14))
+    c.drawRRect(rr, paint('#c41212', 0.95 * a))
+    c.drawRRect(rr, paint('#ffffff', 0.9 * a, stroke=5))
+    c.drawString(text, -w / 2, 18, f, paint('#ffffff', a))
+    c.restore()
+
+
+def vote_option(c, y, letter, label, fill, a, pulse=1.0, size=96):
+    c.save()
+    c.translate(540, y + 70); c.scale(pulse, pulse); c.translate(-540, -(y + 70))
+    rr = skia.RRect.MakeRectXY(skia.Rect(110, y, 970, y + 140), 26, 26)
+    c.drawRRect(rr, paint('#000000', 0.55 * a, blur=16))
+    c.drawRRect(rr, paint(fill, 0.92 * a))
+    c.drawRRect(rr, paint('#ffffff', 0.9 * a, stroke=5))
+    f1 = skia.Font(FONT, 120)
+    c.drawString(letter, 150, y + 117, f1, paint('#ffffff', a))
+    c.drawLine(250, y + 22, 250, y + 118, paint('#ffffff', 0.7 * a, stroke=4))
+    f2 = skia.Font(FONT, size)
+    c.drawString(label, 285, y + 106, f2, paint('#ffffff', a))
+    c.restore()
+
+
+def vote_card(c, t, lt, question, a_label, b_label, next_ep):
+    """Overlay: question, A (red) / B (dark) option cards, 'COMMENT A OR B · YOU DECIDE EP n'. Draw over a dark bg."""
+    c.drawRect(FULL, paint('#000000', 0.35))
+    al = ease(seg(lt, 0.0, 0.3))
+    y = 470
+    for ln in question.split('\n'):
+        f = skia.Font(FONT, 92)
+        c.drawString(ln, 540 - f.measureText(ln) / 2 + 4, y + 6, f, paint('#000000', 0.6 * al, blur=6))
+        c.drawString(ln, 540 - f.measureText(ln) / 2, y, f, paint('#ffffff', al))
+        y += 96
+    y0 = y - 6
+    pa = 1 + 0.04 * math.sin(t * 6) * (lt > 1.2)
+    vote_option(c, y0, 'A', a_label, '#7a1010', ease_out(seg(lt, 0.15, 0.45)), pa)
+    vote_option(c, y0 + 200, 'B', b_label, '#1c1c22', ease_out(seg(lt, 0.45, 0.75)), 2 - pa)
+    f3 = skia.Font(FONT, 64)
+    s_ = 'COMMENT  A  OR  B  ·  YOU DECIDE EP %d' % next_ep
+    c.drawString(s_, 540 - f3.measureText(s_) / 2, y0 + 460, f3, paint(RED, ease(seg(lt, 0.9, 1.3))))
+
+
+def offscreen(fn, *a, **k):
+    """Draw fn(canvas, ...) on a fresh full-size surface and return the image (for monitors / picture-in-picture)."""
+    s = skia.Surface.MakeRaster(skia.ImageInfo.Make(W, H, skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType))
+    cc = s.getCanvas()
+    cc.clear(skia.ColorBLACK)
+    fn(cc, *a, **k)
+    return s.makeImageSnapshot()
+
+
+# ---------------------------------------------------------------- Hale's key ring (the missing Room 9 key)
+def key_ring(c, x, y, sc, t, light=1.0, missing=9, n=12):
+    """Brass ring lying on the carpet with numbered keys fanned out below it; key `missing` is gone (empty gap)."""
+    c.save()
+    c.translate(x, y); c.scale(sc, sc)
+    L = lambda h: mix('#000000', h, light)
+    c.drawCircle(0, 0, 120, paint('#000000', 0.5, blur=18))
+    c.drawCircle(0, 0, 110, paint(L('#b8913a'), 1, stroke=16))
+    c.drawCircle(-30, -40, 60, paint('#fff1c0', 0.15 * light, blur=20))
+    for i in range(1, n + 1):
+        ang = math.radians(198 + (i - 1) * (144 / (n - 1)))   # fan below the ring, left to right
+        ax, ay = 110 * math.cos(ang), -110 * math.sin(ang)
+        dx, dy = math.cos(ang), -math.sin(ang)
+        rot = math.degrees(math.atan2(dy, dx)) - 90 + 4 * math.sin(t * 2 + i)
+        c.save()
+        c.translate(ax, ay); c.rotate(rot)
+        c.drawCircle(0, 18, 16, paint(L('#8a6a2a'), 1, stroke=5))
+        if i != missing:
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-26, 34, 26, 90), 12, 12), paint(L('#c9a24a')))
+            c.drawCircle(0, 58, 9, paint('#000000', 0.7))
+            c.drawRect(skia.Rect(-9, 88, 9, 200), paint(L('#c9a24a')))
+            for k in range(3):
+                c.drawRect(skia.Rect(9, 150 + k * 16, 22, 160 + k * 16), paint(L('#c9a24a')))
+            ty = 232
+        else:
+            ty = 70     # the key is gone; only its paper tag is left on the split ring
+            c.drawLine(0, 34, 0, ty - 30, paint(L('#8a6a2a'), 1, stroke=4))
+        # paper tag with the room number, kept upright so 6 and 9 can't be confused
+        c.save(); c.translate(0, ty); c.rotate(-rot)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-34, -30, 34, 30), 8, 8), paint(L('#e6dfcf' if i != missing else '#f2ead8')))
+        if i == missing:
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-34, -30, 34, 30), 8, 8), paint(L('#b01818'), 1, stroke=4))
+        f = skia.Font(FONT, 46)
+        s_ = str(i)
+        c.drawString(s_, -f.measureText(s_) / 2, 17, f, paint(L('#2a1a10')))
+        c.restore()
+        c.restore()
+    c.restore()
+
+
+def key_ring_gap(x, y, sc, missing=9, n=12):
+    """Canvas position of the missing key's tag (for zooming onto the clue)."""
+    ang = math.radians(198 + (missing - 1) * (144 / (n - 1)))
+    return x + sc * (110 + 70) * math.cos(ang), y - sc * (110 + 70) * math.sin(ang)
+
+
+# ---------------------------------------------------------------- Room 9's door, close
+def room_door(c, t, num='9', ajar=0.0, inner=1.0, shadow=None, light=0.3, shake_amt=0.0):
+    """A motel room door filling the frame (from the hallway). ajar 0..1 opens a slit of warm light on the right edge;
+    inner = light inside the room (0 = dark); shadow = 0..1 position of something crossing the slit (None = nothing)."""
+    sx, sy = shake(t, shake_amt * 14)
+    c.save(); c.translate(sx, sy)
+    c.drawRect(FULL, paint(mix('#000000', WALL, light * 0.9)))
+    for k in range(12):   # wallpaper stripes
+        c.drawLine(k * 100 + 30, -400, k * 100 + 30, H + 400, paint('#000000', 0.12, stroke=14))
+    x0, x1, y0, y1 = 200, 880, 150, 1720
+    c.drawRect(skia.Rect(x0 - 50, y0 - 50, x1 + 50, y1), paint(mix('#000000', '#1a120c', light * 2)))
+    gap = 260 * ajar
+    # warm slit
+    if gap > 1:
+        glow(c, x1 - gap / 2, 900, 700, '#ffcf7a', 0.35 * inner)
+        c.drawRect(skia.Rect(x1 - gap, y0, x1, y1), paint(mix('#140c06', '#ffcf7a', inner)))
+        if shadow is not None:
+            sxp = x1 - gap + gap * shadow
+            c.drawRect(skia.Rect(sxp - 60, y0, sxp + 60, y1), paint('#000000', 0.9 * inner, blur=10))
+        # light on the carpet
+        p = skia.Path(); p.moveTo(x1 - gap, y1); p.lineTo(x1, y1); p.lineTo(x1 + 300, H + 300); p.lineTo(x1 - gap - 200, H + 300)
+        p.close()
+        c.drawPath(p, paint('#ffcf7a', 0.25 * inner, blur=20))
+    d = skia.Paint()
+    d.setShader(lin_shader(x0, 0, x1, 0, [mix('#000000', '#4a2f1b', light), mix('#000000', '#3a2414', light * 0.8)]))
+    c.drawRect(skia.Rect(x0, y0, x1 - gap, y1), d)
+    for (a, b, cc, dd) in ((260, 230, 820 - gap, 820), (260, 940, 820 - gap, 1640)):
+        if cc > a + 20:
+            c.drawRect(skia.Rect(a, b, cc, dd), paint(mix('#000000', '#24160b', light * 1.5), 1, stroke=10))
+    # brass number plate
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(440, 380, 640, 640), 20, 20), paint(mix('#000000', '#8a6a2a', light * 2.2)))
+    f = skia.Font(FONT, 230)
+    c.drawString(num, 540 - f.measureText(num) / 2, 600, f, paint(mix('#000000', '#e8c46a', light * 2.4)))
+    # knob
+    kx = x1 - gap - 80
+    c.drawCircle(kx, 1000, 34, paint(mix('#000000', '#c9a24a', light * 2.2)))
+    c.drawRect(skia.Rect(-400, y1, W + 400, H + 400), paint(mix('#000000', CARPET, light * 1.2)))
+    c.restore()
+
+
+# ---------------------------------------------------------------- the office desk phone
+def desk_phone(c, x, y, sc, t, ring=0.0, lcd='ROOM 9', lcd_on=1.0, lifted=0.0, light=0.6):
+    """Old beige desk phone, top-down-ish 3/4 view. ring 0..1 makes the receiver rattle. lifted 0..1 removes it."""
+    L = lambda h: mix('#000000', h, light)
+    c.save(); c.translate(x, y); c.scale(sc, sc)
+    jx, jy = shake(t, 6 * ring, freq=40)
+    c.drawOval(skia.Rect(-330, 120, 330, 230), paint('#000000', 0.6, blur=20))
+    base = skia.Path()
+    base.moveTo(-300, 180); base.lineTo(300, 180); base.lineTo(240, -120); base.lineTo(-240, -120); base.close()
+    c.drawPath(base, paint(L('#cfc3a8')))
+    c.drawPath(base, paint('#000000', 0.25, stroke=6))
+    # keypad
+    for r_ in range(4):
+        for k in range(3):
+            bx, by = -150 + k * 70, -10 + r_ * 44
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(bx - 26, by - 16, bx + 26, by + 16), 6, 6), paint(L('#e8dfca')))
+    # LCD
+    c.drawRect(skia.Rect(60, -40, 250, 40), paint('#0c140c'))
+    if lcd_on > 0:
+        c.drawRect(skia.Rect(60, -40, 250, 40), paint('#9cff8a', 0.18 * lcd_on))
+        f = skia.Font(FONT, 52)
+        c.drawString(lcd, 155 - f.measureText(lcd) / 2, 20, f, paint('#b8ff9a', lcd_on))
+        glow(c, 155, 0, 140, '#9cff8a', 0.2 * lcd_on)
+    # ring light
+    if ring > 0 and int(t * 8) % 2 == 0:
+        c.drawCircle(-230, -60, 16, paint(RED))
+        glow(c, -230, -60, 60, RED, 0.6)
+    # receiver in the cradle
+    if lifted < 1:
+        c.save(); c.translate(jx, jy - 300 * lifted); c.rotate(-3 * ring * math.sin(t * 50))
+        rcv = skia.Path()
+        rcv.addRRect(skia.RRect.MakeRectXY(skia.Rect(-300, -240, 300, -150), 40, 40))
+        c.drawPath(rcv, paint(L('#bfb399')))
+        for ex in (-250, 250):
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(ex - 70, -270, ex + 70, -130), 50, 50), paint(L('#b3a68b')))
+        c.drawPath(rcv, paint('#000000', 0.25, stroke=5))
+        c.restore()
+    # coiled cord
+    for k in range(14):
+        c.drawCircle(-300 - k * 8, -150 + k * 22, 18, paint(L('#a89c82'), 1, stroke=5))
+    c.restore()
+
+
+# ---------------------------------------------------------------- CRT security monitor on the desk
+def crt(c, t, img, x0=110, y0=360, x1=970, y1=1060, light=0.5):
+    """An old monitor filling most of the frame; img (full-frame image, already cctv()'d) is shown on its screen."""
+    c.drawRect(FULL, paint('#0b0908'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0 - 70, y0 - 70, x1 + 70, y1 + 150), 40, 40),
+                paint(mix('#000000', '#3b3a36', light)))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0 - 70, y0 - 70, x1 + 70, y1 + 150), 40, 40), paint('#000000', 0.4, stroke=6))
+    scr = skia.RRect.MakeRectXY(skia.Rect(x0, y0, x1, y1), 50, 50)
+    c.save()
+    c.clipRRect(scr, True)
+    sw, sh = x1 - x0, y1 - y0
+    # crop the source to the screen's aspect around the middle of the frame
+    ch = W * sh / sw
+    src = skia.Rect(0, 900 - ch / 2, W, 900 + ch / 2)
+    c.drawImageRect(img, src, skia.Rect(x0, y0, x1, y1), skia.SamplingOptions(skia.FilterMode.kLinear))
+    p = skia.Paint()
+    p.setShader(rad_shader((x0 + x1) / 2, (y0 + y1) / 2, sw * 0.75, [('#000000', 0.0), ('#000000', 0.0), ('#000000', 0.7)],
+                           [0, 0.55, 1]))
+    c.drawRect(skia.Rect(x0, y0, x1, y1), p)
+    c.drawRect(skia.Rect(x0, y0, x1, y1), paint('#9cffc8', 0.04))
+    c.restore()
+    c.drawRRect(scr, paint('#000000', 0.8, stroke=10))
+    glow(c, (x0 + x1) / 2, (y0 + y1) / 2, sw * 0.8, '#bfe8ff', 0.12)
+    c.drawCircle(x1 - 10, y1 + 80, 12, paint('#3cff6a', 0.8))
+
+
+# ---------------------------------------------------------------- Room 9 from its ceiling camera
+def room9_cam(c, t, swing=1.0, fig=0.0):
+    """Motel room seen from a high corner: bed, nightstand, lamp on, phone receiver hanging off the stand on its cord."""
+    c.drawRect(FULL, paint('#2a2418'))
+    # floor (perspective)
+    p = skia.Path(); p.moveTo(-200, 1500); p.lineTo(1280, 1500); p.lineTo(900, 820); p.lineTo(180, 820); p.close()
+    c.drawPath(p, paint('#3a1e16'))
+    c.drawRect(skia.Rect(180, 420, 900, 820), paint('#4b4a36'))                    # back wall
+    q = skia.Path(); q.moveTo(-200, 260); q.lineTo(180, 420); q.lineTo(180, 820); q.lineTo(-200, 1500); q.close()
+    c.drawPath(q, paint('#3e3d2c'))
+    q = skia.Path(); q.moveTo(1280, 260); q.lineTo(900, 420); q.lineTo(900, 820); q.lineTo(1280, 1500); q.close()
+    c.drawPath(q, paint('#424130'))
+    # bed
+    c.drawRect(skia.Rect(300, 560, 780, 700), paint('#2a1a10'))                      # headboard
+    b = skia.Path(); b.moveTo(280, 700); b.lineTo(800, 700); b.lineTo(900, 1180); b.lineTo(180, 1180); b.close()
+    c.drawPath(b, paint('#8a8270'))
+    c.drawRect(skia.Rect(330, 700, 520, 780), paint('#d8d2c0')); c.drawRect(skia.Rect(560, 700, 750, 780), paint('#d8d2c0'))
+    c.drawRect(skia.Rect(180, 1180, 900, 1240), paint('#5a5240'))
+    # nightstand + lamp
+    c.drawRect(skia.Rect(820, 720, 960, 900), paint('#2a1a10'))
+    c.drawRect(skia.Rect(860, 620, 900, 720), paint('#1a120c'))
+    lp_ = skia.Path(); lp_.moveTo(830, 560); lp_.lineTo(930, 560); lp_.lineTo(960, 640); lp_.lineTo(800, 640); lp_.close()
+    c.drawPath(lp_, paint('#f2deb0'))
+    glow(c, 880, 620, 520, '#ffd27a', 0.55)
+    # phone on the stand, receiver hanging on its coiled cord, swinging
+    c.drawRect(skia.Rect(890, 690, 950, 720), paint('#cfc3a8'))
+    ang = 0.35 * swing * math.sin(t * 2.6)
+    rx, ry = 920 + 260 * math.sin(ang), 720 + 260 * math.cos(ang)
+    for k in range(12):
+        u = k / 11
+        c.drawCircle(lerp(920, rx, u), lerp(720, ry, u), 8, paint('#a89c82', 1, stroke=3))
+    c.save(); c.translate(rx, ry); c.rotate(math.degrees(-ang) + 90)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-70, -18, 70, 18), 14, 14), paint('#bfb399'))
+    c.restore()
+    if fig > 0:
+        from characters import visitor as _v
+        _v(c, 540, 1300, 1150, t, view='front', light=0.6, alpha=fig, rim_a=0.3)

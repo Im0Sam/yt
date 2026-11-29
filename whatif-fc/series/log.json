@@ -1,539 +1,695 @@
 {
-  "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). ns01 was posted EARLY at 06:11 on 2026-11-29 (Samir asked). So the 2026-11-29 18:35 run must NOT post anything and must NOT count votes yet: it builds both ns02 branches (A and B). The 2026-11-30 run counts the ns01 votes (~37 h of voting) and posts the winning ns02 branch.",
-  "arcs": [
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). ns01 was posted early (06:11, 2026-11-29). The 2026-11-29 run built both ns02 branches (ns02-a-opened, ns02-b-stayed) and posted nothing. The 2026-11-30 run counts the ns01 votes (tools/votes.py), posts the winning ns02 branch, marks the other 'skipped', then builds both ns03 branches of the posted one.",
+ "arcs": [
+  {
+   "id": "arc01-el-viejo",
+   "title": "El Viejo",
+   "premise": "A 41-year-old keeper who won't retire, and his son Teo, who keeps goal for the other side.",
+   "status": "done",
+   "outline": [
     {
-      "id": "arc01-el-viejo",
-      "title": "El Viejo",
-      "premise": "A 41-year-old keeper who won't retire, and his son Teo, who keeps goal for the other side.",
-      "status": "done",
-      "outline": [
-        {
-          "ep": "ep001",
-          "slug": "ep001-el-viejo",
-          "beat": "The final: broken hand, penalty save, scores from his own box past his own son."
-        },
-        {
-          "ep": "ep002",
-          "slug": "ep002-teos-side",
-          "beat": "Same night from Teo's POV: why he went up for the corner, the sprint back, the moment he saw who kicked it. Twist: he let himself be beaten? (leave ambiguous)."
-        },
-        {
-          "ep": "ep003",
-          "slug": "ep003-the-tape",
-          "beat": "Flashback: why 'TEO' is written on the tape. Years earlier, El Viejo missed his son's first match for a game of his own and has written the name on his tape every match since."
-        },
-        {
-          "ep": "ep004",
-          "slug": "ep004-the-offer",
-          "beat": "Next season: Teo's club offers El Viejo a goalkeeper-coach job. To take it he must retire. Twist: he says no, then turns up at training anyway."
-        },
-        {
-          "ep": "ep005",
-          "slug": "ep005-the-shootout",
-          "beat": "Father vs son again, in a penalty shootout. El Viejo has to take the final kick against Teo.",
-          "dropped": true
-        },
-        {
-          "ep": "ep006",
-          "slug": "ep006-the-gloves",
-          "beat": "Arc finale: El Viejo retires on the pitch and hands Teo his taped gloves. Loop back to the net-ripple image.",
-          "dropped": true
-        }
-      ],
-      "note": "Samir switched the channel to horror on 2026-11-28 ('Post Part 4, then switch'). ep004 is the last El Viejo episode; once it is posted, set this arc to 'done'. ep005/ep006 dropped.",
-      "ended": "2026-11-28"
+     "ep": "ep001",
+     "slug": "ep001-el-viejo",
+     "beat": "The final: broken hand, penalty save, scores from his own box past his own son."
     },
     {
-      "id": "arc02-night-shift-rules",
-      "title": "Night Shift Rules",
-      "status": "active",
-      "started": "2026-11-28",
-      "premise": "You (POV) take the night shift at the Wren Motel. The manager, Mr. Hale, left a list of rules. Something that wears Hale's shape (the Visitor) tests every rule. Each episode ends on an A/B choice; the most comment votes decides the next episode.",
-      "rules_note": [
-        "1. Never open the office door after 3 a.m.",
-        "2. Room 9 is empty. If its light is on, don't look.",
-        "3. If someone says your name, don't answer.",
-        "- HALE",
-        "P.S. I always have my key."
-      ],
-      "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending.",
-      "canon": [
-        "ep1 (ns01): 3:00 a.m., three knocks at the office door; a voice exactly like Hale's says 'It's me. Hale. I forgot my key.' The rules note's P.S. says 'I always have my key.' Peephole: a tall Hale-shaped figure far down the hall, back turned; it whispers 'Open the door.' Then its face fills the peephole. Vote: A open it / B don't."
-      ],
-      "outline": [
-        {
-          "ep": "ns01",
-          "slug": "ns01-the-knock",
-          "beat": "Rule 1. 3:00 a.m., three knocks, Hale's voice: 'I forgot my key.' Peephole: Hale far down the hall, back turned. Then its face at the lens. Vote: A open the door / B don't."
-        }
-      ]
+     "ep": "ep002",
+     "slug": "ep002-teos-side",
+     "beat": "Same night from Teo's POV: why he went up for the corner, the sprint back, the moment he saw who kicked it. Twist: he let himself be beaten? (leave ambiguous)."
+    },
+    {
+     "ep": "ep003",
+     "slug": "ep003-the-tape",
+     "beat": "Flashback: why 'TEO' is written on the tape. Years earlier, El Viejo missed his son's first match for a game of his own and has written the name on his tape every match since."
+    },
+    {
+     "ep": "ep004",
+     "slug": "ep004-the-offer",
+     "beat": "Next season: Teo's club offers El Viejo a goalkeeper-coach job. To take it he must retire. Twist: he says no, then turns up at training anyway."
+    },
+    {
+     "ep": "ep005",
+     "slug": "ep005-the-shootout",
+     "beat": "Father vs son again, in a penalty shootout. El Viejo has to take the final kick against Teo.",
+     "dropped": true
+    },
+    {
+     "ep": "ep006",
+     "slug": "ep006-the-gloves",
+     "beat": "Arc finale: El Viejo retires on the pitch and hands Teo his taped gloves. Loop back to the net-ripple image.",
+     "dropped": true
     }
-  ],
-  "episodes": [
+   ],
+   "note": "Samir switched the channel to horror on 2026-11-28 ('Post Part 4, then switch'). ep004 is the last El Viejo episode; once it is posted, set this arc to 'done'. ep005/ep006 dropped.",
+   "ended": "2026-11-28"
+  },
+  {
+   "id": "arc02-night-shift-rules",
+   "title": "Night Shift Rules",
+   "status": "active",
+   "started": "2026-11-28",
+   "premise": "You (POV) take the night shift at the Wren Motel. The manager, Mr. Hale, left a list of rules. Something that wears Hale's shape (the Visitor) tests every rule. Each episode ends on an A/B choice; the most comment votes decides the next episode.",
+   "rules_note": [
+    "1. Never open the office door after 3 a.m.",
+    "2. Room 9 is empty. If its light is on, don't look.",
+    "3. If someone says your name, don't answer.",
+    "- HALE",
+    "P.S. I always have my key."
+   ],
+   "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending.",
+   "canon": [
+    "ep1 (ns01): 3:00 a.m., three knocks at the office door; a voice exactly like Hale's says 'It's me. Hale. I forgot my key.' The rules note's P.S. says 'I always have my key.' Peephole: a tall Hale-shaped figure far down the hall, back turned; it whispers 'Open the door.' Then its face fills the peephole. Vote: A open it / B don't."
+   ],
+   "outline": [
     {
-      "ep": "ep001",
-      "slug": "ep001-el-viejo",
-      "arc": "arc01-el-viejo",
-      "status": "posted",
-      "built": "2026-11-25",
-      "video": "whatif-fc/videos/ep001-el-viejo.mp4",
-      "posts": {
-        "instagram": {
-          "media_id": "18105405350056380",
-          "posted": "2026-11-25",
-          "pinned_comment_id": "18196550080404687"
-        },
-        "youtube": {
-          "video_id": "5JpBmkIsxeg",
-          "url": "https://www.youtube.com/watch?v=5JpBmkIsxeg",
-          "posted": "2026-11-26",
-          "via": "buffer",
-          "buffer_post_id": "6b0813232c18150e10497a52",
-          "note": "Windsor upload_video was rate-limited 11 times (2026-11-25/26); posted through Buffer instead."
-        },
-        "tiktok": {
-          "posted": "2026-11-25",
-          "by": "Samir (manual)"
-        }
-      }
+     "ep": "ns01",
+     "slug": "ns01-the-knock",
+     "beat": "Rule 1. 3:00 a.m., three knocks, Hale's voice: 'I forgot my key.' Peephole: Hale far down the hall, back turned. Then its face at the lens. Vote: A open the door / B don't."
     },
     {
-      "ep": "ep002",
-      "slug": "ep002-teos-side",
-      "arc": "arc01-el-viejo",
-      "status": "posted",
-      "built": "2026-11-25",
-      "video": "whatif-fc/videos/ep002-teos-side.mp4",
-      "posts": {
-        "instagram": {
-          "media_id": "18029432396869128",
-          "permalink": "https://www.instagram.com/reel/DgMvPsyhMto/",
-          "posted": "2026-11-26",
-          "pinned_comment_id": "18228821086341796"
-        },
-        "youtube": {
-          "video_id": "67ZEb_wNQDc",
-          "url": "https://www.youtube.com/watch?v=67ZEb_wNQDc",
-          "posted": "2026-11-26",
-          "via": "buffer",
-          "buffer_post_id": "6b08132ad91bf3076839327d",
-          "note": "Windsor upload_video was rate-limited 11 times (2026-11-25/26); posted through Buffer instead."
-        },
-        "tiktok": {
-          "video_id": "7712423671926738198",
-          "posted": "2026-11-26",
-          "by": "Samir (manual)",
-          "note": "Posted by Samir; Buffer shows it as a network post (6b0812f61738b7c5d798e501)."
-        }
-      },
-      "note": "Re-cut 2026-11-26 before posting: moving hook (net impact at 0.35 s), whip-in at 3 s, binary debate question, rewatch ending."
+     "ep": "ns02",
+     "slug": "ns02-a-opened",
+     "branch": "A",
+     "beat": "You opened it: hall empty, Hale's key ring on the carpet, every key but Room 9's. Room 9's light comes on (rule 2). Hale's voice inside: 'Help me. It took my keys.' Light dies; door flies open: its face. Vote: A look inside / B don't look."
     },
     {
-      "ep": "ep003",
-      "slug": "ep003-the-tape",
-      "arc": "arc01-el-viejo",
-      "status": "posted",
-      "built": "2026-11-26",
-      "video": "whatif-fc/videos/ep003-the-tape.mp4",
-      "duration_s": 33.0,
-      "note": "Flashback: Teo's first match (age 8), dad played his own final. Dad writes TEO on his tape that night; reveal: Teo had written a '1' on his own (pays off ep002's planted '1'). Plant: marker in sleeping Teo's glove at ~0:19. Hook text = first VO line; cuts every ~1.5-2.4 s to 9.4 s.",
-      "posts": {
-        "youtube": {
-          "video_id": "g9OJkzmaGh8",
-          "url": "https://www.youtube.com/watch?v=g9OJkzmaGh8",
-          "posted": "2026-11-27",
-          "via": "buffer",
-          "buffer_post_id": "6b09bf91437395ca6eed026e"
-        },
-        "tiktok": {
-          "video_id": "7712906528420056359",
-          "posted": "2026-11-27",
-          "via": "buffer",
-          "buffer_post_id": "6b09bf942b8a129ed8149b70",
-          "url": "https://tiktok.com/@cortex_creator/video/7712906528420056359"
-        },
-        "instagram": {
-          "media_id": "18131088566489012",
-          "permalink": "https://www.instagram.com/reel/DgQOz9ITFqX/",
-          "posted": "2026-11-27",
-          "via": "windsor",
-          "pinned_comment_id": "18207710179378182"
-        }
-      }
-    },
-    {
-      "ep": "ep004",
-      "slug": "ep004-the-offer",
-      "arc": "arc01-el-viejo",
-      "status": "posted",
-      "built": "2026-11-27",
-      "video": "whatif-fc/videos/ep004-the-offer.mp4",
-      "duration_s": 33.5,
-      "note": "Hook: pen slams on the contract at 0.35 s ('SIGN. RETIRE.' / 'HE SAID NO.'), hard cut at 1.6 s to his TEO-taped hand pushing it back. Plant at 0:13-0:14: he tears off the corner 'TRAINING 7:00'. Twist: 7 a.m. next day he turns up at Teo's training with a bag of balls. Ends on the scrap in his palm, loops to the contract on the desk. New character: The Director.",
-      "posts": {
-        "youtube": {
-          "video_id": "vP9aJlkoSuI",
-          "url": "https://www.youtube.com/shorts/vP9aJlkoSuI",
-          "posted": "2026-11-28",
-          "via": "buffer",
-          "buffer_post_id": "6b0b114dc2c05b6cf48b3873"
-        },
-        "tiktok": {
-          "video_id": "7713277925377854753",
-          "url": "https://tiktok.com/@cortex_creator/video/7713277925377854753",
-          "posted": "2026-11-28",
-          "via": "buffer",
-          "buffer_post_id": "6b0b11595e276ead9fbeb0ef",
-          "note": "Buffer still showed 'sending' a few minutes after posting; Windsor already lists the live video."
-        },
-        "instagram": {
-          "media_id": "18233115553327895",
-          "permalink": "https://www.instagram.com/reel/DgSzz1luL5y/",
-          "posted": "2026-11-28",
-          "via": "windsor",
-          "pinned_comment_id": "18024343580731274"
-        }
-      }
-    },
-    {
-      "ep": "ns01",
-      "slug": "ns01-the-knock",
-      "arc": "arc02-night-shift-rules",
-      "status": "posted",
-      "built": "2026-11-28",
-      "video": "whatif-fc/videos/ns01-the-knock.mp4",
-      "duration_s": 33.8,
-      "choice": {
-        "question": "Do you open the door?",
-        "A": "OPEN IT",
-        "B": "DON'T OPEN",
-        "keywords": {
-          "A": [
-            "OPEN IT",
-            "OPEN THE DOOR",
-            "OPEN",
-            "LET HIM IN"
-          ],
-          "B": [
-            "DON'T OPEN",
-            "DONT OPEN",
-            "DO NOT OPEN",
-            "NOT OPEN",
-            "DON'T",
-            "STAY",
-            "RUN",
-            "HIDE"
-          ]
-        }
-      },
-      "post_on_or_after": "2026-11-29",
-      "note": "First horror episode. Frame 1: CCTV, the Visitor knocks at 0.35 s (knock + sting + glitch). Clue: rules note P.S. 'I ALWAYS HAVE MY KEY' (0:06-0:07) so the knocker who 'forgot his key' isn't Hale. Jump scare 22.25 s: its face at the peephole. Vote card 24.3-33.2 s. Re-rendered 2026-11-28 with the new hand-drawn Visitor (engine/characters.py). Posted early (06:11 Stockholm, 2026-11-29) at Samir's request, with keyword-first title and 'A or B?'-first captions from the 2026-11-29 analysis.",
-      "posts": {
-        "youtube": {
-          "video_id": "xP4_8YVSh54",
-          "url": "https://www.youtube.com/shorts/xP4_8YVSh54",
-          "posted": "2026-11-29",
-          "via": "buffer",
-          "buffer_post_id": "6b0bb3e45d4376bde3064c6e",
-          "title": "Never Open the Door After 3 AM | Night Shift Rules Ep 1 #Shorts"
-        },
-        "tiktok": {
-          "posted": "2026-11-29",
-          "via": "buffer",
-          "buffer_post_id": "6b0bb3eac2c05b6cf4ccb235",
-          "cover_offset_ms": 22600,
-          "video_id": "7713456562982948135",
-          "url": "https://tiktok.com/@cortex_creator/video/7713456562982948135"
-        },
-        "instagram": {
-          "media_id": "18123480370969771",
-          "permalink": "https://www.instagram.com/reel/DgUDH7GJ9AT/",
-          "posted": "2026-11-29",
-          "via": "windsor",
-          "pinned_comment_id": "18122213224991756",
-          "cover_offset_ms": 22600
-        }
-      },
-      "vote_count_on_or_after": "2026-11-30"
+     "ep": "ns02",
+     "slug": "ns02-b-stayed",
+     "branch": "B",
+     "beat": "You kept it shut: on the monitor it walks into Room 9. 3:17 the desk phone rings, LCD 'ROOM 9'. Hale's voice: 'Don't open that door.' Room 9's camera: nobody holding the phone. It says your name (rule 3). Its face fills Room 9's camera. Vote: A answer / B hang up."
     }
-  ],
-  "accounts": {
-    "youtube": {
-      "connector": "youtube",
-      "account": "123277",
-      "name": "mindshift049@gmail.com"
-    },
+   ]
+  }
+ ],
+ "episodes": [
+  {
+   "ep": "ep001",
+   "slug": "ep001-el-viejo",
+   "arc": "arc01-el-viejo",
+   "status": "posted",
+   "built": "2026-11-25",
+   "video": "whatif-fc/videos/ep001-el-viejo.mp4",
+   "posts": {
     "instagram": {
-      "connector": "instagram",
-      "account": "17841412980483195",
-      "name": "3_am._3sa"
+     "media_id": "18105405350056380",
+     "posted": "2026-11-25",
+     "pinned_comment_id": "18196550080404687"
+    },
+    "youtube": {
+     "video_id": "5JpBmkIsxeg",
+     "url": "https://www.youtube.com/watch?v=5JpBmkIsxeg",
+     "posted": "2026-11-26",
+     "via": "buffer",
+     "buffer_post_id": "6b0813232c18150e10497a52",
+     "note": "Windsor upload_video was rate-limited 11 times (2026-11-25/26); posted through Buffer instead."
     },
     "tiktok": {
-      "connector": "tiktok_organic",
-      "account": "_0007XvPtDyTzVplU5LwZAxr8xB8teYDNI3J",
-      "name": "Cortex",
-      "note": "comments only, no upload via Windsor"
-    },
-    "buffer": {
-      "organization": "6b08120300b5fa4c6b2ad496",
-      "channels": {
-        "youtube": "6b0812a68541f09ecbae044b",
-        "tiktok": "6b0812f48541f09ecbae08e8",
-        "instagram": "6b0812758541f09ecbae00f2"
-      },
-      "note": "Buffer free plan: 3 channels, 10 scheduled posts. YouTube uploads work here (create_post, metadata.youtube.type short)."
+     "posted": "2026-11-25",
+     "by": "Samir (manual)"
     }
+   }
   },
-  "analytics": {
-    "ep001-el-viejo": {
-      "checked": "2026-11-27",
-      "instagram": {
-        "permalink": "https://www.instagram.com/reel/DgKp1U4v0eE/",
-        "views": 170,
-        "reach": 135,
-        "avg_watch_s": 8.6,
-        "skip_rate_3s": 0.493,
-        "likes": 1,
-        "comments": 1,
-        "shares": 0,
-        "saves": 0
-      },
-      "tiktok": {
-        "video_id": "7712106998359149846",
-        "views": 756,
-        "avg_watch_s": 7.49,
-        "full_watch_rate": 0.115,
-        "likes": 9,
-        "comments": 0,
-        "shares": 1,
-        "favorites": 1,
-        "new_followers": 1,
-        "retention": {
-          "1": 0.66,
-          "2": 0.51,
-          "3": 0.44,
-          "4": 0.35,
-          "5": 0.26,
-          "8": 0.19,
-          "13": 0.15,
-          "20": 0.11,
-          "31": 0.09
-        }
-      },
-      "takeaway": "74% gone by 5 s (static abstract opener + slow 'Ten minutes earlier' bridge); flat after 8 s. 0 organic comments on an open question.",
-      "youtube": {
-        "video_id": "5JpBmkIsxeg",
-        "views": 1531,
-        "likes": 19,
-        "comments": 0,
-        "engagement_rate_pct": 1.24,
-        "source": "Buffer metrics (Windsor youtube has no rows for these videos)"
-      },
-      "latest_2026-11-28": {
-        "checked": "2026-11-28 17:40 UTC",
-        "youtube": {
-          "views": 1757,
-          "likes": 19,
-          "comments": 0
-        },
-        "tiktok": {
-          "views": 757,
-          "avg_watch_s": 7.49,
-          "full_watch_rate": 0.115,
-          "comments": 0,
-          "shares": 1,
-          "new_followers": 1
-        },
-        "instagram": {
-          "views": 170,
-          "avg_watch_s": 8.6,
-          "skip_rate_3s": 0.49,
-          "comments": 1,
-          "shares": 0,
-          "saves": 0
-        }
-      }
+  {
+   "ep": "ep002",
+   "slug": "ep002-teos-side",
+   "arc": "arc01-el-viejo",
+   "status": "posted",
+   "built": "2026-11-25",
+   "video": "whatif-fc/videos/ep002-teos-side.mp4",
+   "posts": {
+    "instagram": {
+     "media_id": "18029432396869128",
+     "permalink": "https://www.instagram.com/reel/DgMvPsyhMto/",
+     "posted": "2026-11-26",
+     "pinned_comment_id": "18228821086341796"
     },
-    "ep002-teos-side": {
-      "checked": "2026-11-27",
-      "instagram": {
-        "permalink": "https://www.instagram.com/reel/DgMvPsyhMto/",
-        "views": 2088,
-        "reach": 1325,
-        "avg_watch_s": 19.5,
-        "skip_rate_3s": 0.265,
-        "likes": 34,
-        "comments": 4,
-        "shares": 0,
-        "saves": 0
-      },
-      "tiktok": {
-        "video_id": "7712423671926738198",
-        "views": 700,
-        "avg_watch_s": 10.78,
-        "full_watch_rate": 0.196,
-        "likes": 8,
-        "comments": 1,
-        "shares": 0,
-        "favorites": 0,
-        "new_followers": 0,
-        "retention": {
-          "1": 0.76,
-          "2": 0.59,
-          "3": 0.47,
-          "4": 0.39,
-          "5": 0.33,
-          "8": 0.26,
-          "13": 0.22,
-          "20": 0.18,
-          "31": 0.15
-        }
-      },
-      "youtube": {
-        "video_id": "67ZEb_wNQDc",
-        "views": 1404,
-        "likes": 15,
-        "comments": 1,
-        "engagement_rate_pct": 1.14,
-        "source": "Buffer metrics"
-      },
-      "takeaway": "Moving hook + binary question worked: IG skip rate 49%->27%, avg watch 8.6->19.0 s, 11x the views, 4 comments. TikTok full-watch 11.5%->19.7%, 8 s retention 18%->26%. Biggest loss is still 1-4 s (76%->39%). Day 2: IG kept growing (2088 views, 19.5 s avg); TikTok stalled at 700; YouTube ~1.4k views each for ep001/ep002 via Buffer.",
-      "latest_2026-11-28": {
-        "checked": "2026-11-28 17:40 UTC",
-        "youtube": {
-          "views": 1404,
-          "likes": 15,
-          "comments": 1
-        },
-        "tiktok": {
-          "views": 701,
-          "avg_watch_s": 10.81,
-          "full_watch_rate": 0.197,
-          "comments": 1,
-          "shares": 0,
-          "new_followers": 0
-        },
-        "instagram": {
-          "views": 2093,
-          "avg_watch_s": 19.5,
-          "skip_rate_3s": 0.265,
-          "likes": 34,
-          "comments": 4,
-          "shares": 0,
-          "saves": 0
-        }
-      }
+    "youtube": {
+     "video_id": "67ZEb_wNQDc",
+     "url": "https://www.youtube.com/watch?v=67ZEb_wNQDc",
+     "posted": "2026-11-26",
+     "via": "buffer",
+     "buffer_post_id": "6b08132ad91bf3076839327d",
+     "note": "Windsor upload_video was rate-limited 11 times (2026-11-25/26); posted through Buffer instead."
     },
-    "ep003-the-tape": {
-      "checked": "2026-11-28 01:50 UTC (~8 h after posting)",
-      "instagram": {
-        "permalink": "https://www.instagram.com/reel/DgQOz9ITFqX/",
-        "views": 148,
-        "reach": 112,
-        "avg_watch_s": 12.0,
-        "skip_rate_3s": 0.27,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      "tiktok": {
-        "video_id": "7712906528420056359",
-        "views": 614,
-        "avg_watch_s": 16.69,
-        "full_watch_rate": 0.236,
-        "likes": 10,
-        "comments": 0,
-        "shares": 0,
-        "new_followers": 0,
-        "profile_views": 0
-      },
-      "takeaway": "Best TikTok retention so far (16.7 s avg, 23.6% full) but the fewest views (614): retention went up every episode while reach went down. 0 shares/saves/profile visits.",
-      "latest_2026-11-28": {
-        "checked": "2026-11-28 17:40 UTC (~24 h)",
-        "youtube": {
-          "views": 1244,
-          "likes": 17,
-          "comments": 0
-        },
-        "tiktok": {
-          "views": 624,
-          "avg_watch_s": 16.66,
-          "full_watch_rate": 0.236,
-          "likes": 10,
-          "comments": 0,
-          "shares": 0,
-          "new_followers": 0
-        },
-        "instagram": {
-          "views": 151,
-          "avg_watch_s": 11.8,
-          "skip_rate_3s": 0.281,
-          "likes": 0,
-          "comments": 1,
-          "shares": 0,
-          "saves": 0
-        },
-        "per_1k_views_all_platforms": {
-          "comments": 0.5,
-          "shares": 0.0
-        },
-        "takeaway": "At 24 h: YouTube 1,244 views (YT is now the biggest platform for every episode), TikTok 624 / 16.7 s avg / 23.6% full (best retention), IG 151. Comments+shares per 1k views ~0.5 / 0: confirms the engagement bottleneck the horror+vote switch targets."
-      }
-    },
-    "summary-2026-11-28": "Analysis for Samir's switch to horror: retention improved every episode (TikTok avg watch 7.5 -> 10.8 -> 16.7 s; IG skip 49% -> 27%), but reach didn't (TikTok 757 -> 701 -> 614 views). Shares, saves and profile visits ~0 everywhere, ~1 new follower total, 0 real vote comments except '1'. Bottleneck = engagement signals (comments, shares, follows), not watch time. Response: horror + A/B comment vote every episode.",
-    "ep004-the-offer": {
-      "checked": "2026-11-29 05:00 UTC (~11 h)",
-      "youtube": {
-        "note": "Windsor per-video YouTube read timed out twice; read again next run"
-      },
-      "tiktok": {
-        "video_id": "7713277925377854753",
-        "views": 758,
-        "avg_watch_s": 7.22,
-        "full_watch_rate": 0.086,
-        "retention": {
-          "1s": 0.6,
-          "2s": 0.42,
-          "3s": 0.36,
-          "5s": 0.23,
-          "8s": 0.17
-        },
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
-      },
-      "instagram": {
-        "views": 174,
-        "reach": 136,
-        "avg_watch_s": 12.4,
-        "skip_rate_3s": 0.444,
-        "likes": 1,
-        "comments": 1,
-        "shares": 0,
-        "saves": 0
-      },
-      "takeaway": "Weakest hook of the arc: 60% still there at 1 s (ep003: 83%), 36% at 3 s (ep003: 61%). A pen on a contract isn't a scroll-stopper."
-    },
-    "analysis-2026-11-29": {
-      "asked_by": "Samir: 'analyse the views and make it better so we get more views'",
-      "findings": [
-        "TikTok: every video stops at 620-760 views, 99-100% from For You, 80-95% of viewers in Sweden. That is TikTok's first test batch; none got pushed further because likes ~1%, comments 0-1, shares 0-1, profile views 0.",
-        "TikTok first 3 s decide everything: still watching at 3 s = 44% / 47% / 61% / 36% (ep001-004). The episode with the best 3 s hold (ep003) had the best average watch (16.7 s); ep004's weak hook fell back to 7.2 s.",
-        "Only 9-17% are still watching at 25 s, yet every episode spent its last 8-9 s on a question/vote card: the ending is seen by <1 in 6 viewers, so the call to comment barely lands.",
-        "YouTube is the biggest platform (1,244-1,757 views per episode), 97% from the Shorts feed, global audience (US ~40%, then Indonesia, India, Philippines). Likes ~1%, comments ~0.",
-        "Instagram: 150-175 views per Reel, except ep002 at 2,093 views (posted 10:03 Stockholm, by hand in the app; others were 14:37/18:37 via API). One data point, but worth testing a morning slot.",
-        "Shares/saves/follows are ~0 everywhere: nothing gave a stranger a reason to send it or follow. Football 'Part N' stories required earlier parts."
-      ],
-      "changes": [
-        "Shorter episodes (24-28 s) with the vote asked at the jump scare and a 4-5 s vote card",
-        "Caption/title lead with the hook keywords and 'A or B?'",
-        "Cover frame set to the scare face on TikTok/IG",
-        "Hook must hold >=60% at 3 s: a face/figure/impact in frame 1, never a prop",
-        "Comment-bait line on screen at the scare ('Comment A or B NOW')",
-        "Send-to-a-friend line in captions",
-        "Next-episode tease in pinned comment"
-      ]
+    "tiktok": {
+     "video_id": "7712423671926738198",
+     "posted": "2026-11-26",
+     "by": "Samir (manual)",
+     "note": "Posted by Samir; Buffer shows it as a network post (6b0812f61738b7c5d798e501)."
     }
+   },
+   "note": "Re-cut 2026-11-26 before posting: moving hook (net impact at 0.35 s), whip-in at 3 s, binary debate question, rewatch ending."
+  },
+  {
+   "ep": "ep003",
+   "slug": "ep003-the-tape",
+   "arc": "arc01-el-viejo",
+   "status": "posted",
+   "built": "2026-11-26",
+   "video": "whatif-fc/videos/ep003-the-tape.mp4",
+   "duration_s": 33.0,
+   "note": "Flashback: Teo's first match (age 8), dad played his own final. Dad writes TEO on his tape that night; reveal: Teo had written a '1' on his own (pays off ep002's planted '1'). Plant: marker in sleeping Teo's glove at ~0:19. Hook text = first VO line; cuts every ~1.5-2.4 s to 9.4 s.",
+   "posts": {
+    "youtube": {
+     "video_id": "g9OJkzmaGh8",
+     "url": "https://www.youtube.com/watch?v=g9OJkzmaGh8",
+     "posted": "2026-11-27",
+     "via": "buffer",
+     "buffer_post_id": "6b09bf91437395ca6eed026e"
+    },
+    "tiktok": {
+     "video_id": "7712906528420056359",
+     "posted": "2026-11-27",
+     "via": "buffer",
+     "buffer_post_id": "6b09bf942b8a129ed8149b70",
+     "url": "https://tiktok.com/@cortex_creator/video/7712906528420056359"
+    },
+    "instagram": {
+     "media_id": "18131088566489012",
+     "permalink": "https://www.instagram.com/reel/DgQOz9ITFqX/",
+     "posted": "2026-11-27",
+     "via": "windsor",
+     "pinned_comment_id": "18207710179378182"
+    }
+   }
+  },
+  {
+   "ep": "ep004",
+   "slug": "ep004-the-offer",
+   "arc": "arc01-el-viejo",
+   "status": "posted",
+   "built": "2026-11-27",
+   "video": "whatif-fc/videos/ep004-the-offer.mp4",
+   "duration_s": 33.5,
+   "note": "Hook: pen slams on the contract at 0.35 s ('SIGN. RETIRE.' / 'HE SAID NO.'), hard cut at 1.6 s to his TEO-taped hand pushing it back. Plant at 0:13-0:14: he tears off the corner 'TRAINING 7:00'. Twist: 7 a.m. next day he turns up at Teo's training with a bag of balls. Ends on the scrap in his palm, loops to the contract on the desk. New character: The Director.",
+   "posts": {
+    "youtube": {
+     "video_id": "vP9aJlkoSuI",
+     "url": "https://www.youtube.com/shorts/vP9aJlkoSuI",
+     "posted": "2026-11-28",
+     "via": "buffer",
+     "buffer_post_id": "6b0b114dc2c05b6cf48b3873"
+    },
+    "tiktok": {
+     "video_id": "7713277925377854753",
+     "url": "https://tiktok.com/@cortex_creator/video/7713277925377854753",
+     "posted": "2026-11-28",
+     "via": "buffer",
+     "buffer_post_id": "6b0b11595e276ead9fbeb0ef",
+     "note": "Buffer still showed 'sending' a few minutes after posting; Windsor already lists the live video."
+    },
+    "instagram": {
+     "media_id": "18233115553327895",
+     "permalink": "https://www.instagram.com/reel/DgSzz1luL5y/",
+     "posted": "2026-11-28",
+     "via": "windsor",
+     "pinned_comment_id": "18024343580731274"
+    }
+   }
+  },
+  {
+   "ep": "ns01",
+   "slug": "ns01-the-knock",
+   "arc": "arc02-night-shift-rules",
+   "status": "posted",
+   "built": "2026-11-28",
+   "video": "whatif-fc/videos/ns01-the-knock.mp4",
+   "duration_s": 33.8,
+   "choice": {
+    "question": "Do you open the door?",
+    "A": "OPEN IT",
+    "B": "DON'T OPEN",
+    "keywords": {
+     "A": [
+      "OPEN IT",
+      "OPEN THE DOOR",
+      "OPEN",
+      "LET HIM IN"
+     ],
+     "B": [
+      "DON'T OPEN",
+      "DONT OPEN",
+      "DO NOT OPEN",
+      "NOT OPEN",
+      "DON'T",
+      "STAY",
+      "RUN",
+      "HIDE"
+     ]
+    }
+   },
+   "post_on_or_after": "2026-11-29",
+   "note": "First horror episode. Frame 1: CCTV, the Visitor knocks at 0.35 s (knock + sting + glitch). Clue: rules note P.S. 'I ALWAYS HAVE MY KEY' (0:06-0:07) so the knocker who 'forgot his key' isn't Hale. Jump scare 22.25 s: its face at the peephole. Vote card 24.3-33.2 s. Re-rendered 2026-11-28 with the new hand-drawn Visitor (engine/characters.py). Posted early (06:11 Stockholm, 2026-11-29) at Samir's request, with keyword-first title and 'A or B?'-first captions from the 2026-11-29 analysis.",
+   "posts": {
+    "youtube": {
+     "video_id": "xP4_8YVSh54",
+     "url": "https://www.youtube.com/shorts/xP4_8YVSh54",
+     "posted": "2026-11-29",
+     "via": "buffer",
+     "buffer_post_id": "6b0bb3e45d4376bde3064c6e",
+     "title": "Never Open the Door After 3 AM | Night Shift Rules Ep 1 #Shorts"
+    },
+    "tiktok": {
+     "posted": "2026-11-29",
+     "via": "buffer",
+     "buffer_post_id": "6b0bb3eac2c05b6cf4ccb235",
+     "cover_offset_ms": 22600,
+     "video_id": "7713456562982948135",
+     "url": "https://tiktok.com/@cortex_creator/video/7713456562982948135"
+    },
+    "instagram": {
+     "media_id": "18123480370969771",
+     "permalink": "https://www.instagram.com/reel/DgUDH7GJ9AT/",
+     "posted": "2026-11-29",
+     "via": "windsor",
+     "pinned_comment_id": "18122213224991756",
+     "cover_offset_ms": 22600
+    }
+   },
+   "vote_count_on_or_after": "2026-11-30"
+  },
+  {
+   "ep": "ns02",
+   "slug": "ns02-a-opened",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-11-29",
+   "video": "whatif-fc/videos/ns02-a-opened.mp4",
+   "duration_s": 26.0,
+   "branch_of": "ns01-the-knock",
+   "branch": "A",
+   "choice": {
+    "question": "Do you look inside Room 9?",
+    "A": "LOOK INSIDE",
+    "B": "DON'T LOOK",
+    "keywords": {
+     "A": [
+      "LOOK INSIDE",
+      "LOOK IN",
+      "LOOK",
+      "GO IN",
+      "OPEN IT",
+      "ENTER"
+     ],
+     "B": [
+      "DON'T LOOK",
+      "DONT LOOK",
+      "DO NOT LOOK",
+      "NOT LOOK",
+      "DON'T",
+      "RUN",
+      "LEAVE",
+      "BACK TO THE OFFICE",
+      "LOCK"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "Frame 1 = its face at the peephole (recap, growth rule 11), hook 'YOU OPENED THE DOOR.' Plant: key ring 3.3-6.0 s, key 9 missing (tag left). Scare 16.48 s (Room 9's door flies open), 'A OR B? COMMENT NOW' banner at the scare, vote card 18.6-23.6 s. Cover = 17.0 s."
+  },
+  {
+   "ep": "ns02",
+   "slug": "ns02-b-stayed",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-11-29",
+   "video": "whatif-fc/videos/ns02-b-stayed.mp4",
+   "duration_s": 26.0,
+   "branch_of": "ns01-the-knock",
+   "branch": "B",
+   "choice": {
+    "question": "It said your name. Do you answer?",
+    "A": "ANSWER",
+    "B": "HANG UP",
+    "keywords": {
+     "A": [
+      "ANSWER",
+      "ANSWER IT",
+      "SAY IT",
+      "SAY MY NAME",
+      "TALK",
+      "REPLY",
+      "RESPOND"
+     ],
+     "B": [
+      "HANG UP",
+      "HANGUP",
+      "HANG",
+      "DON'T ANSWER",
+      "DONT ANSWER",
+      "DO NOT ANSWER",
+      "NOT ANSWER",
+      "DON'T",
+      "IGNORE",
+      "UNPLUG"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "note": "Frame 1 = its face at the peephole pulling back, hook 'YOU DIDN'T OPEN THE DOOR.' Plant: monitor 1.3-3.4 s, it walks into Room 9. Phone LCD 'ROOM 9' 4.2-7.6 s. Scare 16.75 s (face fills Room 9's camera), 'A OR B? COMMENT NOW' at the scare, vote card 18.9-23.8 s. Cover = 17.1 s."
   }
+ ],
+ "accounts": {
+  "youtube": {
+   "connector": "youtube",
+   "account": "123277",
+   "name": "mindshift049@gmail.com"
+  },
+  "instagram": {
+   "connector": "instagram",
+   "account": "17841412980483195",
+   "name": "3_am._3sa"
+  },
+  "tiktok": {
+   "connector": "tiktok_organic",
+   "account": "_0007XvPtDyTzVplU5LwZAxr8xB8teYDNI3J",
+   "name": "Cortex",
+   "note": "comments only, no upload via Windsor"
+  },
+  "buffer": {
+   "organization": "6b08120300b5fa4c6b2ad496",
+   "channels": {
+    "youtube": "6b0812a68541f09ecbae044b",
+    "tiktok": "6b0812f48541f09ecbae08e8",
+    "instagram": "6b0812758541f09ecbae00f2"
+   },
+   "note": "Buffer free plan: 3 channels, 10 scheduled posts. YouTube uploads work here (create_post, metadata.youtube.type short)."
+  }
+ },
+ "analytics": {
+  "ep001-el-viejo": {
+   "checked": "2026-11-27",
+   "instagram": {
+    "permalink": "https://www.instagram.com/reel/DgKp1U4v0eE/",
+    "views": 170,
+    "reach": 135,
+    "avg_watch_s": 8.6,
+    "skip_rate_3s": 0.493,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0
+   },
+   "tiktok": {
+    "video_id": "7712106998359149846",
+    "views": 756,
+    "avg_watch_s": 7.49,
+    "full_watch_rate": 0.115,
+    "likes": 9,
+    "comments": 0,
+    "shares": 1,
+    "favorites": 1,
+    "new_followers": 1,
+    "retention": {
+     "1": 0.66,
+     "2": 0.51,
+     "3": 0.44,
+     "4": 0.35,
+     "5": 0.26,
+     "8": 0.19,
+     "13": 0.15,
+     "20": 0.11,
+     "31": 0.09
+    }
+   },
+   "takeaway": "74% gone by 5 s (static abstract opener + slow 'Ten minutes earlier' bridge); flat after 8 s. 0 organic comments on an open question.",
+   "youtube": {
+    "video_id": "5JpBmkIsxeg",
+    "views": 1531,
+    "likes": 19,
+    "comments": 0,
+    "engagement_rate_pct": 1.24,
+    "source": "Buffer metrics (Windsor youtube has no rows for these videos)"
+   },
+   "latest_2026-11-28": {
+    "checked": "2026-11-28 17:40 UTC",
+    "youtube": {
+     "views": 1757,
+     "likes": 19,
+     "comments": 0
+    },
+    "tiktok": {
+     "views": 757,
+     "avg_watch_s": 7.49,
+     "full_watch_rate": 0.115,
+     "comments": 0,
+     "shares": 1,
+     "new_followers": 1
+    },
+    "instagram": {
+     "views": 170,
+     "avg_watch_s": 8.6,
+     "skip_rate_3s": 0.49,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0
+    }
+   }
+  },
+  "ep002-teos-side": {
+   "checked": "2026-11-27",
+   "instagram": {
+    "permalink": "https://www.instagram.com/reel/DgMvPsyhMto/",
+    "views": 2088,
+    "reach": 1325,
+    "avg_watch_s": 19.5,
+    "skip_rate_3s": 0.265,
+    "likes": 34,
+    "comments": 4,
+    "shares": 0,
+    "saves": 0
+   },
+   "tiktok": {
+    "video_id": "7712423671926738198",
+    "views": 700,
+    "avg_watch_s": 10.78,
+    "full_watch_rate": 0.196,
+    "likes": 8,
+    "comments": 1,
+    "shares": 0,
+    "favorites": 0,
+    "new_followers": 0,
+    "retention": {
+     "1": 0.76,
+     "2": 0.59,
+     "3": 0.47,
+     "4": 0.39,
+     "5": 0.33,
+     "8": 0.26,
+     "13": 0.22,
+     "20": 0.18,
+     "31": 0.15
+    }
+   },
+   "youtube": {
+    "video_id": "67ZEb_wNQDc",
+    "views": 1404,
+    "likes": 15,
+    "comments": 1,
+    "engagement_rate_pct": 1.14,
+    "source": "Buffer metrics"
+   },
+   "takeaway": "Moving hook + binary question worked: IG skip rate 49%->27%, avg watch 8.6->19.0 s, 11x the views, 4 comments. TikTok full-watch 11.5%->19.7%, 8 s retention 18%->26%. Biggest loss is still 1-4 s (76%->39%). Day 2: IG kept growing (2088 views, 19.5 s avg); TikTok stalled at 700; YouTube ~1.4k views each for ep001/ep002 via Buffer.",
+   "latest_2026-11-28": {
+    "checked": "2026-11-28 17:40 UTC",
+    "youtube": {
+     "views": 1404,
+     "likes": 15,
+     "comments": 1
+    },
+    "tiktok": {
+     "views": 701,
+     "avg_watch_s": 10.81,
+     "full_watch_rate": 0.197,
+     "comments": 1,
+     "shares": 0,
+     "new_followers": 0
+    },
+    "instagram": {
+     "views": 2093,
+     "avg_watch_s": 19.5,
+     "skip_rate_3s": 0.265,
+     "likes": 34,
+     "comments": 4,
+     "shares": 0,
+     "saves": 0
+    }
+   }
+  },
+  "ep003-the-tape": {
+   "checked": "2026-11-28 01:50 UTC (~8 h after posting)",
+   "instagram": {
+    "permalink": "https://www.instagram.com/reel/DgQOz9ITFqX/",
+    "views": 148,
+    "reach": 112,
+    "avg_watch_s": 12.0,
+    "skip_rate_3s": 0.27,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "tiktok": {
+    "video_id": "7712906528420056359",
+    "views": 614,
+    "avg_watch_s": 16.69,
+    "full_watch_rate": 0.236,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "new_followers": 0,
+    "profile_views": 0
+   },
+   "takeaway": "Best TikTok retention so far (16.7 s avg, 23.6% full) but the fewest views (614): retention went up every episode while reach went down. 0 shares/saves/profile visits.",
+   "latest_2026-11-28": {
+    "checked": "2026-11-28 17:40 UTC (~24 h)",
+    "youtube": {
+     "views": 1244,
+     "likes": 17,
+     "comments": 0
+    },
+    "tiktok": {
+     "views": 624,
+     "avg_watch_s": 16.66,
+     "full_watch_rate": 0.236,
+     "likes": 10,
+     "comments": 0,
+     "shares": 0,
+     "new_followers": 0
+    },
+    "instagram": {
+     "views": 151,
+     "avg_watch_s": 11.8,
+     "skip_rate_3s": 0.281,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0
+    },
+    "per_1k_views_all_platforms": {
+     "comments": 0.5,
+     "shares": 0.0
+    },
+    "takeaway": "At 24 h: YouTube 1,244 views (YT is now the biggest platform for every episode), TikTok 624 / 16.7 s avg / 23.6% full (best retention), IG 151. Comments+shares per 1k views ~0.5 / 0: confirms the engagement bottleneck the horror+vote switch targets."
+   }
+  },
+  "summary-2026-11-28": "Analysis for Samir's switch to horror: retention improved every episode (TikTok avg watch 7.5 -> 10.8 -> 16.7 s; IG skip 49% -> 27%), but reach didn't (TikTok 757 -> 701 -> 614 views). Shares, saves and profile visits ~0 everywhere, ~1 new follower total, 0 real vote comments except '1'. Bottleneck = engagement signals (comments, shares, follows), not watch time. Response: horror + A/B comment vote every episode.",
+  "ep004-the-offer": {
+   "checked": "2026-11-29 05:00 UTC (~11 h)",
+   "youtube": {
+    "note": "Windsor per-video YouTube read timed out twice; read again next run"
+   },
+   "tiktok": {
+    "video_id": "7713277925377854753",
+    "views": 758,
+    "avg_watch_s": 7.22,
+    "full_watch_rate": 0.086,
+    "retention": {
+     "1s": 0.6,
+     "2s": 0.42,
+     "3s": 0.36,
+     "5s": 0.23,
+     "8s": 0.17
+    },
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   },
+   "instagram": {
+    "views": 174,
+    "reach": 136,
+    "avg_watch_s": 12.4,
+    "skip_rate_3s": 0.444,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0
+   },
+   "takeaway": "Weakest hook of the arc: 60% still there at 1 s (ep003: 83%), 36% at 3 s (ep003: 61%). A pen on a contract isn't a scroll-stopper.",
+   "latest_2026-11-29": {
+    "checked": "2026-11-29 17:40 UTC (~24 h)",
+    "youtube": {
+     "views": 224,
+     "likes": 4,
+     "comments": 0
+    },
+    "tiktok": {
+     "views": 767,
+     "avg_watch_s": 7.26,
+     "full_watch_rate": 0.087
+    },
+    "instagram": {
+     "views": 175,
+     "avg_watch_s": 12.4,
+     "skip_rate_3s": 0.44
+    },
+    "takeaway": "Weakest YouTube episode (224 views vs 1.2-1.8k for ep001-003): the prop opener lost on every platform."
+   }
+  },
+  "analysis-2026-11-29": {
+   "asked_by": "Samir: 'analyse the views and make it better so we get more views'",
+   "findings": [
+    "TikTok: every video stops at 620-760 views, 99-100% from For You, 80-95% of viewers in Sweden. That is TikTok's first test batch; none got pushed further because likes ~1%, comments 0-1, shares 0-1, profile views 0.",
+    "TikTok first 3 s decide everything: still watching at 3 s = 44% / 47% / 61% / 36% (ep001-004). The episode with the best 3 s hold (ep003) had the best average watch (16.7 s); ep004's weak hook fell back to 7.2 s.",
+    "Only 9-17% are still watching at 25 s, yet every episode spent its last 8-9 s on a question/vote card: the ending is seen by <1 in 6 viewers, so the call to comment barely lands.",
+    "YouTube is the biggest platform (1,244-1,757 views per episode), 97% from the Shorts feed, global audience (US ~40%, then Indonesia, India, Philippines). Likes ~1%, comments ~0.",
+    "Instagram: 150-175 views per Reel, except ep002 at 2,093 views (posted 10:03 Stockholm, by hand in the app; others were 14:37/18:37 via API). One data point, but worth testing a morning slot.",
+    "Shares/saves/follows are ~0 everywhere: nothing gave a stranger a reason to send it or follow. Football 'Part N' stories required earlier parts."
+   ],
+   "changes": [
+    "Shorter episodes (24-28 s) with the vote asked at the jump scare and a 4-5 s vote card",
+    "Caption/title lead with the hook keywords and 'A or B?'",
+    "Cover frame set to the scare face on TikTok/IG",
+    "Hook must hold >=60% at 3 s: a face/figure/impact in frame 1, never a prop",
+    "Comment-bait line on screen at the scare ('Comment A or B NOW')",
+    "Send-to-a-friend line in captions",
+    "Next-episode tease in pinned comment"
+   ]
+  },
+  "ns01-the-knock": {
+   "checked": "2026-11-29 17:40 UTC (~12 h; YouTube metrics from Buffer at 13:20 UTC, ~8 h)",
+   "youtube": {
+    "views": 1128,
+    "likes": 16,
+    "comments": 5,
+    "engagement_rate_pct": 1.86,
+    "source": "Buffer metrics"
+   },
+   "tiktok": {
+    "video_id": "7713456562982948135",
+    "views": 779,
+    "avg_watch_s": 6.98,
+    "full_watch_rate": 0.037,
+    "retention": {
+     "1s": 0.77,
+     "2s": 0.52,
+     "3s": 0.39,
+     "5s": 0.21,
+     "8s": 0.13,
+     "25s": 0.07
+    },
+    "likes": 18,
+    "comments": 1,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 142,
+    "avg_watch_s": 9.3,
+    "skip_rate_3s": 0.508,
+    "likes": 4,
+    "comments": 1,
+    "comments_note": "likely our own pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 4.4,
+    "tiktok_comments": 1.3,
+    "instagram_comments": 0,
+    "shares_all": 0
+   },
+   "takeaway": "Horror + vote works on YouTube: 5 comments in ~8 h (4.4 per 1k views, every earlier episode 0-0.7). TikTok likes 2.3% (best yet) but the 3 s hold fell to 39% (target 60%): ns01 opened on a grey, small CCTV figure. ns02 opens on the face, full colour, at 26 s instead of 33.8 s."
+  }
+ }
 }

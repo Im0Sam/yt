@@ -1,0 +1,539 @@
+{
+ "id": "ns02-a",
+ "slug": "ns02-a-opened",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns01-the-knock",
+ "branch": "A",
+ "title_internal": "Night Shift Rules 2A: The Keys",
+ "duration": 26.0,
+ "voice": "am_michael",
+ "seed": 102,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 2 · YOU VOTED: A",
+  "badge_until": 3.2
+ },
+ "hook": {
+  "line1": "YOU OPENED",
+  "line2": "THE DOOR.",
+  "until": 2.4,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "You opened the door.",
+   "caption": "YOU OPENED THE DOOR.",
+   "hl": [
+    "DOOR."
+   ],
+   "anchor": 0.3,
+   "speed": 1.15
+  },
+  {
+   "text": "Nothing was there.",
+   "caption": "NOTHING WAS THERE.",
+   "hl": [
+    "NOTHING"
+   ],
+   "anchor": 1.45,
+   "speed": 1.2
+  },
+  {
+   "text": "Just Hale's keys, on the carpet.",
+   "caption": "JUST HALE'S KEYS, ON THE CARPET.",
+   "hl": [
+    "KEYS,"
+   ],
+   "anchor": 3.35,
+   "speed": 1.25
+  },
+  {
+   "text": "Every key, but one.",
+   "caption": "EVERY KEY… BUT ONE.",
+   "hl": [
+    "ONE."
+   ],
+   "anchor": 4.9,
+   "speed": 1.1
+  },
+  {
+   "text": "Then Room 9's light came on.",
+   "caption": "THEN ROOM 9'S LIGHT CAME ON.",
+   "hl": [
+    "LIGHT"
+   ],
+   "anchor": 6.1,
+   "speed": 1.25
+  },
+  {
+   "text": "Rule two. If Room 9's light is on, don't look.",
+   "caption": "RULE 2: IF ROOM 9'S LIGHT IS ON, DON'T LOOK.",
+   "hl": [
+    "LOOK."
+   ],
+   "anchor": 8.1,
+   "speed": 1.3
+  },
+  {
+   "text": "Help me. It took my keys.",
+   "caption": "\"HELP ME. IT TOOK MY KEYS.\"",
+   "hl": [
+    "KEYS."
+   ],
+   "anchor": 10.4,
+   "speed": 1.0,
+   "voice": "bm_lewis",
+   "pitch": -3,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "Hale's voice. From inside Room 9.",
+   "caption": "HALE'S VOICE. FROM INSIDE ROOM 9.",
+   "hl": [
+    "INSIDE"
+   ],
+   "anchor": 12.6,
+   "speed": 1.3
+  },
+  {
+   "text": "Then the light went out.",
+   "caption": "THEN THE LIGHT WENT OUT.",
+   "hl": [
+    "OUT."
+   ],
+   "anchor": 15.2,
+   "speed": 1.1
+  },
+  {
+   "text": "Come in.",
+   "caption": "\"COME IN.\"",
+   "hl": [
+    "IN."
+   ],
+   "anchor": 16.55,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "Do you look inside Room 9?",
+   "caption": "DO YOU LOOK INSIDE ROOM 9?",
+   "hl": [
+    "LOOK"
+   ],
+   "anchor": 18.7,
+   "speed": 1.2
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode three.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 3.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 20.5,
+   "speed": 1.25
+  },
+  {
+   "text": "Count Hale's keys before you vote.",
+   "caption": "COUNT HALE'S KEYS BEFORE YOU VOTE.",
+   "hl": [
+    "KEYS"
+   ],
+   "anchor": 23.65,
+   "speed": 1.2
+  }
+ ],
+ "choice": {
+  "question": "Do you look inside Room 9?",
+  "A": "LOOK INSIDE",
+  "B": "DON'T LOOK",
+  "keywords": {
+   "A": [
+    "LOOK INSIDE",
+    "LOOK IN",
+    "LOOK",
+    "GO IN",
+    "OPEN IT",
+    "ENTER"
+   ],
+   "B": [
+    "DON'T LOOK",
+    "DONT LOOK",
+    "DO NOT LOOK",
+    "NOT LOOK",
+    "DON'T",
+    "RUN",
+    "LEAVE",
+    "BACK TO THE OFFICE",
+    "LOCK"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": 0.3,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    1.3,
+    0.3
+   ],
+   [
+    1.35,
+    0.9
+   ],
+   [
+    3.25,
+    0.9
+   ],
+   [
+    3.3,
+    0.15
+   ],
+   [
+    6.0,
+    0.15
+   ],
+   [
+    6.05,
+    0.6
+   ],
+   [
+    8.0,
+    0.6
+   ],
+   [
+    8.05,
+    0
+   ],
+   [
+    10.2,
+    0
+   ],
+   [
+    10.25,
+    0.25
+   ],
+   [
+    13.4,
+    0.25
+   ],
+   [
+    13.45,
+    0
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.3,
+    0.12
+   ],
+   [
+    6.0,
+    0.16
+   ],
+   [
+    10.2,
+    0.24
+   ],
+   [
+    13.4,
+    0.3
+   ],
+   [
+    15.3,
+    0.12
+   ],
+   [
+    16.4,
+    0.4
+   ],
+   [
+    18.6,
+    0.2
+   ],
+   [
+    26,
+    0.15
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.3,
+    41.2
+   ],
+   [
+    10.2,
+    41.2
+   ],
+   [
+    13.4,
+    43.7
+   ],
+   [
+    16.4,
+    46.2
+   ],
+   [
+    18.6,
+    41.2
+   ],
+   [
+    26,
+    41.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "static",
+    "t": 0.0,
+    "gain": 0.6,
+    "dur": 0.3
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.2
+   },
+   {
+    "type": "thump",
+    "t": 0.3,
+    "gain": 0.6,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "creak",
+    "t": 1.3,
+    "gain": 0.6,
+    "dur": 0.9,
+    "f0": 140,
+    "f1": 260
+   },
+   {
+    "type": "thump",
+    "t": 2.1,
+    "gain": 0.4,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3,
+    "dur": 0.4,
+    "lo": 2500,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 3.3,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "riser",
+    "t": 3.6,
+    "gain": 0.15,
+    "dur": 1.3
+   },
+   {
+    "type": "thump",
+    "t": 4.9,
+    "gain": 0.45,
+    "dur": 0.35,
+    "f": 48
+   },
+   {
+    "type": "static",
+    "t": 6.55,
+    "gain": 0.35,
+    "dur": 0.35
+   },
+   {
+    "type": "thump",
+    "t": 6.6,
+    "gain": 0.5,
+    "dur": 0.3,
+    "f": 900
+   },
+   {
+    "type": "whoosh",
+    "t": 7.9,
+    "gain": 0.25,
+    "dur": 0.4,
+    "lo": 2500,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 8.0,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "footsteps",
+    "t": 10.25,
+    "n": 14,
+    "step": 0.22,
+    "gain": 0.35
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.4,
+    "until": 15.2,
+    "period": 0.95,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.4,
+    "gain": 0.2,
+    "dur": 2.2
+   },
+   {
+    "type": "creak",
+    "t": 13.9,
+    "gain": 0.4,
+    "dur": 1.2,
+    "f0": 150,
+    "f1": 210
+   },
+   {
+    "type": "static",
+    "t": 15.35,
+    "gain": 0.3,
+    "dur": 0.2
+   },
+   {
+    "type": "riser",
+    "t": 15.6,
+    "gain": 0.35,
+    "dur": 0.85
+   },
+   {
+    "type": "sting",
+    "t": 16.48,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "static",
+    "t": 16.48,
+    "gain": 0.7,
+    "dur": 0.6
+   },
+   {
+    "type": "thump",
+    "t": 16.48,
+    "gain": 0.7,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "whoosh",
+    "t": 18.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 18.7,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "creak",
+    "t": 21.8,
+    "gain": 0.3,
+    "dur": 1.2,
+    "f0": 150,
+    "f1": 210
+   },
+   {
+    "type": "whoosh",
+    "t": 23.5,
+    "gain": 0.3,
+    "dur": 0.4,
+    "lo": 2500,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 23.6,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 25.4,
+    "gain": 0.4,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "Never Look Inside Room 9 | Night Shift Rules Ep 2",
+  "description": "You opened the door. The hall was empty, except for the manager's keys. Every key but one. Then Room 9's light came on.\nNight Shift Rules, Episode 2. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nDo you look inside Room 9? Comment A (look inside) or B (don't look). Most votes decides Episode 3 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "room 9",
+   "3am"
+  ],
+  "hook": "You opened the door. Nothing was there, except the manager's keys. Every key but one.",
+  "cover_offset_ms": 17000,
+  "pinned_comment": "Count the keys at 0:05 👀 which one is missing? Then vote: A = LOOK INSIDE, B = DON'T LOOK. Most votes decides Episode 3. Follow so you don't miss what's in Room 9."
+ }
+}

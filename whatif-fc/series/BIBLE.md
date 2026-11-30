@@ -39,6 +39,11 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
 - **Room 9:** right-hand door at z=15 in `corridor` (its number plate is drawn by `horror.room_door`). Inside (CAM 07):
   bed, nightstand, lamp, a beige phone whose receiver can hang off the stand (`horror.room9_cam`). The office has a beige
   desk phone with a green LCD caller display (`horror.desk_phone`) and a CRT security monitor (`horror.crt` + `offscreen`).
+- The Wren Motel exterior (`horror.motel_front`): long low block of rooms, pole sign with red neon WREN / MOTEL and a
+  green VACANCY; the parking lot camera CAM 01 (`horror.lot_cam`) has a sodium lamp on a pole; Hale's car is a boxy
+  dark-grey old sedan (`horror.car`). Office deadbolt close-up `horror.deadbolt`; door forced open on its chain
+  `horror.door_chain_gap`; the torn bottom half of Hale's note `horror.torn_note` (ns03-a: rules 4 and 5);
+  caller-ID close-up `horror.lcd_close`. `room9_cam(lamp=0)` = Room 9 dark.
 - New characters get a one-line visual description here.
 
 ## Episode formula (horror + vote)
@@ -105,6 +110,10 @@ viewers reach 25 s, but every episode spent its last 8–9 s on the question car
     the vote format works there. TikTok 3 s hold 39% (77% at 1 s, 52% at 2 s): the grey, small CCTV opener lost people.
     From ns02: frame 1 is the Visitor's face, big and lit, with a hit at 0.3 s; a hard cut by 1.3 s. Vote card helper:
     `horror.vote_card`; scare banner: `horror.ask_now`.
+15b. **Data 2026-11-30 (ns01 vote, ~36 h):** 6 votes, all B (the cautious option): YouTube 5, TikTok 1, Instagram 0.
+    YouTube is where votes come from (4.1 comments per 1k views); Instagram has given no real comments on any horror
+    episode. Viewers pick "safe" when asked cold, so keep the safe option dangerous too, and keep a clue that argues
+    for the risky one.
 15. **Track it:** every run records TikTok retention at 1/3/5/8 s and comments + shares per 1k views per platform.
     If a rule here stops paying off, change it and note why.
 

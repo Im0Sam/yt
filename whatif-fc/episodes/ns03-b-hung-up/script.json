@@ -1,0 +1,507 @@
+{
+ "id": "ns03-b",
+ "slug": "ns03-b-hung-up",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns02-b-stayed",
+ "branch": "B",
+ "title_internal": "Night Shift Rules 3B: The Key",
+ "duration": 26.0,
+ "voice": "am_michael",
+ "seed": 113,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 3 · YOU VOTED: B",
+  "badge_until": 3.2
+ },
+ "hook": {
+  "line1": "YOU HUNG UP.",
+  "line2": "HALE CAME BACK.",
+  "until": 1.3,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "You hung up.",
+   "caption": "YOU HUNG UP.",
+   "hl": [
+    "UP."
+   ],
+   "anchor": 0.3,
+   "speed": 1.15
+  },
+  {
+   "text": "Room 9 went dark.",
+   "caption": "ROOM 9 WENT DARK.",
+   "hl": [
+    "DARK."
+   ],
+   "anchor": 1.45,
+   "speed": 1.2
+  },
+  {
+   "text": "At 3:33, headlights pulled in.",
+   "caption": "3:33 A.M. HEADLIGHTS PULLED IN.",
+   "hl": [
+    "HEADLIGHTS"
+   ],
+   "anchor": 3.3,
+   "speed": 1.3
+  },
+  {
+   "text": "It was Mr. Hale. Keys on his belt.",
+   "caption": "IT WAS MR. HALE. KEYS ON HIS BELT.",
+   "hl": [
+    "KEYS"
+   ],
+   "anchor": 5.5,
+   "speed": 1.3
+  },
+  {
+   "text": "P.S. I always have my key.",
+   "caption": "P.S. I ALWAYS HAVE MY KEY.",
+   "hl": [
+    "KEY."
+   ],
+   "anchor": 7.9,
+   "speed": 1.15
+  },
+  {
+   "text": "It's me. I've got my key.",
+   "caption": "\"IT'S ME. I'VE GOT MY KEY.\"",
+   "hl": [
+    "KEY.\""
+   ],
+   "anchor": 9.8,
+   "speed": 1.0,
+   "voice": "bm_lewis",
+   "pitch": -3,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "Then the lock turned.",
+   "caption": "THEN THE LOCK TURNED.",
+   "hl": [
+    "TURNED."
+   ],
+   "anchor": 12.1,
+   "speed": 1.15
+  },
+  {
+   "text": "But on camera, Hale was still out by his car.",
+   "caption": "BUT ON CAMERA, HALE WAS STILL OUT BY HIS CAR.",
+   "hl": [
+    "STILL"
+   ],
+   "anchor": 14.25,
+   "speed": 1.38
+  },
+  {
+   "text": "Let me in.",
+   "caption": "\"LET ME IN.\"",
+   "hl": [
+    "IN.\""
+   ],
+   "anchor": 16.55,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "The chain won't hold. Run to Hale, or hold the door?",
+   "caption": "THE CHAIN WON'T HOLD. RUN TO HALE, OR HOLD THE DOOR?",
+   "hl": [
+    "HALE,",
+    "DOOR?"
+   ],
+   "anchor": 18.7,
+   "speed": 1.3
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode four.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 4.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 21.4,
+   "speed": 1.35
+  },
+  {
+   "text": "Look at his shadow before you vote.",
+   "caption": "LOOK AT HIS SHADOW BEFORE YOU VOTE.",
+   "hl": [
+    "SHADOW"
+   ],
+   "anchor": 23.75,
+   "speed": 1.25
+  }
+ ],
+ "choice": {
+  "question": "The chain won't hold. What do you do?",
+  "A": "RUN TO HALE",
+  "B": "HOLD THE DOOR",
+  "keywords": {
+   "A": [
+    "RUN TO HALE",
+    "RUN",
+    "GO TO HALE",
+    "TO HALE",
+    "HALE",
+    "GET OUT",
+    "LEAVE",
+    "ESCAPE"
+   ],
+   "B": [
+    "HOLD THE DOOR",
+    "HOLD",
+    "HOLD IT",
+    "STAY",
+    "PUSH",
+    "BLOCK",
+    "BARRICADE",
+    "SHUT IT",
+    "CLOSE IT"
+   ]
+  },
+  "tie_break": "B"
+ },
+ "sound": {
+  "rain": 0.25,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    1.3,
+    0.3
+   ],
+   [
+    1.35,
+    0.0
+   ],
+   [
+    3.2,
+    0.0
+   ],
+   [
+    5.4,
+    0.0
+   ],
+   [
+    7.8,
+    0.15
+   ],
+   [
+    9.6,
+    0.15
+   ],
+   [
+    14.2,
+    0.15
+   ],
+   [
+    16.3,
+    0.15
+   ],
+   [
+    16.35,
+    0
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.3,
+    0.12
+   ],
+   [
+    3.2,
+    0.1
+   ],
+   [
+    5.4,
+    0.15
+   ],
+   [
+    9.6,
+    0.22
+   ],
+   [
+    12.0,
+    0.28
+   ],
+   [
+    14.2,
+    0.12
+   ],
+   [
+    16.5,
+    0.4
+   ],
+   [
+    18.6,
+    0.2
+   ],
+   [
+    26,
+    0.15
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.3,
+    41.2
+   ],
+   [
+    9.6,
+    41.2
+   ],
+   [
+    12.0,
+    43.7
+   ],
+   [
+    16.5,
+    46.2
+   ],
+   [
+    18.6,
+    41.2
+   ],
+   [
+    26,
+    41.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "static",
+    "t": 0.0,
+    "gain": 0.6,
+    "dur": 0.3
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.0
+   },
+   {
+    "type": "thump",
+    "t": 0.87,
+    "gain": 0.8,
+    "dur": 0.35,
+    "f": 70
+   },
+   {
+    "type": "thump",
+    "t": 0.87,
+    "gain": 0.4,
+    "dur": 0.12,
+    "f": 900
+   },
+   {
+    "type": "static",
+    "t": 1.3,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "static",
+    "t": 2.2,
+    "gain": 0.3,
+    "dur": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.3,
+    "dur": 1.2,
+    "lo": 200,
+    "hi": 1200
+   },
+   {
+    "type": "thump",
+    "t": 3.2,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 5.4,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "thump",
+    "t": 7.8,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "footsteps",
+    "t": 9.55,
+    "n": 4,
+    "step": 0.25,
+    "gain": 0.3
+   },
+   {
+    "type": "knock",
+    "t": 9.65,
+    "n": 2,
+    "gap": 0.35,
+    "gain": 0.35,
+    "f": 140
+   },
+   {
+    "type": "thump",
+    "t": 12.0,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "creak",
+    "t": 12.5,
+    "gain": 0.45,
+    "dur": 1.1,
+    "f0": 300,
+    "f1": 180
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.6,
+    "dur": 0.2,
+    "f": 220
+   },
+   {
+    "type": "static",
+    "t": 14.2,
+    "gain": 0.35,
+    "dur": 0.3
+   },
+   {
+    "type": "heartbeat",
+    "t": 14.4,
+    "until": 16.3,
+    "period": 0.8,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 15.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "sting",
+    "t": 16.5,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "thump",
+    "t": 16.5,
+    "gain": 0.8,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "static",
+    "t": 16.5,
+    "gain": 0.6,
+    "dur": 0.5
+   },
+   {
+    "type": "knock",
+    "t": 16.55,
+    "n": 1,
+    "gain": 0.6,
+    "f": 90
+   },
+   {
+    "type": "whoosh",
+    "t": 18.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 18.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 23.6,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "static",
+    "t": 25.4,
+    "gain": 0.4,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "Never Let Him In, Even With a Key | Night Shift Rules Ep 3",
+  "description": "You hung up. At 3:33 Mr. Hale pulled into the lot, keys on his belt. Then someone with his voice unlocked your door, while Hale was still standing by his car.\nNight Shift Rules, Episode 3. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nThe chain won't hold. Comment A (run to Hale) or B (hold the door). Most votes decides Episode 4 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "motel horror",
+   "3am"
+  ],
+  "hook": "You hung up. At 3:33 Mr. Hale pulled into the lot. Then someone with his voice unlocked your door, while Hale was still by his car.",
+  "cover_offset_ms": 16900,
+  "pinned_comment": "Look under Hale at 0:06 👀 what's missing? Then vote: A = RUN TO HALE, B = HOLD THE DOOR. Most votes decides Episode 4. Follow so you don't miss who's at the door."
+ }
+}

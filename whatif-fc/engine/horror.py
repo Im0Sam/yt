@@ -626,8 +626,9 @@ def crt(c, t, img, x0=110, y0=360, x1=970, y1=1060, light=0.5):
 
 
 # ---------------------------------------------------------------- Room 9 from its ceiling camera
-def room9_cam(c, t, swing=1.0, fig=0.0):
-    """Motel room seen from a high corner: bed, nightstand, lamp on, phone receiver hanging off the stand on its cord."""
+def room9_cam(c, t, swing=1.0, fig=0.0, lamp=1.0):
+    """Motel room seen from a high corner: bed, nightstand, lamp on, phone receiver hanging off the stand on its cord.
+    lamp 0..1: the bedside lamp (0 = the room goes dark)."""
     c.drawRect(FULL, paint('#2a2418'))
     # floor (perspective)
     p = skia.Path(); p.moveTo(-200, 1500); p.lineTo(1280, 1500); p.lineTo(900, 820); p.lineTo(180, 820); p.close()
@@ -647,8 +648,8 @@ def room9_cam(c, t, swing=1.0, fig=0.0):
     c.drawRect(skia.Rect(820, 720, 960, 900), paint('#2a1a10'))
     c.drawRect(skia.Rect(860, 620, 900, 720), paint('#1a120c'))
     lp_ = skia.Path(); lp_.moveTo(830, 560); lp_.lineTo(930, 560); lp_.lineTo(960, 640); lp_.lineTo(800, 640); lp_.close()
-    c.drawPath(lp_, paint('#f2deb0'))
-    glow(c, 880, 620, 520, '#ffd27a', 0.55)
+    c.drawPath(lp_, paint(mix('#3a3428', '#f2deb0', lamp)))
+    glow(c, 880, 620, 520, '#ffd27a', 0.55 * lamp)
     # phone on the stand, receiver hanging on its coiled cord, swinging
     c.drawRect(skia.Rect(890, 690, 950, 720), paint('#cfc3a8'))
     ang = 0.35 * swing * math.sin(t * 2.6)
@@ -662,3 +663,193 @@ def room9_cam(c, t, swing=1.0, fig=0.0):
     if fig > 0:
         from characters import visitor as _v
         _v(c, 540, 1300, 1150, t, view='front', light=0.6, alpha=fig, rim_a=0.3)
+    if lamp < 1:
+        c.drawRect(FULL, paint('#000000', 0.82 * (1 - lamp)))
+
+
+
+# ================================================================ added for ns03 (lot, car, lock, chain, torn note, LCD)
+def _poly(c, pts, p):
+    path = skia.Path(); path.moveTo(*pts[0]); [path.lineTo(*q) for q in pts[1:]]; path.close()
+    c.drawPath(path, p)
+
+
+def car(c, x, y, sc, t, head=1.0, light=0.5, shadow=1.0):
+    """Boxy old sedan seen from the front-left 3/4; (x, y) = middle of the front bumper on the ground."""
+    L = lambda h: mix('#000000', h, light)
+    c.save(); c.translate(x, y); c.scale(sc, sc)
+    if shadow > 0:
+        c.drawOval(skia.Rect(-260, -30, 520, 60), paint('#000000', 0.75 * shadow, blur=18))
+    _poly(c, [(-230, -40), (230, -40), (480, -70), (480, -200), (230, -190), (-230, -190)], paint(L('#2b3036')))   # body
+    _poly(c, [(230, -40), (480, -70), (480, -200), (230, -190)], paint(L('#22262b')))                              # side
+    _poly(c, [(-170, -190), (170, -190), (130, -300), (-130, -300)], paint(L('#1b1e22')))                          # cabin front
+    _poly(c, [(-150, -200), (150, -200), (118, -288), (-118, -288)], paint(mix('#0b1016', '#4a6070', light * 0.5)))  # windscreen
+    _poly(c, [(170, -190), (420, -195), (380, -290), (130, -300)], paint(L('#1f2328')))                            # roof side
+    c.drawRect(skia.Rect(-230, -70, 230, -40), paint(L('#8a8d90')))                                                # bumper
+    for wx in (-170, 170, 420):
+        c.drawOval(skia.Rect(wx - 45, -60, wx + 45, 0), paint('#0b0b0b'))
+    for hx in (-170, 170):
+        c.drawOval(skia.Rect(hx - 42, -140, hx + 42, -96), paint(mix('#3a3a30', '#fff6d8', head)))
+        if head > 0.05:
+            glow(c, hx, -118, 220, '#fff6d8', 0.6 * head)
+    c.restore()
+    if head > 0.05:   # beams on the asphalt
+        for hx in (-170, 170):
+            p = skia.Paint(AntiAlias=True)
+            p.setShader(rad_shader(x + hx * sc, y + 40 * sc, 700 * sc, [('#fff6d8', 0.35 * head), ('#fff6d8', 0.0)]))
+            _poly(c, [(x + (hx - 30) * sc, y - 100 * sc), (x + (hx + 30) * sc, y - 100 * sc),
+                      (x + (hx + 420) * sc, y + 700 * sc), (x + (hx - 420) * sc, y + 700 * sc)], p)
+
+
+def motel_front(c, t, cam_y=0.0, vacancy=1.0, light=1.0):
+    """Night exterior: dark sky, the long low motel with lit doors, the red WREN MOTEL neon and a green VACANCY sign."""
+    sky(c, '#020308', '#0b1220', 0, 1100)
+    c.save(); c.translate(0, cam_y)
+    # building
+    c.drawRect(skia.Rect(-400, 700, W + 400, 1120), paint(mix('#000000', '#2a2a22', light)))
+    c.drawRect(skia.Rect(-400, 660, W + 400, 710), paint(mix('#000000', '#3a2a1a', light)))
+    for k in range(9):
+        dx = -260 + k * 190
+        c.drawRect(skia.Rect(dx, 820, dx + 80, 1110), paint(mix('#000000', '#3a2618', light)))
+        if k % 3 == 1:
+            glow(c, dx + 130, 780, 70, '#ffd27a', 0.35 * light)
+            c.drawRect(skia.Rect(dx + 110, 860, dx + 170, 940), paint(mix('#000000', '#ffd27a', 0.6 * light)))
+    # pole sign
+    c.drawRect(skia.Rect(780, 260, 800, 700), paint('#151515'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(470, 230, 1030, 470), 20, 20), paint('#120c0c'))
+    neon_text(c, 'WREN', 750, 340, 120, '#ff3030', on=0.85 + 0.15 * flicker(t, 5))
+    neon_text(c, 'MOTEL', 750, 450, 110, '#ff3030', on=0.85 + 0.15 * flicker(t, 6))
+    neon_text(c, 'VACANCY', 750, 560, 80, '#3cff6a', on=vacancy)
+    c.restore()
+    # asphalt
+    g = skia.Paint(); g.setShader(lin_shader(0, 1120 + cam_y, 0, H, ['#0c0c0e', '#17171a']))
+    c.drawRect(skia.Rect(-400, 1120 + cam_y, W + 400, H + 400), g)
+    for k in range(6):
+        x0 = -300 + k * 300
+        c.drawLine(x0 + 120, 1130 + cam_y, x0 - 200, H + 200, paint('#d8d2b0', 0.18, stroke=10))
+
+
+def lot_cam(c, t, hale_a=1.0, head=0.8, hale_shadow=0.0):
+    """CAM 01 PARKING from a pole: the car parked under a sodium lamp, Mr. Hale standing next to it.
+    The car throws a long lamp shadow; Hale's shadow strength is hale_shadow (0 = none: the clue)."""
+    c.drawRect(FULL, paint('#0d0d10'))
+    lx, ly = 300, 520           # lamp on a pole, top-left
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(rad_shader(560, 1050, 760, [('#ffb35a', 0.32), ('#ffb35a', 0.0)]))
+    c.drawRect(FULL, p)
+    for k in range(5):          # parking bays
+        x0 = 60 + k * 230
+        c.drawLine(x0, 760, x0 - 120, 1500, paint('#d8d2b0', 0.25, stroke=8))
+    c.drawRect(skia.Rect(lx - 8, ly, lx + 8, 1150), paint('#1a1a1a'))
+    c.drawRect(skia.Rect(lx - 50, ly - 18, lx + 70, ly + 10), paint('#2a2a2a'))
+    glow(c, lx + 10, ly + 10, 120, '#ffb35a', 0.9)
+    # car shadow away from the lamp
+    _poly(c, [(lx - 8, 1150), (lx + 8, 1150), (lx + 330, 1330), (lx + 300, 1345)], paint('#000000', 0.7, blur=4))   # pole shadow
+    _poly(c, [(400, 1185), (760, 1150), (1120, 1330), (700, 1400)], paint('#000000', 0.85, blur=10))
+    car(c, 520, 1180, 0.85, t, head=head, light=0.55, shadow=0.0)
+    hx, hy = 780, 1235
+    if hale_shadow > 0:
+        _poly(c, [(hx - 30, hy), (hx + 30, hy), (hx + 260, hy + 120), (hx + 200, hy + 140)], paint('#000000', 0.55 * hale_shadow, blur=8))
+    if hale_a > 0:
+        from characters import hale as _hale
+        c.save()
+        _hale(c, hx, hy, 330, t, view='front', light=0.7, rim='#ffb35a', rim_a=0.5)
+        c.restore()
+
+
+def deadbolt(c, t, turn=0.0, light=0.5, keys=0.0):
+    """Extreme close-up of the office door's brass deadbolt from inside: the thumb-turn rotates by turn*90 degrees."""
+    sx, sy = shake(t, 4 * keys, freq=45)
+    c.save(); c.translate(sx, sy)
+    d = skia.Paint()
+    d.setShader(lin_shader(0, 0, W, 0, [mix('#000000', '#5a3a22', light), mix('#000000', '#3e2716', light)]))
+    c.drawRect(FULL, d)
+    r = rng_for(77)
+    for k in range(40):
+        xx = r.random() * W
+        c.drawLine(xx, -400, xx + r.random() * 10 - 5, H + 400, paint('#000000', 0.12, stroke=3 + r.random() * 5))
+    cx, cy = 540, 900
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(cx - 210, cy - 330, cx + 210, cy + 330), 60, 60), paint('#000000', 0.5, blur=20))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(cx - 200, cy - 320, cx + 200, cy + 320), 60, 60), paint(mix('#000000', '#b8913a', light * 1.6)))
+    c.drawCircle(cx - 60, cy - 160, 120, paint('#fff1c0', 0.12 * light, blur=30))
+    for sy_ in (-250, 250):
+        c.drawCircle(cx, cy + sy_, 22, paint(mix('#000000', '#6a5428', light * 1.6)))
+        c.drawLine(cx - 16, cy + sy_, cx + 16, cy + sy_, paint('#000000', 0.6, stroke=5))
+    c.drawCircle(cx, cy, 150, paint(mix('#000000', '#8a6a2a', light * 1.8)))
+    c.save(); c.translate(cx, cy); c.rotate(90 * turn)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-46, -170, 46, 170), 40, 40), paint('#000000', 0.5, blur=10))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-40, -160, 40, 160), 36, 36), paint(mix('#000000', '#d8b45a', light * 1.8)))
+    c.drawLine(-18, -130, -18, 130, paint('#fff1c0', 0.35 * light, stroke=8))
+    c.restore()
+    c.restore()
+
+
+def door_chain_gap(c, t, ajar=0.0, face=0.0, lt=0.0, light=0.35, hall=0.6):
+    """The office door forced open a few inches against its chain; dim hallway in the gap; face (0..1) pressed in it."""
+    x0, x1 = 170, 910
+    gap = 230 * ajar
+    sx, sy = shake(lt, 10 * ajar * math.exp(-lt * 5))
+    c.save(); c.translate(sx, sy)
+    c.save()
+    c.translate(x0, 0); c.scale(1 - gap / (x1 - x0), 1); c.translate(-x0, 0)
+    office_door(c, t, light=light, gap_light=0.0, peephole=True)
+    c.restore()
+    if gap > 1:
+        gx0, gx1 = x1 - gap, x1 + 20
+        c.save(); c.clipRect(skia.Rect(gx0, 160, gx1, 1700))
+        c.drawRect(skia.Rect(gx0, 120, gx1, 1740), paint(mix('#000000', WALL, 0.35 * hall * (0.6 + 0.4 * flicker(t, 13, dead=0.3)))))
+        glow(c, (gx0 + gx1) / 2, 500, 400, '#e8f5d0', 0.25 * hall)
+        if face > 0:
+            scare_face(c, (gx0 + gx1) / 2 + 20, 820, lerp(0.45, 0.62, face) + 0.02 * lt, t, open_=ease(seg(lt, 0.1, 0.9)), tilt=-4)
+        c.restore()
+        c.drawRect(skia.Rect(gx0 - 26, 160, gx0, 1700), paint(mix('#000000', '#2a1a0e', light * 2)))   # door edge
+        # the chain, pulled taut across the gap
+        cy0 = 600
+        n = 9
+        for k in range(n + 1):
+            u = k / n
+            px, py = lerp(gx0 - 10, gx1 + 10, u), cy0 + 8 * math.sin(u * math.pi) * (1 - ajar)
+            c.drawOval(skia.Rect(px - 18, py - 10, px + 18, py + 10), paint(mix('#000000', '#c8c0b0', light * 2.2), 1, stroke=6))
+    c.drawRect(skia.Rect(x1 + 20, 120, W + 400, 1740), paint('#0b0a09'))
+    c.restore()
+
+
+def torn_note(c, x, y, ang, sc, lines, a=1.0):
+    """The torn-off bottom half of Hale's note: lined paper with a ragged top edge."""
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, sc)
+    r = rng_for(909)
+    pts = [(-300, -160)]
+    for k in range(1, 16):
+        pts.append((-300 + k * 40, -160 + (r.random() - 0.5) * 40))
+    pts += [(300, -160), (300, 200), (-300, 200)]
+    path = skia.Path(); path.moveTo(*pts[0]); [path.lineTo(*q) for q in pts[1:]]; path.close()
+    c.save(); c.translate(14, 20); c.drawPath(path, paint('#000000', 0.55 * a, blur=20)); c.restore()
+    c.drawPath(path, paint('#e6dfcf', a))
+    for k in range(7):
+        yy = -120 + k * 52
+        c.drawLine(-290, yy, 290, yy, paint('#7fa3c8', 0.35 * a, stroke=2))
+    c.drawLine(-230, -160, -230, 200, paint('#d06060', 0.4 * a, stroke=2))
+    yy = -140
+    for txt, size, colr in lines:
+        f = skia.Font(FONT, size)
+        c.drawString(txt, -215, yy + size * 0.8, f, paint(colr, a))
+        yy += size * 1.05 + 6
+    c.restore()
+
+
+def lcd_close(c, t, text, on=1.0, sub=''):
+    """The desk phone's caller-ID display filling the frame (green LCD)."""
+    c.drawRect(FULL, paint('#0a0907'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(40, 560, 1040, 1180), 40, 40), paint('#cfc3a8'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(100, 640, 980, 1100), 20, 20), paint('#0c140c'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(100, 640, 980, 1100), 20, 20), paint('#9cff8a', 0.16 * on))
+    for y in range(650, 1100, 8):
+        c.drawLine(100, y, 980, y, paint('#000000', 0.15, stroke=2, cap=False))
+    f = skia.Font(FONT, 230)
+    w = f.measureText(text)
+    c.drawString(text, 540 - w / 2, 900, f, paint('#b8ff9a', 0.3 * on, blur=18))
+    c.drawString(text, 540 - w / 2, 900, f, paint('#b8ff9a', on))
+    if sub:
+        f2 = skia.Font(FONT, 90)
+        c.drawString(sub, 540 - f2.measureText(sub) / 2, 1040, f2, paint('#b8ff9a', on))
+    glow(c, 540, 870, 520, '#9cff8a', 0.18 * on)

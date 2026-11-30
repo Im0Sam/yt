@@ -1,0 +1,515 @@
+{
+ "id": "ns03-a",
+ "slug": "ns03-a-answered",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns02-b-stayed",
+ "branch": "A",
+ "title_internal": "Night Shift Rules 3A: Your Name",
+ "duration": 26.0,
+ "voice": "am_michael",
+ "seed": 117,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 3 · YOU VOTED: A",
+  "badge_until": 3.2
+ },
+ "hook": {
+  "line1": "YOU ANSWERED.",
+  "line2": "IT HAS YOUR NAME.",
+  "until": 1.3,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "You answered.",
+   "caption": "YOU ANSWERED.",
+   "hl": [
+    "ANSWERED."
+   ],
+   "anchor": 0.3,
+   "speed": 1.15
+  },
+  {
+   "text": "It said your name back. In your voice.",
+   "caption": "IT SAID YOUR NAME BACK. IN YOUR VOICE.",
+   "hl": [
+    "VOICE."
+   ],
+   "anchor": 1.45,
+   "speed": 1.3
+  },
+  {
+   "text": "Then the hall lights went out. One by one.",
+   "caption": "THEN THE HALL LIGHTS WENT OUT. ONE BY ONE.",
+   "hl": [
+    "OUT."
+   ],
+   "anchor": 3.5,
+   "speed": 1.3
+  },
+  {
+   "text": "The light under your door died.",
+   "caption": "THE LIGHT UNDER YOUR DOOR DIED.",
+   "hl": [
+    "DIED."
+   ],
+   "anchor": 5.9,
+   "speed": 1.25
+  },
+  {
+   "text": "Something slid under the door.",
+   "caption": "SOMETHING SLID UNDER THE DOOR.",
+   "hl": [
+    "SLID"
+   ],
+   "anchor": 7.9,
+   "speed": 1.25
+  },
+  {
+   "text": "Rule four. If it learns your name, it can open any door.",
+   "caption": "RULE 4: IF IT LEARNS YOUR NAME, IT CAN OPEN ANY DOOR.",
+   "hl": [
+    "ANY"
+   ],
+   "anchor": 10.05,
+   "speed": 1.35
+  },
+  {
+   "text": "The handle turned.",
+   "caption": "THE HANDLE TURNED.",
+   "hl": [
+    "TURNED."
+   ],
+   "anchor": 12.7,
+   "speed": 1.15
+  },
+  {
+   "text": "Then, nothing.",
+   "caption": "THEN… NOTHING.",
+   "hl": [
+    "NOTHING."
+   ],
+   "anchor": 14.7,
+   "speed": 1.0
+  },
+  {
+   "text": "Found you.",
+   "caption": "\"FOUND YOU.\"",
+   "hl": [
+    "YOU.\""
+   ],
+   "anchor": 16.6,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "It's in the room. Kill the light, or run for the exit?",
+   "caption": "IT'S IN THE ROOM. KILL THE LIGHT, OR RUN FOR THE EXIT?",
+   "hl": [
+    "LIGHT,",
+    "EXIT?"
+   ],
+   "anchor": 18.7,
+   "speed": 1.3
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode four.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 4.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 21.4,
+   "speed": 1.35
+  },
+  {
+   "text": "Read rule five before you vote.",
+   "caption": "READ RULE 5 BEFORE YOU VOTE.",
+   "hl": [
+    "5"
+   ],
+   "anchor": 23.75,
+   "speed": 1.25
+  }
+ ],
+ "choice": {
+  "question": "It's in the room. What do you do?",
+  "A": "KILL THE LIGHT",
+  "B": "RUN FOR THE EXIT",
+  "keywords": {
+   "A": [
+    "KILL THE LIGHT",
+    "LIGHT OFF",
+    "LIGHTS OFF",
+    "TURN IT OFF",
+    "TURN OFF",
+    "KILL IT",
+    "HIDE",
+    "DARK",
+    "FLASHLIGHT OFF"
+   ],
+   "B": [
+    "RUN FOR THE EXIT",
+    "RUN",
+    "EXIT",
+    "ESCAPE",
+    "GET OUT",
+    "LEAVE",
+    "GO"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": 0.2,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    1.3,
+    0.3
+   ],
+   [
+    1.35,
+    0.0
+   ],
+   [
+    3.4,
+    0.0
+   ],
+   [
+    3.45,
+    0.4
+   ],
+   [
+    4.6,
+    0.25
+   ],
+   [
+    5.4,
+    0.0
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.3,
+    0.14
+   ],
+   [
+    3.4,
+    0.16
+   ],
+   [
+    5.8,
+    0.2
+   ],
+   [
+    7.8,
+    0.22
+   ],
+   [
+    10.0,
+    0.25
+   ],
+   [
+    12.6,
+    0.3
+   ],
+   [
+    14.6,
+    0.08
+   ],
+   [
+    16.5,
+    0.45
+   ],
+   [
+    18.6,
+    0.2
+   ],
+   [
+    26,
+    0.15
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.3,
+    41.2
+   ],
+   [
+    10.0,
+    41.2
+   ],
+   [
+    12.6,
+    43.7
+   ],
+   [
+    16.5,
+    46.2
+   ],
+   [
+    18.6,
+    41.2
+   ],
+   [
+    26,
+    41.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "static",
+    "t": 0.0,
+    "gain": 0.6,
+    "dur": 0.3
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.2
+   },
+   {
+    "type": "thump",
+    "t": 0.3,
+    "gain": 0.6,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "static",
+    "t": 1.3,
+    "gain": 0.5,
+    "dur": 0.4
+   },
+   {
+    "type": "static",
+    "t": 2.4,
+    "gain": 0.25,
+    "dur": 0.6
+   },
+   {
+    "type": "static",
+    "t": 3.4,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "thump",
+    "t": 3.75,
+    "gain": 0.35,
+    "dur": 0.15,
+    "f": 200
+   },
+   {
+    "type": "thump",
+    "t": 4.05,
+    "gain": 0.35,
+    "dur": 0.15,
+    "f": 190
+   },
+   {
+    "type": "thump",
+    "t": 4.35,
+    "gain": 0.35,
+    "dur": 0.15,
+    "f": 180
+   },
+   {
+    "type": "thump",
+    "t": 4.65,
+    "gain": 0.4,
+    "dur": 0.15,
+    "f": 170
+   },
+   {
+    "type": "thump",
+    "t": 4.95,
+    "gain": 0.45,
+    "dur": 0.15,
+    "f": 160
+   },
+   {
+    "type": "thump",
+    "t": 5.25,
+    "gain": 0.5,
+    "dur": 0.15,
+    "f": 150
+   },
+   {
+    "type": "thump",
+    "t": 5.8,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "thump",
+    "t": 6.65,
+    "gain": 0.3,
+    "dur": 0.12,
+    "f": 900
+   },
+   {
+    "type": "thump",
+    "t": 7.8,
+    "gain": 0.3,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "whoosh",
+    "t": 7.95,
+    "gain": 0.3,
+    "dur": 1.1,
+    "lo": 4000,
+    "hi": 1500
+   },
+   {
+    "type": "thump",
+    "t": 10.0,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "riser",
+    "t": 10.4,
+    "gain": 0.2,
+    "dur": 2.2
+   },
+   {
+    "type": "creak",
+    "t": 12.9,
+    "gain": 0.5,
+    "dur": 1.4,
+    "f0": 260,
+    "f1": 150
+   },
+   {
+    "type": "heartbeat",
+    "t": 13.0,
+    "until": 16.3,
+    "period": 0.9,
+    "gain": 0.35
+   },
+   {
+    "type": "thump",
+    "t": 15.6,
+    "gain": 0.3,
+    "dur": 0.1,
+    "f": 1200
+   },
+   {
+    "type": "riser",
+    "t": 15.8,
+    "gain": 0.3,
+    "dur": 0.7
+   },
+   {
+    "type": "sting",
+    "t": 16.5,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "thump",
+    "t": 16.5,
+    "gain": 0.8,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "static",
+    "t": 16.5,
+    "gain": 0.6,
+    "dur": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 18.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 18.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "thump",
+    "t": 23.6,
+    "gain": 0.35,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 25.4,
+    "gain": 0.4,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "Never Say Your Name After 3 AM | Night Shift Rules Ep 3",
+  "description": "You answered the phone from Room 9 and said your name. It said it back, in your voice. Then the torn bottom half of the rules slid under your door.\nNight Shift Rules, Episode 3. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nIt's in the room. Comment A (kill the light) or B (run for the exit). Most votes decides Episode 4 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "motel horror",
+   "3am"
+  ],
+  "hook": "You answered the phone from Room 9 and said your name. It said it back, in your voice.",
+  "cover_offset_ms": 16900,
+  "pinned_comment": "Pause at 0:11 and read rule 5 👀 Then vote: A = KILL THE LIGHT, B = RUN FOR THE EXIT. Most votes decides Episode 4. Follow so you don't miss what happens in the dark."
+ }
+}

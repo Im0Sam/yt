@@ -56,13 +56,14 @@ Account and channel ids are in `series/log.json` → `accounts`. Two connectors 
      `assets [{video:{url}}]`, `metadata.youtube {type "short", title: publish.title + " #Shorts" (100 characters or fewer),
      categoryId "1", madeForKids false, privacy "public", isAiGenerated false}`.
    - **TikTok (Buffer)**: channel `accounts.buffer.channels.tiktok`, `text` = a TikTok caption starting "A or B? 👇 Most votes
-     decides Episode n+1." + the hook + "A = ..., B = ..." + "Send this to the friend who would open it 👀" +
+     decides Episode n+1." + a plain genre phrase ("Scary motel story.", BIBLE rule 21) + the hook + "A = ..., B = ..." + "Send this to the friend who would open it 👀" +
      "Fictional story, original characters." + hashtags (BIBLE rule 13), 2200 characters or fewer),
      `assets [{video:{url, metadata:{thumbnailOffset: <scare-face ms>}}}]`, `metadata.tiktok {title: publish.title}`.
    - **Instagram (Windsor)**: `connector "instagram"`, `action "create_video_post"`, with params `video_url`, `caption`
-     ("A or B? 👇 ..." first line, then description + hashtags, 2200 characters or fewer), `share_to_feed true` and
-     `thumb_offset` = the scare-face time in ms. Then `create_comment` with `media_id` and
-     `message` = publish.pinned_comment.
+     ("A or B? 👇 ..." first line, then description + hashtags, 2200 characters or fewer), `share_to_feed true`,
+     `thumb_offset` = the scare-face time in ms and `trial_params {"graduation_strategy": "SS_PERFORMANCE"}` (Trial Reel,
+     Samir 2026-11-30, BIBLE rule 20; if that call returns an error about the trial and no media id, post again without
+     `trial_params` and say so in the report; never post twice when a media id came back). Then `create_comment` with `media_id` and `message` = publish.pinned_comment. Record `trial: true/false`.
    - If Buffer fails for a platform, mark it `PENDING` (or, for TikTok only, send Samir the file with SendUserFile and a
      ready-to-paste caption, recording `tiktok: "MANUAL"`). Do not fall back to Windsor `upload_video` for YouTube: it was
      rate-limited 11 times in a row in Nov 2026.
@@ -92,12 +93,13 @@ For each episode to build:
 1. Write the brief for yourself: the rule, frame 1 (moving, loud), hook text (= the rule), recap line + badge
    ("EP n · YOU VOTED: A" when it follows a vote), beats, the jump scare, the clue, the A/B choice and the loop.
 2. Create `episodes/<slug>/`:
-   - `script.json`: copy the shape of `episodes/ns01-the-knock/script.json`: `duration` (24–28 s, see BIBLE growth rules 9–13), `style`, `hook`,
+   - `script.json`: copy the shape of `episodes/ns01-the-knock/script.json`: `duration` (18–20 s, see BIBLE growth rules 16–22), `style`, `hook`,
      `lines` (narration `text`, on-screen `caption` in CAPS, `hl` highlight words, `anchor` seconds, optional `speed`
      0.9–1.35, and for the Visitor `voice "bm_lewis"`, `pitch -3`, `fx "whisper"`, `fill "#ff2b2b"`), `choice` (with
      `keywords` for A and B, e.g. A ["OPEN IT", "OPEN"], B ["DON'T OPEN", "DON'T"], and `tie_break`),
      `sound` (rain/buzz/drone envelopes and timed events on every cut and scare) and `publish`.
-   - `episode.py`: `SCENES = [(start, end, fn), ...]`, contiguous from 0 to `duration`. Reuse `engine/horror.py` and
+   - `episode.py`: `SCENES = [(start, end, fn), ...]`, contiguous from 0 to `duration`. Set `horror.CRT_FULL = True` and
+     `horror.DARK_SCALE = 0.8` at the top (growth format v2; copy `episodes/ns03-b-hung-up/episode.py`). Reuse `engine/horror.py` and
      `engine/lib.py`; **write new scene functions for new moments** (new rooms, Room 9, the ice machine, the parking lot,
      the stairwell...). At least 4 shots per episode that aren't straight reuses. Put reusable helpers in `engine/horror.py`.
 3. `python3 tools/vo.py episodes/<slug>`. Any line more than 0.4 s late or past the end: shorten, raise `speed`, or move

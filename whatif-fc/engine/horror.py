@@ -16,10 +16,18 @@ KITS['guard'] = dict(jersey='#1f2a3a', sleeve='#1a2433', shorts='#14181f', socks
 FULL = skia.Rect(-400, -400, W + 400, H + 400)
 RED = '#ff2b2b'
 
+# Growth format (2026-11-30 analysis): episodes from ns03 set these at import time.
+# CRT_FULL: security-camera feeds fill the whole phone screen (no monitor bezel); the feed is lifted by CRT_LIFT px so
+# its middle sits above the captions. DARK_SCALE scales every darkness() vignette (lower = brighter frames).
+CRT_FULL = False
+CRT_LIFT = 140
+DARK_SCALE = 1.0
+
 
 # ---------------------------------------------------------------- light
 def darkness(c, x, y, r, dark=0.94, warm='#ffe7b8', tint=0.10):
     """Black out everything except a soft flashlight circle at (x, y)."""
+    dark = dark * DARK_SCALE
     p = skia.Paint()
     p.setShader(rad_shader(x, y, r * 1.7, [('#000000', 0.0), ('#000000', 0.25 * dark), ('#000000', dark)],
                            [0, 0.5, 1]))
@@ -601,7 +609,18 @@ def desk_phone(c, x, y, sc, t, ring=0.0, lcd='ROOM 9', lcd_on=1.0, lifted=0.0, l
 
 # ---------------------------------------------------------------- CRT security monitor on the desk
 def crt(c, t, img, x0=110, y0=360, x1=970, y1=1060, light=0.5):
-    """An old monitor filling most of the frame; img (full-frame image, already cctv()'d) is shown on its screen."""
+    """An old monitor filling most of the frame; img (full-frame image, already cctv()'d) is shown on its screen.
+    With CRT_FULL the feed fills the whole frame instead (no bezel), lifted by CRT_LIFT."""
+    if CRT_FULL:
+        c.drawRect(FULL, paint('#050505'))
+        c.drawImageRect(img, skia.Rect(0, 0, W, H), skia.Rect(-60, -CRT_LIFT - 40, W + 60, H - CRT_LIFT + 40),
+                        skia.SamplingOptions(skia.FilterMode.kLinear))
+        p = skia.Paint()
+        p.setShader(rad_shader(W / 2, H / 2 - CRT_LIFT, H * 0.62, [('#000000', 0.0), ('#000000', 0.0), ('#000000', 0.55)],
+                               [0, 0.6, 1]))
+        c.drawRect(FULL, p)
+        c.drawRect(FULL, paint('#9cffc8', 0.03))
+        return
     c.drawRect(FULL, paint('#0b0908'))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0 - 70, y0 - 70, x1 + 70, y1 + 150), 40, 40),
                 paint(mix('#000000', '#3b3a36', light)))

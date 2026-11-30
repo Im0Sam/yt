@@ -426,9 +426,9 @@
    "slug": "ns03-a-answered",
    "arc": "arc02-night-shift-rules",
    "status": "ready",
-   "built": "2026-11-30",
+   "built": "2026-11-30 (re-cut v2)",
    "video": "whatif-fc/videos/ns03-a-answered.mp4",
-   "duration_s": 26.0,
+   "duration_s": 20.0,
    "branch_of": "ns02-b-stayed",
    "branch": "A",
    "choice": {
@@ -459,16 +459,16 @@
     },
     "tie_break": "A"
    },
-   "note": "Frame 1 = its face on Room 9's camera (recap), hook 'YOU ANSWERED. / IT HAS YOUR NAME.' New shots: caller-ID LCD with your voice's waveform, hall lights dying toward the office (CCTV), the light under the door dying, the torn note sliding under the door, the torn note close-up, flashlight dying. Plant: torn note rule 5 'IT CAN'T SEE IN THE DARK' 10.0-12.6 s and 23.6-25.4 s. Scare 16.5 s (flashlight back on, face right there), 'A OR B? COMMENT NOW' at the scare, vote card 18.6-23.6 s. Cover = 16.9 s."
+   "note": "Growth format v2 (20 s, full-screen feeds, standalone hook 'NEVER SAY / YOUR NAME.'). Frame 1 = its face full-screen on Room 9's camera. Shots: caller-ID LCD with your voice's waveform, hall lights dying (full-screen CCTV), torn note sliding under the door, torn note close-up (rules 4 + 5), handle turning, flashlight dying. Plant: rule 5 'IT CAN'T SEE IN THE DARK' 6.6-8.8 s and 18.4-19.5 s. Scare 11.5 s (flashlight back on, face right there) + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s."
   },
   {
    "ep": "ns03",
    "slug": "ns03-b-hung-up",
    "arc": "arc02-night-shift-rules",
    "status": "ready",
-   "built": "2026-11-30",
+   "built": "2026-11-30 (re-cut v2)",
    "video": "whatif-fc/videos/ns03-b-hung-up.mp4",
-   "duration_s": 26.0,
+   "duration_s": 20.0,
    "branch_of": "ns02-b-stayed",
    "branch": "B",
    "choice": {
@@ -500,7 +500,7 @@
     },
     "tie_break": "B"
    },
-   "note": "Frame 1 = its face on Room 9's camera, hard cut at 0.75 s to the receiver slammed down. New shots: Room 9 lamp dying, motel exterior with neon + car pulling in, CAM 01 parking with Hale, the deadbolt turning by itself, the door forced open on its chain with the face in the gap. Plant: Hale casts no shadow on CAM 01 (5.4-7.8, 14.2-16.4, 23.6-25.4 s). Scare 16.5 s, 'A OR B? COMMENT NOW' at the scare, vote card 18.6-23.6 s. Cover = 16.9 s."
+   "note": "Growth format v2 (20 s, full-screen feeds, standalone hook 'HE HAS A KEY. / DON'T LET HIM IN.'). Frame 1 = its face full-screen on Room 9's camera, hard cut at 0.75 s to the receiver slammed down. Shots: motel exterior + car pulling in, CAM 01 Hale by his car, office door (Hale's voice), deadbolt turning by itself, Hale still at his car, door forced open on its chain with the face in the gap. Plant: Hale casts no shadow on CAM 01 (3.4-5.4, 9.0-11.4, 18.4-19.5 s). Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s."
   }
  ],
  "accounts": {
@@ -900,6 +900,27 @@
     },
     "vote": "B 6 - A 0 (YouTube 5, TikTok 1, Instagram 0)",
     "takeaway": "Numbers barely moved since day 1: TikTok stalled at 779 (first test batch again), YouTube grew only 1,128 -> 1,220. YouTube still delivers nearly all votes (5 of 6). Instagram gave no votes at all. Every vote was B (the safe option): viewers comment more readily on the cautious option; keep both options tempting."
+   }
+  },
+  "analysis-2026-11-30": {
+   "asked_by": "Samir (live): 'analyse why it's not getting more views, make the videos better, then upload'",
+   "findings": [
+    "TikTok: every video (ep001-ns02) gets the same ~700-780-view first test batch, 99-100% For You, 0% Follow/Search/Sound; never pushed further. 3 s hold 36-61% (ns01 39%), shares 0 on every post, full-watch 4-24%, only 7% reach 25 s on ns01.",
+    "YouTube: biggest platform (1.2-1.8k views per Short) but engaged views are ~50% of views (half swipe in the first seconds); average view 57-74% of length; 0-1 subscribers gained per Short; no shares.",
+    "Instagram: 142-175 views per Reel except ep002 (2,093); skip rate 44-51% on the last three; no real comments on horror.",
+    "Format: ~40% of each horror episode was a small CCTV monitor inside the frame (tiny picture on a phone); ns01 averaged luma 39/255 with 22% of frames near-black.",
+    "Each episode opened on a recap of the previous one, which cold viewers (almost all viewers) can't follow.",
+    "Accounts were built on football posts; their few followers aren't horror viewers."
+   ],
+   "changes": [
+    "Growth format v2 (BIBLE rules 16-22): 18-20 s, full-screen camera feeds, brighter, standalone rule-hook, whole face in frame 1, loop back into frame 1",
+    "Instagram Trial Reels (non-followers first, auto-share if good), Samir approved",
+    "Plain genre words in TikTok/IG captions for search",
+    "ns03-a/ns03-b re-cut from 26 s to 20 s in the new format; first posted 2026-12-01"
+   ],
+   "samir_choices": {
+    "what_to_post": "Fix tomorrow's Ep 3 only (no extra post today)",
+    "instagram_trial_reels": "Yes, auto-share if good (SS_PERFORMANCE)"
    }
   }
  }

@@ -3,13 +3,18 @@ You answer and say your name. The line says it back, in your voice. The hallway 
 the light under your door goes out. The torn-off bottom half of Hale's note slides under the door: rule 4 "If it learns
 your name, it can open any door." 5. "It can't see in the dark." The handle turns. Silence; your flashlight dies.
 Jump scare: the flashlight comes back on and its face is right in front of you. Vote: A kill the light / B run for the exit.
-Plant: the torn note (10.0-12.6 s), rule 5. Scene functions take GLOBAL time t. Return value = white flash (0..1)."""
+Plant: the torn note (6.6-8.8 s), rule 5. Re-cut 2026-11-30 to the growth format: 20 s, full-screen feeds,
+standalone hook (the rule), the light-under-the-door beat cut. Scene functions take GLOBAL time t. Return value = white flash (0..1)."""
 import math
 import skia
 from lib import *
 from characters import pov_hand
+import horror
 from horror import (darkness, flicker, corridor, scare_face, glitch, cctv, crt, offscreen, room9_cam, office_door,
                     ask_now, vote_card, zoom, torn_note, lcd_close, dust, RED, FULL)
+
+horror.CRT_FULL = True      # growth format (2026-11-30): full-screen camera feeds, brighter, 20 s
+horror.DARK_SCALE = 0.8
 
 TORN = [("4. IF IT LEARNS YOUR NAME,", 46, '#1b1b1b'), ("    IT CAN OPEN ANY DOOR.", 46, '#1b1b1b'),
         ("5. IT CAN'T SEE IN THE DARK.", 46, '#1b1b1b'), ("", 20, '#000000'), ("- H.", 46, '#1b1b1b')]
@@ -30,7 +35,7 @@ def hall_feed(cc, t, lt):
     cam = Cam(horizon=640, F=820, h=2.45, xoff=0.0)
     lamps = []
     for z in (2, 6, 10, 14, 18, 22):
-        off = 0.3 + (22 - z) / 20 * 1.8
+        off = 0.2 + (22 - z) / 20 * 1.3
         b = 0.9 if lt < off else (flicker(t, z, rate=2, dead=0.7) if lt < off + 0.18 else 0.0)
         lamps.append((z, b))
     corridor(cc, t, cam, lamps=lamps, length=24, end_glow=0.8)
@@ -43,7 +48,7 @@ def s1(c, t, f):
     img = offscreen(room_feed, t, face=1.0, lt=lt)
     sx, sy = shake(lt, 14 * math.exp(-lt * 3))
     c.save(); c.translate(sx, sy)
-    zoom(c, 1.75 - 0.35 * ease(seg(lt, 0.7, 1.3)), 540, 830)
+    zoom(c, 1.12 - 0.06 * ease(seg(lt, 0.7, 1.3)), 540, 760)
     crt(c, t, img, y0=480, y1=1180)
     c.restore()
     glitch(c, t, 0.9 * math.exp(-(lt - 0.3) * 3) if lt > 0.3 else 0.45, seed=1)
@@ -71,27 +76,15 @@ def s2(c, t, f):
 
 # =============================================================== S3 3.4-5.8 the hall lights die, one by one, toward you
 def s3(c, t, f):
-    lt = t - 3.4
+    lt = t - 3.0
     img = offscreen(hall_feed, t, lt)
     c.save()
-    zoom(c, 1.25 + 0.05 * lt, 540, 830)
+    zoom(c, 1.05 + 0.05 * lt, 540, 760)
     crt(c, t, img, y0=480, y1=1180)
     c.restore()
     darkness(c, 540, 830, 760, dark=0.55, tint=0.0)
     glitch(c, t, 0.3 * math.exp(-lt * 8), seed=3)
     return 0.2 * math.exp(-lt * 10)
-
-
-# =============================================================== S4 5.8-7.8 the light under your door goes out
-def s4(c, t, f):
-    lt = t - 5.8
-    gap = 0.75 if lt < 0.8 else (flicker(t, 4, rate=2, dead=0.6) * 0.75 if lt < 1.0 else 0.0)
-    c.save()
-    zoom(c, 1.6 + 0.05 * lt, 540, 1500)
-    office_door(c, t, gap_light=gap, light=0.3)
-    c.restore()
-    darkness(c, 540, 1500, 620, dark=0.75)
-    return 0.15 * math.exp(-lt * 12)
 
 
 # =============================================================== S5 7.8-10.0 something slides under the door
@@ -114,7 +107,7 @@ def floor_gap(c, t, slide, light=0.4):
 
 
 def s5(c, t, f):
-    lt = t - 7.8
+    lt = t - 4.8
     slide = ease_out(seg(lt, 0.15, 1.3)) * (1 - 0.04 * math.sin(lt * 30) * (lt < 1.3))
     c.save()
     zoom(c, 1.0 + 0.05 * lt, 540, 1000)
@@ -136,18 +129,18 @@ def note_close(c, t, lt, hl, focus_y):
 
 
 def s6(c, t, f):
-    lt = t - 10.0
+    lt = t - 6.6
     note_close(c, t, lt, (0, 1), 640)
     return 0.2 * math.exp(-lt * 12)
 
 
 # =============================================================== S7 12.6-14.6 the handle turns
 def s7(c, t, f):
-    lt = t - 12.6
-    h = ease_in(seg(lt, 0.3, 1.7))
+    lt = t - 8.8
+    h = ease_in(seg(lt, 0.2, 1.3))
     c.save()
     zoom(c, 1.5 + 0.1 * lt, 820, 1000)
-    office_door(c, t, handle=h, gap_light=0.0, light=0.38, shake_amt=0.12 * (lt > 1.5))
+    office_door(c, t, handle=h, gap_light=0.0, light=0.38, shake_amt=0.12 * (lt > 1.25))
     c.restore()
     darkness(c, 800, 1000, 520, dark=0.85)
     return 0.12 * math.exp(-lt * 12)
@@ -155,8 +148,8 @@ def s7(c, t, f):
 
 # =============================================================== S8 14.6-16.4 fake calm, then your flashlight dies
 def s8(c, t, f):
-    lt = t - 14.6
-    on = 1.0 if lt < 0.9 else (flicker(t, 31, rate=2.5, dead=0.6) if lt < 1.25 else 0.0)
+    lt = t - 10.4
+    on = 1.0 if lt < 0.45 else (flicker(t, 31, rate=2.5, dead=0.6) if lt < 0.75 else 0.0)
     office_door(c, t, handle=0.0, gap_light=0.0, light=0.3 * on + 0.02)
     darkness(c, 560, 880, 520, dark=0.97 if on else 1.0, tint=0.12 * on)
     pov_hand(c, 760, 1500, 1.25, t, ang=-25, on=on)
@@ -165,7 +158,7 @@ def s8(c, t, f):
 
 # =============================================================== S9 16.4-18.6 JUMP SCARE: light back on, it's right there
 def s9(c, t, f):
-    lt = t - 16.4
+    lt = t - 11.4
     if lt < 0.1:
         c.drawRect(FULL, paint('#000000'))
         return 0.0
@@ -184,7 +177,7 @@ def s9(c, t, f):
 
 # =============================================================== S10 18.6-23.6 the vote
 def s10(c, t, f):
-    lt = t - 18.6
+    lt = t - 13.6
     c.drawRect(FULL, paint('#0b0a09'))
     scare_face(c, 540, 1000, 1.0, t, open_=1.0, tilt=-8)
     darkness(c, 540, 1400, 360, dark=0.97, tint=0.05)
@@ -197,20 +190,19 @@ def s10(c, t, f):
 
 # =============================================================== S11 23.6-25.4 rewatch: rule 5
 def s11(c, t, f):
-    lt = t - 23.6
+    lt = t - 18.4
     note_close(c, t, lt, (2,), 870)
     return 0.15 * math.exp(-lt * 10)
 
 
 # =============================================================== S12 25.4-26.0 loop into Room 9's camera
 def s12(c, t, f):
-    lt = t - 25.4
-    img = offscreen(room_feed, t)
-    c.save(); zoom(c, 1.6, 540, 830); crt(c, t, img, y0=480, y1=1180); c.restore()
+    lt = t - 19.5
+    img = offscreen(room_feed, t, face=ease_in(seg(lt, 0.2, 0.5)))
+    c.save(); zoom(c, 1.12, 540, 760); crt(c, t, img, y0=480, y1=1180); c.restore()
     glitch(c, t, 0.6 * ease_in(seg(lt, 0.1, 0.6)), seed=12)
     return 0.0
 
 
-SCENES = [(0.0, 1.3, s1), (1.3, 3.4, s2), (3.4, 5.8, s3), (5.8, 7.8, s4), (7.8, 10.0, s5), (10.0, 12.6, s6),
-          (12.6, 14.6, s7), (14.6, 16.4, s8), (16.4, 18.6, s9), (18.6, 23.6, s10), (23.6, 25.4, s11),
-          (25.4, 26.0, s12)]
+SCENES = [(0.0, 1.3, s1), (1.3, 3.0, s2), (3.0, 4.8, s3), (4.8, 6.6, s5), (6.6, 8.8, s6), (8.8, 10.4, s7),
+          (10.4, 11.4, s8), (11.4, 13.6, s9), (13.6, 18.4, s10), (18.4, 19.5, s11), (19.5, 20.0, s12)]

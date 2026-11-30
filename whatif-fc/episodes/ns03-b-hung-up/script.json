@@ -5,66 +5,48 @@
  "branch_of": "ns02-b-stayed",
  "branch": "B",
  "title_internal": "Night Shift Rules 3B: The Key",
- "duration": 26.0,
+ "duration": 20.0,
  "voice": "am_michael",
  "seed": 113,
  "style": {
   "hl_col": "#ff2b2b",
   "hook2_col": "#ff2b2b",
   "badge": "EP 3 · YOU VOTED: B",
-  "badge_until": 3.2
+  "badge_until": 2.6
  },
  "hook": {
-  "line1": "YOU HUNG UP.",
-  "line2": "HALE CAME BACK.",
-  "until": 1.3,
+  "line1": "HE HAS A KEY.",
+  "line2": "DON'T LET HIM IN.",
+  "until": 1.6,
   "pulse_at": 0.3
  },
  "lines": [
   {
-   "text": "You hung up.",
-   "caption": "YOU HUNG UP.",
+   "text": "He has a key. Don't let him in.",
+   "caption": "HE HAS A KEY. DON'T LET HIM IN.",
    "hl": [
-    "UP."
+    "IN."
    ],
-   "anchor": 0.3,
-   "speed": 1.15
-  },
-  {
-   "text": "Room 9 went dark.",
-   "caption": "ROOM 9 WENT DARK.",
-   "hl": [
-    "DARK."
-   ],
-   "anchor": 1.45,
-   "speed": 1.2
-  },
-  {
-   "text": "At 3:33, headlights pulled in.",
-   "caption": "3:33 A.M. HEADLIGHTS PULLED IN.",
-   "hl": [
-    "HEADLIGHTS"
-   ],
-   "anchor": 3.3,
+   "anchor": 0.25,
    "speed": 1.3
   },
   {
-   "text": "It was Mr. Hale. Keys on his belt.",
-   "caption": "IT WAS MR. HALE. KEYS ON HIS BELT.",
+   "text": "3:33. Hale pulled in.",
+   "caption": "3:33 A.M. MR. HALE PULLED IN.",
+   "hl": [
+    "HALE"
+   ],
+   "anchor": 1.95,
+   "speed": 1.3
+  },
+  {
+   "text": "Keys on his belt.",
+   "caption": "HIS KEYS WERE ON HIS BELT.",
    "hl": [
     "KEYS"
    ],
-   "anchor": 5.5,
+   "anchor": 3.5,
    "speed": 1.3
-  },
-  {
-   "text": "P.S. I always have my key.",
-   "caption": "P.S. I ALWAYS HAVE MY KEY.",
-   "hl": [
-    "KEY."
-   ],
-   "anchor": 7.9,
-   "speed": 1.15
   },
   {
    "text": "It's me. I've got my key.",
@@ -72,8 +54,8 @@
    "hl": [
     "KEY.\""
    ],
-   "anchor": 9.8,
-   "speed": 1.0,
+   "anchor": 5.5,
+   "speed": 1.15,
    "voice": "bm_lewis",
    "pitch": -3,
    "fx": "whisper",
@@ -85,17 +67,17 @@
    "hl": [
     "TURNED."
    ],
-   "anchor": 12.1,
-   "speed": 1.15
+   "anchor": 7.5,
+   "speed": 1.2
   },
   {
-   "text": "But on camera, Hale was still out by his car.",
-   "caption": "BUT ON CAMERA, HALE WAS STILL OUT BY HIS CAR.",
+   "text": "But Hale was still out by his car.",
+   "caption": "BUT HALE WAS STILL OUT BY HIS CAR.",
    "hl": [
     "STILL"
    ],
-   "anchor": 14.25,
-   "speed": 1.38
+   "anchor": 9.05,
+   "speed": 1.3
   },
   {
    "text": "Let me in.",
@@ -103,7 +85,7 @@
    "hl": [
     "IN.\""
    ],
-   "anchor": 16.55,
+   "anchor": 11.65,
    "speed": 0.95,
    "voice": "bm_lewis",
    "pitch": -4,
@@ -111,14 +93,14 @@
    "fill": "#ff2b2b"
   },
   {
-   "text": "The chain won't hold. Run to Hale, or hold the door?",
-   "caption": "THE CHAIN WON'T HOLD. RUN TO HALE, OR HOLD THE DOOR?",
+   "text": "Run to Hale, or hold the door?",
+   "caption": "RUN TO HALE, OR HOLD THE DOOR?",
    "hl": [
     "HALE,",
     "DOOR?"
    ],
-   "anchor": 18.7,
-   "speed": 1.3
+   "anchor": 13.7,
+   "speed": 1.25
   },
   {
    "text": "Comment A or B. Most votes decides episode four.",
@@ -127,16 +109,16 @@
     "A",
     "B."
    ],
-   "anchor": 21.4,
+   "anchor": 15.55,
    "speed": 1.35
   },
   {
-   "text": "Look at his shadow before you vote.",
-   "caption": "LOOK AT HIS SHADOW BEFORE YOU VOTE.",
+   "text": "Look at his shadow.",
+   "caption": "LOOK AT HIS SHADOW.",
    "hl": [
-    "SHADOW"
+    "SHADOW."
    ],
-   "anchor": 23.75,
+   "anchor": 18.4,
    "speed": 1.25
   }
  ],
@@ -183,15 +165,11 @@
     0.3
    ],
    [
-    1.3,
+    1.6,
     0.3
    ],
    [
-    1.35,
-    0.0
-   ],
-   [
-    3.2,
+    1.65,
     0.0
    ],
    [
@@ -199,27 +177,19 @@
     0.0
    ],
    [
-    7.8,
+    5.45,
     0.15
    ],
    [
-    9.6,
+    11.3,
     0.15
    ],
    [
-    14.2,
-    0.15
-   ],
-   [
-    16.3,
-    0.15
-   ],
-   [
-    16.35,
+    11.35,
     0
    ],
    [
-    26,
+    20,
     0
    ]
   ],
@@ -229,40 +199,36 @@
     0.25
    ],
    [
-    1.3,
-    0.12
-   ],
-   [
-    3.2,
+    1.6,
     0.1
    ],
    [
-    5.4,
+    3.4,
     0.15
    ],
    [
-    9.6,
+    5.4,
     0.22
    ],
    [
-    12.0,
+    7.4,
     0.28
    ],
    [
-    14.2,
+    9.0,
     0.12
    ],
    [
-    16.5,
+    11.5,
     0.4
    ],
    [
-    18.6,
+    13.6,
     0.2
    ],
    [
-    26,
-    0.15
+    20,
+    0.2
    ]
   ],
   "drone_hz": [
@@ -271,28 +237,28 @@
     46.2
    ],
    [
-    1.3,
+    1.6,
     41.2
    ],
    [
-    9.6,
+    5.4,
     41.2
    ],
    [
-    12.0,
+    7.4,
     43.7
    ],
    [
-    16.5,
+    11.5,
     46.2
    ],
    [
-    18.6,
+    13.6,
     41.2
    ],
    [
-    26,
-    41.2
+    20,
+    46.2
    ]
   ],
   "events": [
@@ -310,6 +276,13 @@
    },
    {
     "type": "thump",
+    "t": 0.3,
+    "gain": 0.6,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "thump",
     "t": 0.87,
     "gain": 0.8,
     "dur": 0.35,
@@ -323,20 +296,8 @@
     "f": 900
    },
    {
-    "type": "static",
-    "t": 1.3,
-    "gain": 0.35,
-    "dur": 0.25
-   },
-   {
-    "type": "static",
-    "t": 2.2,
-    "gain": 0.3,
-    "dur": 0.3
-   },
-   {
     "type": "whoosh",
-    "t": 3.15,
+    "t": 1.55,
     "gain": 0.3,
     "dur": 1.2,
     "lo": 200,
@@ -344,49 +305,42 @@
    },
    {
     "type": "thump",
-    "t": 3.2,
+    "t": 1.6,
     "gain": 0.35,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "static",
-    "t": 5.4,
+    "t": 3.4,
     "gain": 0.35,
     "dur": 0.25
    },
    {
-    "type": "thump",
-    "t": 7.8,
-    "gain": 0.35,
-    "dur": 0.3,
-    "f": 60
-   },
-   {
     "type": "footsteps",
-    "t": 9.55,
-    "n": 4,
+    "t": 5.3,
+    "n": 3,
     "step": 0.25,
     "gain": 0.3
    },
    {
     "type": "knock",
-    "t": 9.65,
+    "t": 5.4,
     "n": 2,
     "gap": 0.35,
-    "gain": 0.35,
+    "gain": 0.4,
     "f": 140
    },
    {
     "type": "thump",
-    "t": 12.0,
+    "t": 7.4,
     "gain": 0.35,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "creak",
-    "t": 12.5,
+    "t": 7.9,
     "gain": 0.45,
     "dur": 1.1,
     "f0": 300,
@@ -394,59 +348,59 @@
    },
    {
     "type": "thump",
-    "t": 13.6,
+    "t": 8.95,
     "gain": 0.6,
     "dur": 0.2,
     "f": 220
    },
    {
     "type": "static",
-    "t": 14.2,
+    "t": 9.0,
     "gain": 0.35,
     "dur": 0.3
    },
    {
     "type": "heartbeat",
-    "t": 14.4,
-    "until": 16.3,
-    "period": 0.8,
+    "t": 9.2,
+    "until": 11.3,
+    "period": 0.75,
     "gain": 0.35
    },
    {
     "type": "riser",
-    "t": 15.6,
+    "t": 10.7,
     "gain": 0.35,
-    "dur": 0.9
+    "dur": 0.8
    },
    {
     "type": "sting",
-    "t": 16.5,
+    "t": 11.5,
     "gain": 1.0,
     "dur": 2.0
    },
    {
     "type": "thump",
-    "t": 16.5,
+    "t": 11.5,
     "gain": 0.8,
     "dur": 0.4,
     "f": 50
    },
    {
     "type": "static",
-    "t": 16.5,
+    "t": 11.5,
     "gain": 0.6,
     "dur": 0.5
    },
    {
     "type": "knock",
-    "t": 16.55,
+    "t": 11.55,
     "n": 1,
     "gain": 0.6,
     "f": 90
    },
    {
     "type": "whoosh",
-    "t": 18.55,
+    "t": 13.55,
     "gain": 0.35,
     "dur": 0.5,
     "lo": 3000,
@@ -454,21 +408,21 @@
    },
    {
     "type": "thump",
-    "t": 18.6,
+    "t": 13.6,
     "gain": 0.45,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "static",
-    "t": 23.6,
+    "t": 18.4,
     "gain": 0.35,
     "dur": 0.25
    },
    {
     "type": "static",
-    "t": 25.4,
-    "gain": 0.4,
+    "t": 19.5,
+    "gain": 0.5,
     "dur": 0.5
    }
   ]
@@ -501,7 +455,7 @@
    "3am"
   ],
   "hook": "You hung up. At 3:33 Mr. Hale pulled into the lot. Then someone with his voice unlocked your door, while Hale was still by his car.",
-  "cover_offset_ms": 16900,
-  "pinned_comment": "Look under Hale at 0:06 👀 what's missing? Then vote: A = RUN TO HALE, B = HOLD THE DOOR. Most votes decides Episode 4. Follow so you don't miss who's at the door."
+  "cover_offset_ms": 11900,
+  "pinned_comment": "Pause at 0:04 and look under Hale 👀 what's missing? Then vote: A = RUN TO HALE, B = HOLD THE DOOR. Most votes decides Episode 4. Follow so you don't miss who's at the door."
  }
 }

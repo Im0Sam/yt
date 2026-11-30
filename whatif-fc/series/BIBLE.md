@@ -117,6 +117,28 @@ viewers reach 25 s, but every episode spent its last 8–9 s on the question car
 15. **Track it:** every run records TikTok retention at 1/3/5/8 s and comments + shares per 1k views per platform.
     If a rule here stops paying off, change it and note why.
 
+## Growth format v2 (2026-11-30 analysis, Samir: "analyse why it's not getting more views and make it better")
+Data: TikTok gives every video the same ~700-780-view first test batch (99% For You, 0% Follow/Search) and never pushes
+further: 3 s hold 36-61% (ns01 39%), shares 0 on every post. YouTube 'engaged views' are only ~50% of views (half the
+Shorts-feed viewers swipe within the first seconds); avg view 57-74% of length. Instagram skip rate 44-51% on recent Reels.
+About 40% of each episode was a small CCTV monitor inside the frame (a tiny picture on a phone). Each episode opened on a
+recap ("You didn't open the door", "EP 2 · YOU VOTED B"), which reads as "you missed something" to cold viewers. Only 7%
+of TikTok viewers reached 25 s. These override earlier rules where they differ:
+16. **Length 18-20 s.** One rule, one clue, one scare, the vote. Scare at ~11.5 s, vote card 13.6-18.4 s, 1 s clue
+    rewatch, 0.5 s loop back into frame 1 (the same face), so replays count.
+17. **Full-screen pictures.** Camera feeds fill the screen (`horror.CRT_FULL = True`; feed lifted `CRT_LIFT` px so its
+    middle sits above the captions). No monitor-in-a-frame shots. Frames brighter: `horror.DARK_SCALE = 0.8`.
+18. **Standalone hook.** Hook text and first VO line are the episode's rule, understandable with no earlier episodes
+    ("NEVER SAY / YOUR NAME.", "HE HAS A KEY. / DON'T LET HIM IN."). The vote is rewarded by the small badge only; the
+    consequence of the vote is shown, not narrated as a recap.
+19. **Frame 1 = the face, full-screen, whole face visible** (zoom ~1.1, not an extreme close-up of the eyes), hit at 0.3 s.
+20. **Instagram posts go out as Trial Reels** (`trial_params {graduation_strategy: "SS_PERFORMANCE"}`; Samir 2026-11-30):
+    shown to non-followers first (the old followers came for football), shared with followers automatically if they
+    perform. If Instagram refuses a trial for the account, post a normal Reel and note it.
+21. **Searchable captions:** TikTok/IG captions name the genre in plain words after "A or B? 👇" (e.g. "scary motel
+    story", "creepy night shift rules") because search and hashtag traffic are 0%.
+22. First test of v2 = ns03 (posted 2026-12-01). Compare 3 s hold, avg watch %, full-watch rate and views against ns01/ns02.
+
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,
   or famous horror IP (no Slender-type, SCP, Backrooms or movie-monster lookalikes).

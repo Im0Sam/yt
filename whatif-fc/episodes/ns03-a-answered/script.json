@@ -5,74 +5,65 @@
  "branch_of": "ns02-b-stayed",
  "branch": "A",
  "title_internal": "Night Shift Rules 3A: Your Name",
- "duration": 26.0,
+ "duration": 20.0,
  "voice": "am_michael",
  "seed": 117,
  "style": {
   "hl_col": "#ff2b2b",
   "hook2_col": "#ff2b2b",
   "badge": "EP 3 · YOU VOTED: A",
-  "badge_until": 3.2
+  "badge_until": 2.6
  },
  "hook": {
-  "line1": "YOU ANSWERED.",
-  "line2": "IT HAS YOUR NAME.",
+  "line1": "NEVER SAY",
+  "line2": "YOUR NAME.",
   "until": 1.3,
   "pulse_at": 0.3
  },
  "lines": [
   {
-   "text": "You answered.",
-   "caption": "YOU ANSWERED.",
+   "text": "Never say your name.",
+   "caption": "NEVER SAY YOUR NAME.",
    "hl": [
-    "ANSWERED."
+    "NAME."
    ],
-   "anchor": 0.3,
-   "speed": 1.15
+   "anchor": 0.25,
+   "speed": 1.2
   },
   {
-   "text": "It said your name back. In your voice.",
-   "caption": "IT SAID YOUR NAME BACK. IN YOUR VOICE.",
+   "text": "You did. It said it back, in your voice.",
+   "caption": "YOU DID. IT SAID IT BACK, IN YOUR VOICE.",
    "hl": [
     "VOICE."
    ],
-   "anchor": 1.45,
-   "speed": 1.3
+   "anchor": 1.35,
+   "speed": 1.4
   },
   {
-   "text": "Then the hall lights went out. One by one.",
-   "caption": "THEN THE HALL LIGHTS WENT OUT. ONE BY ONE.",
+   "text": "The hall lights died, one by one.",
+   "caption": "THE HALL LIGHTS DIED, ONE BY ONE.",
    "hl": [
-    "OUT."
+    "DIED,"
    ],
-   "anchor": 3.5,
-   "speed": 1.3
+   "anchor": 3.1,
+   "speed": 1.35
   },
   {
-   "text": "The light under your door died.",
-   "caption": "THE LIGHT UNDER YOUR DOOR DIED.",
-   "hl": [
-    "DIED."
-   ],
-   "anchor": 5.9,
-   "speed": 1.25
-  },
-  {
-   "text": "Something slid under the door.",
-   "caption": "SOMETHING SLID UNDER THE DOOR.",
+   "text": "Then something slid under the door.",
+   "caption": "THEN SOMETHING SLID UNDER THE DOOR.",
    "hl": [
     "SLID"
    ],
-   "anchor": 7.9,
-   "speed": 1.25
+   "anchor": 4.9,
+   "speed": 1.35
   },
   {
-   "text": "Rule four. If it learns your name, it can open any door.",
+   "text": "If it learns your name, it can open any door.",
    "caption": "RULE 4: IF IT LEARNS YOUR NAME, IT CAN OPEN ANY DOOR.",
    "hl": [
     "ANY"
    ],
-   "anchor": 10.05,
+   "anchor": 6.65,
    "speed": 1.35
   },
   {
@@ -81,8 +72,8 @@
    "hl": [
     "TURNED."
    ],
-   "anchor": 12.7,
-   "speed": 1.15
+   "anchor": 8.9,
+   "speed": 1.2
   },
   {
    "text": "Then, nothing.",
@@ -90,8 +81,8 @@
    "hl": [
     "NOTHING."
    ],
-   "anchor": 14.7,
-   "speed": 1.0
+   "anchor": 10.45,
+   "speed": 1.1
   },
   {
    "text": "Found you.",
@@ -99,7 +90,7 @@
    "hl": [
     "YOU.\""
    ],
-   "anchor": 16.6,
+   "anchor": 11.6,
    "speed": 0.95,
    "voice": "bm_lewis",
    "pitch": -4,
@@ -107,14 +98,14 @@
    "fill": "#ff2b2b"
   },
   {
-   "text": "It's in the room. Kill the light, or run for the exit?",
-   "caption": "IT'S IN THE ROOM. KILL THE LIGHT, OR RUN FOR THE EXIT?",
+   "text": "Kill the light, or run for the exit?",
+   "caption": "KILL THE LIGHT, OR RUN FOR THE EXIT?",
    "hl": [
     "LIGHT,",
     "EXIT?"
    ],
-   "anchor": 18.7,
-   "speed": 1.3
+   "anchor": 13.7,
+   "speed": 1.25
   },
   {
    "text": "Comment A or B. Most votes decides episode four.",
@@ -123,17 +114,17 @@
     "A",
     "B."
    ],
-   "anchor": 21.4,
+   "anchor": 15.55,
    "speed": 1.35
   },
   {
-   "text": "Read rule five before you vote.",
-   "caption": "READ RULE 5 BEFORE YOU VOTE.",
+   "text": "Read rule five.",
+   "caption": "READ RULE 5.",
    "hl": [
-    "5"
+    "5."
    ],
-   "anchor": 23.75,
-   "speed": 1.25
+   "anchor": 18.4,
+   "speed": 1.2
   }
  ],
  "choice": {
@@ -186,23 +177,23 @@
     0.0
    ],
    [
-    3.4,
+    3.0,
     0.0
    ],
    [
-    3.45,
+    3.05,
     0.4
    ],
    [
-    4.6,
+    3.9,
     0.25
    ],
    [
-    5.4,
+    4.7,
     0.0
    ],
    [
-    26,
+    20,
     0
    ]
   ],
@@ -216,40 +207,36 @@
     0.14
    ],
    [
-    3.4,
+    3.0,
     0.16
    ],
    [
-    5.8,
-    0.2
-   ],
-   [
-    7.8,
+    4.8,
     0.22
    ],
    [
-    10.0,
+    6.6,
     0.25
    ],
    [
-    12.6,
+    8.8,
     0.3
    ],
    [
-    14.6,
+    10.4,
     0.08
    ],
    [
-    16.5,
+    11.5,
     0.45
    ],
    [
-    18.6,
+    13.6,
     0.2
    ],
    [
-    26,
-    0.15
+    20,
+    0.2
    ]
   ],
   "drone_hz": [
@@ -262,24 +249,24 @@
     41.2
    ],
    [
-    10.0,
+    6.6,
     41.2
    ],
    [
-    12.6,
+    8.8,
     43.7
    ],
    [
-    16.5,
+    11.5,
     46.2
    ],
    [
-    18.6,
+    13.6,
     41.2
    ],
    [
-    26,
-    41.2
+    20,
+    46.2
    ]
   ],
   "events": [
@@ -310,82 +297,68 @@
    },
    {
     "type": "static",
-    "t": 2.4,
+    "t": 2.2,
     "gain": 0.25,
     "dur": 0.6
    },
    {
     "type": "static",
-    "t": 3.4,
+    "t": 3.0,
     "gain": 0.35,
     "dur": 0.25
    },
    {
     "type": "thump",
-    "t": 3.75,
+    "t": 3.25,
     "gain": 0.35,
     "dur": 0.15,
     "f": 200
    },
    {
     "type": "thump",
-    "t": 4.05,
+    "t": 3.5,
     "gain": 0.35,
     "dur": 0.15,
     "f": 190
    },
    {
     "type": "thump",
-    "t": 4.35,
+    "t": 3.75,
     "gain": 0.35,
     "dur": 0.15,
     "f": 180
    },
    {
     "type": "thump",
-    "t": 4.65,
+    "t": 4.0,
     "gain": 0.4,
     "dur": 0.15,
     "f": 170
    },
    {
     "type": "thump",
-    "t": 4.95,
+    "t": 4.25,
     "gain": 0.45,
     "dur": 0.15,
     "f": 160
    },
    {
     "type": "thump",
-    "t": 5.25,
+    "t": 4.5,
     "gain": 0.5,
     "dur": 0.15,
     "f": 150
    },
    {
     "type": "thump",
-    "t": 5.8,
-    "gain": 0.35,
-    "dur": 0.3,
-    "f": 60
-   },
-   {
-    "type": "thump",
-    "t": 6.65,
-    "gain": 0.3,
-    "dur": 0.12,
-    "f": 900
-   },
-   {
-    "type": "thump",
-    "t": 7.8,
+    "t": 4.8,
     "gain": 0.3,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "whoosh",
-    "t": 7.95,
+    "t": 4.95,
     "gain": 0.3,
     "dur": 1.1,
     "lo": 4000,
@@ -393,67 +366,67 @@
    },
    {
     "type": "thump",
-    "t": 10.0,
+    "t": 6.6,
     "gain": 0.35,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "riser",
-    "t": 10.4,
+    "t": 6.9,
     "gain": 0.2,
-    "dur": 2.2
+    "dur": 1.9
    },
    {
     "type": "creak",
-    "t": 12.9,
+    "t": 9.0,
     "gain": 0.5,
-    "dur": 1.4,
+    "dur": 1.3,
     "f0": 260,
     "f1": 150
    },
    {
     "type": "heartbeat",
-    "t": 13.0,
-    "until": 16.3,
-    "period": 0.9,
+    "t": 9.0,
+    "until": 11.3,
+    "period": 0.8,
     "gain": 0.35
    },
    {
     "type": "thump",
-    "t": 15.6,
+    "t": 10.9,
     "gain": 0.3,
     "dur": 0.1,
     "f": 1200
    },
    {
     "type": "riser",
-    "t": 15.8,
+    "t": 10.8,
     "gain": 0.3,
     "dur": 0.7
    },
    {
     "type": "sting",
-    "t": 16.5,
+    "t": 11.5,
     "gain": 1.0,
     "dur": 2.0
    },
    {
     "type": "thump",
-    "t": 16.5,
+    "t": 11.5,
     "gain": 0.8,
     "dur": 0.4,
     "f": 50
    },
    {
     "type": "static",
-    "t": 16.5,
+    "t": 11.5,
     "gain": 0.6,
     "dur": 0.5
    },
    {
     "type": "whoosh",
-    "t": 18.55,
+    "t": 13.55,
     "gain": 0.35,
     "dur": 0.5,
     "lo": 3000,
@@ -461,22 +434,22 @@
    },
    {
     "type": "thump",
-    "t": 18.6,
+    "t": 13.6,
     "gain": 0.45,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "thump",
-    "t": 23.6,
+    "t": 18.4,
     "gain": 0.35,
     "dur": 0.3,
     "f": 60
    },
    {
     "type": "static",
-    "t": 25.4,
-    "gain": 0.4,
+    "t": 19.5,
+    "gain": 0.5,
     "dur": 0.5
    }
   ]
@@ -509,7 +482,7 @@
    "3am"
   ],
   "hook": "You answered the phone from Room 9 and said your name. It said it back, in your voice.",
-  "cover_offset_ms": 16900,
-  "pinned_comment": "Pause at 0:11 and read rule 5 👀 Then vote: A = KILL THE LIGHT, B = RUN FOR THE EXIT. Most votes decides Episode 4. Follow so you don't miss what happens in the dark."
+  "cover_offset_ms": 11900,
+  "pinned_comment": "Pause at 0:07 and read rule 5 👀 Then vote: A = KILL THE LIGHT, B = RUN FOR THE EXIT. Most votes decides Episode 4. Follow so you don't miss what happens in the dark."
  }
 }

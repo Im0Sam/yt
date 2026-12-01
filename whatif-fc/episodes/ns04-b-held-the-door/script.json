@@ -1,0 +1,452 @@
+{
+ "id": "ns04-b",
+ "slug": "ns04-b-held-the-door",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns03-b-hung-up",
+ "branch": "B",
+ "title_internal": "Night Shift Rules 4B: Two Shadows",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 142,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 4 · YOU VOTED: B",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HOLD THE DOOR.",
+  "line2": "DON'T LET GO.",
+  "until": 1.4,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "Hold the door. Don't let go.",
+   "caption": "HOLD THE DOOR. DON'T LET GO.",
+   "hl": [
+    "GO."
+   ],
+   "anchor": 0.25,
+   "speed": 1.3
+  },
+  {
+   "text": "Its fingers came through the gap.",
+   "caption": "ITS FINGERS CAME THROUGH THE GAP.",
+   "hl": [
+    "FINGERS"
+   ],
+   "anchor": 1.5,
+   "speed": 1.3
+  },
+  {
+   "text": "You slammed it. You locked it.",
+   "caption": "YOU SLAMMED IT. YOU LOCKED IT.",
+   "hl": [
+    "LOCKED"
+   ],
+   "anchor": 3.1,
+   "speed": 1.3
+  },
+  {
+   "text": "Then, silence. 4 a.m.",
+   "caption": "THEN, SILENCE. 4:00 A.M.",
+   "hl": [
+    "4:00"
+   ],
+   "anchor": 4.7,
+   "speed": 1.15
+  },
+  {
+   "text": "On camera, Hale walked to your door.",
+   "caption": "ON CAMERA, HALE WALKED TO YOUR DOOR.",
+   "hl": [
+    "HALE"
+   ],
+   "anchor": 6.45,
+   "speed": 1.3
+  },
+  {
+   "text": "It's me. The real me.",
+   "caption": "\"IT'S ME. THE REAL ME.\"",
+   "hl": [
+    "REAL"
+   ],
+   "anchor": 8.7,
+   "speed": 1.3,
+   "voice": "bm_george",
+   "pitch": -1
+  },
+  {
+   "text": "Two feet. Two shadows.",
+   "caption": "TWO FEET. TWO SHADOWS.",
+   "hl": [
+    "SHADOWS."
+   ],
+   "anchor": 10.2,
+   "speed": 1.35
+  },
+  {
+   "text": "Don't open it.",
+   "caption": "\"DON'T OPEN IT.\"",
+   "hl": [
+    "OPEN"
+   ],
+   "anchor": 11.65,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "Open the door, or keep it shut?",
+   "caption": "OPEN THE DOOR, OR KEEP IT SHUT?",
+   "hl": [
+    "OPEN",
+    "SHUT?"
+   ],
+   "anchor": 13.7,
+   "speed": 1.25
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode five.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 5.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.55,
+   "speed": 1.35
+  },
+  {
+   "text": "Count the shadows.",
+   "caption": "COUNT THE SHADOWS.",
+   "hl": [
+    "SHADOWS."
+   ],
+   "anchor": 18.4,
+   "speed": 1.25
+  }
+ ],
+ "choice": {
+  "question": "Hale's at the door. Do you open it?",
+  "A": "OPEN THE DOOR",
+  "B": "KEEP IT SHUT",
+  "keywords": {
+   "A": [
+    "OPEN THE DOOR",
+    "OPEN IT",
+    "OPEN",
+    "LET HIM IN",
+    "LET HALE IN"
+   ],
+   "B": [
+    "KEEP IT SHUT",
+    "KEEP IT CLOSED",
+    "KEEP SHUT",
+    "SHUT",
+    "DON'T OPEN",
+    "DONT OPEN",
+    "DO NOT OPEN",
+    "STAY",
+    "DON'T"
+   ]
+  },
+  "tie_break": "B"
+ },
+ "sound": {
+  "rain": 0.25,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    4.6,
+    0.3
+   ],
+   [
+    4.65,
+    0.12
+   ],
+   [
+    11.3,
+    0.12
+   ],
+   [
+    11.35,
+    0
+   ],
+   [
+    20,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.4,
+    0.3
+   ],
+   [
+    3.0,
+    0.3
+   ],
+   [
+    4.6,
+    0.08
+   ],
+   [
+    6.4,
+    0.15
+   ],
+   [
+    8.6,
+    0.22
+   ],
+   [
+    11.5,
+    0.4
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    20,
+    0.2
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.4,
+    43.7
+   ],
+   [
+    4.6,
+    41.2
+   ],
+   [
+    8.6,
+    43.7
+   ],
+   [
+    11.5,
+    46.2
+   ],
+   [
+    13.6,
+    41.2
+   ],
+   [
+    20,
+    46.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "static",
+    "t": 0.0,
+    "gain": 0.6,
+    "dur": 0.3
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.0
+   },
+   {
+    "type": "thump",
+    "t": 0.3,
+    "gain": 0.7,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "thump",
+    "t": 1.3,
+    "gain": 0.8,
+    "dur": 0.35,
+    "f": 65
+   },
+   {
+    "type": "creak",
+    "t": 1.5,
+    "gain": 0.45,
+    "dur": 1.3,
+    "f0": 260,
+    "f1": 160
+   },
+   {
+    "type": "thump",
+    "t": 3.25,
+    "gain": 1.0,
+    "dur": 0.4,
+    "f": 60
+   },
+   {
+    "type": "thump",
+    "t": 3.25,
+    "gain": 0.4,
+    "dur": 0.12,
+    "f": 900
+   },
+   {
+    "type": "thump",
+    "t": 3.9,
+    "gain": 0.5,
+    "dur": 0.15,
+    "f": 240
+   },
+   {
+    "type": "thump",
+    "t": 4.6,
+    "gain": 0.25,
+    "dur": 0.2,
+    "f": 60
+   },
+   {
+    "type": "knock",
+    "t": 5.0,
+    "n": 2,
+    "gap": 1.0,
+    "gain": 0.12,
+    "f": 2200
+   },
+   {
+    "type": "static",
+    "t": 6.4,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "footsteps",
+    "t": 6.5,
+    "n": 8,
+    "step": 0.27,
+    "gain": 0.25
+   },
+   {
+    "type": "knock",
+    "t": 8.6,
+    "n": 3,
+    "gap": 0.3,
+    "gain": 0.5,
+    "f": 140
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.0,
+    "until": 11.3,
+    "period": 0.7,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "sting",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "thump",
+    "t": 11.5,
+    "gain": 0.8,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "static",
+    "t": 11.5,
+    "gain": 0.6,
+    "dur": 0.5
+   },
+   {
+    "type": "knock",
+    "t": 11.55,
+    "n": 2,
+    "gap": 0.15,
+    "gain": 0.45,
+    "f": 600
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 18.4,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "static",
+    "t": 19.5,
+    "gain": 0.5,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "Never Open the Office Door After 3 AM, Even for Him | Night Shift Rules Ep 4",
+  "description": "You held the door. Its fingers came through the gap. Then at 4 a.m. Mr. Hale knocked: \"It's me. The real me.\" Two feet under the door, two shadows. And something at the window behind you said: don't open it.\nNight Shift Rules, Episode 4. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nHale's at the door. Comment A (open the door) or B (keep it shut). Most votes decides Episode 5 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "motel horror",
+   "3am"
+  ],
+  "hook": "You held the door. At 4 a.m. Mr. Hale knocked: \"It's me. The real me.\" Then something at the window behind you said: don't open it.",
+  "cover_offset_ms": 11900,
+  "pinned_comment": "Pause at 0:09 and count the shadows under the door 👀 Then vote: A = OPEN THE DOOR, B = KEEP IT SHUT. Most votes decides Episode 5. Follow so you don't miss who's really out there."
+ }
+}

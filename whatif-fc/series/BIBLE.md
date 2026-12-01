@@ -44,6 +44,12 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
   dark-grey old sedan (`horror.car`). Office deadbolt close-up `horror.deadbolt`; door forced open on its chain
   `horror.door_chain_gap`; the torn bottom half of Hale's note `horror.torn_note` (ns03-a: rules 4 and 5);
   caller-ID close-up `horror.lcd_close`. `room9_cam(lamp=0)` = Room 9 dark.
+- ns04 props/places (`engine/horror.py`): `lot_pov` (eye-level across the rainy lot, Hale beside his car, `hale_back`),
+  `shadow_check` (Hale's shoes with no shadow next to the tyre's long shadow), `ignition` (car keys with a "CAR" tag),
+  `door_fingers` (its long grey fingers round the door edge), `wall_clock`, `under_door` (shoes + shadows in the gap),
+  `office_window` (the office's back window with venetian blinds), `scare_face(glasses=1)` (its face behind Hale's glasses).
+- **The real Mr. Hale's voice** (ns04-b): Kokoro `bm_george`, pitch -1, no whisper, white captions. The Visitor imitating
+  him stays `bm_lewis` + whisper, red captions. **Shadow rule:** the real Hale casts a shadow; the thing wearing him doesn't.
 - New characters get a one-line visual description here.
 
 ## Episode formula (horror + vote)
@@ -138,6 +144,11 @@ of TikTok viewers reached 25 s. These override earlier rules where they differ:
 21. **Searchable captions:** TikTok/IG captions name the genre in plain words after "A or B? 👇" (e.g. "scary motel
     story", "creepy night shift rules") because search and hashtag traffic are 0%.
 22. First test of v2 = ns03 (posted 2026-12-01). Compare 3 s hold, avg watch %, full-watch rate and views against ns01/ns02.
+23. **Data 2026-12-01 (ns02-b, 26 s, recap opener, ~24 h):** votes fell 6 -> 1 (YouTube 5 -> 0 comments on the same
+    ~1.2k views; the only vote came from Instagram). TikTok 3 s hold 34% (ns01 39%), avg watch 5.4 s, 4% reach 25 s.
+    Instagram improved (skip 37%, 13.2 s avg, 216 views, best horror Reel). This backs rule 18 (no recap openers).
+    **Instagram Trial Reels are refused for this account** ("too few followers to create trial reels", 2026-12-01):
+    keep trying `trial_params` each run (it becomes available with more followers) and fall back to a normal Reel.
 
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,

@@ -93,6 +93,20 @@
      "branch_of": "ns02-b-stayed",
      "branch": "B",
      "beat": "You slam the phone down; Room 9's lamp goes out. 3:33 headlights in the lot; CAM 01: Mr. Hale by his car, keys on his belt (P.S.). Hale's voice at the office door: 'It's me. I've got my key.' The deadbolt turns by itself, but on CAM 01 Hale is still by his car. Scare: the door bangs open against the chain, its face in the gap ('Let me in'). Vote: A run to Hale / B hold the door. Clue: Hale casts no shadow under the lot lamp (the car does)."
+    },
+    {
+     "ep": "ns04",
+     "slug": "ns04-a-ran-to-hale",
+     "branch_of": "ns03-b-hung-up",
+     "branch": "A",
+     "beat": "You run out into the rain toward Hale by his car ('Over here. Get in the car.'). His feet: no shadow. His car keys hang in the ignition. He won't turn around; then he does: its face behind Hale's round glasses ('You noticed.'). Vote: A take his car / B run back inside. Clue: the keys in the ignition."
+    },
+    {
+     "ep": "ns04",
+     "slug": "ns04-b-held-the-door",
+     "branch_of": "ns03-b-hung-up",
+     "branch": "B",
+     "beat": "You hold the door; long grey fingers curl round its edge; you slam it and lock it. 4:00 a.m. silence. CAM 04: Hale walks down the hall to the office, and he throws a shadow. 'It's me. The real me.' Under the door: two feet, two shadows. Scare: its face at the office's back window behind you ('Don't open it.'). Vote: A open the door / B keep it shut. Clue: the shadows."
     }
    ]
   }
@@ -562,6 +576,82 @@
     }
    },
    "vote_count_on_or_after": "2026-12-02"
+  },
+  {
+   "ep": "ns04",
+   "slug": "ns04-a-ran-to-hale",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-12-01",
+   "duration_s": 20.0,
+   "branch_of": "ns03-b-hung-up",
+   "video": "whatif-fc/videos/ns04-a-ran-to-hale.mp4",
+   "branch": "A",
+   "choice": {
+    "question": "It's right behind you. What do you do?",
+    "A": "TAKE HIS CAR",
+    "B": "RUN BACK INSIDE",
+    "keywords": {
+     "A": [
+      "TAKE HIS CAR",
+      "TAKE THE CAR",
+      "CAR",
+      "DRIVE",
+      "DRIVE AWAY",
+      "GET IN THE CAR",
+      "KEYS"
+     ],
+     "B": [
+      "RUN BACK INSIDE",
+      "BACK INSIDE",
+      "INSIDE",
+      "RUN BACK",
+      "GO BACK",
+      "OFFICE",
+      "RUN INSIDE"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "Growth format v2 (20 s). Frame 1 = its whole face pressed into the chained door gap, hook 'NO SHADOW? / IT ISN'T HIM.' New shots: POV run across the rainy lot with your flashlight (lot_pov), Hale by his car, ground close-up of his feet with no shadow next to the tyre's long shadow (shadow_check), car keys in the ignition (ignition), Hale's back, scare face wearing Hale's round glasses (scare_face glasses=1). Plant: keys in the ignition 6.8-8.6 s and 18.4-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s."
+  },
+  {
+   "ep": "ns04",
+   "slug": "ns04-b-held-the-door",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-12-01",
+   "duration_s": 20.0,
+   "branch_of": "ns03-b-hung-up",
+   "video": "whatif-fc/videos/ns04-b-held-the-door.mp4",
+   "branch": "B",
+   "choice": {
+    "question": "Hale's at the door. Do you open it?",
+    "A": "OPEN THE DOOR",
+    "B": "KEEP IT SHUT",
+    "keywords": {
+     "A": [
+      "OPEN THE DOOR",
+      "OPEN IT",
+      "OPEN",
+      "LET HIM IN",
+      "LET HALE IN"
+     ],
+     "B": [
+      "KEEP IT SHUT",
+      "KEEP IT CLOSED",
+      "KEEP SHUT",
+      "SHUT",
+      "DON'T OPEN",
+      "DONT OPEN",
+      "DO NOT OPEN",
+      "STAY",
+      "DON'T"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "note": "Growth format v2 (20 s). Frame 1 = its whole face in the chained door gap, you shove the door at 0.9 s; hook 'HOLD THE DOOR. / DON'T LET GO.' New shots: long grey fingers round the door edge (door_fingers), wall clock 4:00 (wall_clock), CAM 04 Hale walking to the office WITH a shadow, the gap under the door with two shoes and two shadows (under_door), its face at the office's back window through the blinds (office_window). Real Hale's voice = bm_george (pitch -1), white captions. Plant: Hale's shadow 6.4-8.6 s, shadows under the door 8.6-11.4 s and 18.4-19.5 s. Scare 11.5 s, vote card 13.6-18.4 s, loop at 19.5 s. Cover = 11.9 s."
   }
  ],
  "accounts": {

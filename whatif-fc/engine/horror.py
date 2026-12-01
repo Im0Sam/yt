@@ -191,7 +191,7 @@ def visitor(c, x, y, s, t, back=True, eyes=0.0, pose=None, rim_col='#e8f5d0', ri
     return hx, hy
 
 
-def scare_face(c, cx, cy, sc, t, open_=1.0, tilt=-11):
+def scare_face(c, cx, cy, sc, t, open_=1.0, tilt=-11, glasses=0.0):
     """The Visitor's face pressed to the lens: long, grey-pale, uneven hollow eyes with pinpoint pupils,
     a thin grin that runs too far. PG: no blood, no wounds."""
     c.save()
@@ -233,6 +233,11 @@ def scare_face(c, cx, cy, sc, t, open_=1.0, tilt=-11):
         c.drawLine(x, 262, x, 262 + m * 0.6, paint('#2a2622', 0.7, stroke=3))
     # cardigan collar
     c.drawRect(skia.Rect(-420, 470, 420, 900), paint('#3e2b1e'))
+    if glasses > 0:   # ns04-a: Hale's round glasses, sitting on the wrong face
+        for dx, py in ((-120, -40), (125, -30)):
+            c.drawCircle(dx, py, 118, paint('#1e1e1e', glasses, stroke=16))
+            c.drawCircle(dx - 30, py - 40, 34, paint('#ffffff', 0.18 * glasses, blur=6))
+        c.drawLine(-4, -40, 9, -36, paint('#1e1e1e', glasses, stroke=14))
     c.restore()
 
 
@@ -872,3 +877,238 @@ def lcd_close(c, t, text, on=1.0, sub=''):
         f2 = skia.Font(FONT, 90)
         c.drawString(sub, 540 - f2.measureText(sub) / 2, 1040, f2, paint('#b8ff9a', on))
     glow(c, 540, 870, 520, '#9cff8a', 0.18 * on)
+
+
+# ================================================================ added for ns04 (the lot on foot, the ignition, fingers, clock,
+# under the door, the office window)
+def lot_pov(c, t, near=0.0, hale_a=1.0, hale_back=False, bob=0.0, light=0.75, rain_a=0.3, wave=0.0):
+    """Eye-level view across the parking lot in the rain: sodium lamp on a pole, Hale's old sedan, Mr. Hale beside it.
+    near 0..1 walks the camera toward the car. The car throws a lamp shadow; Hale throws none (the clue)."""
+    c.drawRect(FULL, paint('#07080c'))
+    sky(c, '#020308', '#0b1220', 0, 900)
+    hz = 860 + bob
+    g = skia.Paint(); g.setShader(lin_shader(0, hz, 0, H, ['#0c0c0f', '#1d1c1f']))
+    c.drawRect(skia.Rect(-400, hz, W + 400, H + 400), g)
+    sc = lerp(0.9, 2.2, near)
+    gy = hz + lerp(330, 620, near)
+    hx_ = lerp(860, 600, near)          # Hale stays in frame; the car sits to his left
+    cx = hx_ - 380 * sc
+    # sodium lamp
+    lx = cx - 430 * sc
+    c.drawRect(skia.Rect(lx - 8 * sc, gy - 900 * sc, lx + 8 * sc, gy), paint('#1a1a1a'))
+    glow(c, lx + 40 * sc, gy - 900 * sc, 160 * sc, '#ffb35a', 0.9)
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(rad_shader(cx, gy, 900 * sc, [('#ffb35a', 0.30 * light), ('#ffb35a', 0.0)]))
+    c.drawRect(FULL, p)
+    for k in range(-3, 5):   # bay lines
+        x0 = cx + k * 320 * sc
+        c.drawLine(x0, gy - 40 * sc, x0 + (x0 - 540) * 1.6, H + 300, paint('#d8d2b0', 0.16, stroke=6 * sc))
+    # car shadow (away from the lamp) + the car
+    _poly(c, [(cx - 220 * sc, gy - 20 * sc), (cx + 300 * sc, gy - 30 * sc), (cx + 900 * sc, gy + 160 * sc),
+              (cx + 200 * sc, gy + 220 * sc)], paint('#000000', 0.8, blur=12))
+    car(c, cx, gy, sc * 0.9, t, head=0.0, light=light * 0.8, shadow=0.0)
+    if hale_a > 0:
+        from characters import hale as _hale
+        hx = hx_
+        _hale(c, hx, gy + 30 * sc, 360 * sc, t, view='back' if hale_back else 'front', light=light,
+              rim='#ffb35a', rim_a=0.55)
+        if wave > 0:   # a raised hand, waving you over
+            ang = -40 + 25 * math.sin(t * 9) * wave
+            c.save(); c.translate(hx - 56 * sc * 0.36, gy + 30 * sc - 260 * sc * 0.36); c.rotate(ang)
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-10 * sc, -110 * sc, 10 * sc, 0), 8 * sc, 8 * sc),
+                        paint(mix('#000000', '#5a3f29', light)))
+            c.drawCircle(0, -118 * sc, 13 * sc, paint(mix('#000000', '#d2b49a', light)))
+            c.restore()
+    # the motel behind is out of shot; rain over everything
+    rain(c, t, n=220, a=rain_a, seed=11)
+
+
+def shadow_check(c, t, beam=1.0, light=0.75):
+    """Low close-up of wet asphalt under the lamp: the car's tyre with its long shadow, Mr. Hale's shoes and trouser
+    cuffs right beside it with no shadow at all; your flashlight beam sweeps across."""
+    g = skia.Paint(); g.setShader(lin_shader(0, 300, 0, H, ['#16151a', '#221f22']))
+    c.drawRect(FULL, g)
+    r = rng_for(404)
+    for k in range(70):   # wet sparkle
+        x, y = r.random() * W, 400 + r.random() * 1200
+        c.drawCircle(x, y, 2 + r.random() * 3, paint('#ffcf8f', 0.15 + 0.2 * r.random()))
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(rad_shader(200, 200, 1400, [('#ffb35a', 0.28 * light), ('#ffb35a', 0.0)]))
+    c.drawRect(FULL, p)
+    # tyre + long shadow (lamp top-left -> shadows fall bottom-right)
+    _poly(c, [(160, 820), (330, 800), (900, 1380), (640, 1430)], paint('#000000', 0.85, blur=12))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(80, 420, 340, 840), 60, 60), paint('#0b0b0b'))
+    c.drawRect(skia.Rect(60, 280, 380, 460), paint(mix('#000000', '#2b3036', light)))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(140, 520, 280, 740), 40, 40), paint('#3a3a3c', 0.7, stroke=10))
+    # lamp light pooled round his feet, so the missing shadow reads
+    q0 = skia.Paint(AntiAlias=True)
+    q0.setShader(rad_shader(700, 960, 520, [('#ffcf8f', 0.30 * light), ('#ffcf8f', 0.0)]))
+    c.drawRect(FULL, q0)
+    # Hale's shoes + trouser cuffs: no shadow
+    for fx in (600, 790):
+        c.drawPath(_shoe(fx, 900), paint('#3a2a1e'))
+        c.drawPath(_shoe(fx, 900), paint('#ffcf8f', 0.35, stroke=4))
+        c.drawRect(skia.Rect(fx - 58, 300, fx + 58, 880), paint(mix('#000000', '#3a3a40', light)))
+        c.drawLine(fx - 40, 300, fx - 46, 870, paint('#000000', 0.3, stroke=6))
+        c.drawLine(fx - 58, 870, fx + 58, 870, paint(mix('#000000', '#2a2a30', light), 1, stroke=10))
+    # flashlight beam pool
+    if beam > 0:
+        bx = 520 + 280 * math.sin(t * 1.3)
+        q = skia.Paint(AntiAlias=True)
+        q.setShader(rad_shader(bx, 1060, 420, [('#fff4d8', 0.32 * beam), ('#fff4d8', 0.0)]))
+        c.drawRect(FULL, q)
+    rain(c, t, n=120, a=0.22, seed=12, length=40)
+
+
+def _shoe(x, y):
+    p = skia.Path()
+    p.moveTo(x - 60, y - 40); p.lineTo(x + 60, y - 40); p.quadTo(x + 90, y + 10, x + 70, y + 40)
+    p.lineTo(x - 70, y + 40); p.quadTo(x - 80, y, x - 60, y - 40); p.close()
+    return p
+
+
+def ignition(c, t, swing=1.0, light=0.6, head=0.0):
+    """Through the driver's window: dashboard, steering wheel, and a key in the ignition with a paper tag, swinging."""
+    c.drawRect(FULL, paint('#050507'))
+    # dashboard
+    d = skia.Paint(); d.setShader(lin_shader(0, 700, 0, 1300, [mix('#000000', '#2a2622', light), '#0b0a09']))
+    _poly(c, [(-200, 760), (1280, 640), (1280, 1500), (-200, 1500)], d)
+    for k in range(3):   # gauges
+        gx = 220 + k * 170
+        c.drawCircle(gx, 820, 70, paint('#0a0a0a'))
+        c.drawCircle(gx, 820, 70, paint(mix('#000000', '#8a8070', light), 1, stroke=5))
+        c.drawLine(gx, 820, gx + 50 * math.cos(-2.4 + k), 820 + 50 * math.sin(-2.4 + k), paint('#ff6a3a', 0.8, stroke=5))
+    # steering wheel
+    c.drawCircle(330, 980, 300, paint(mix('#000000', '#1c1a18', light * 1.2), 1, stroke=46))
+    c.drawLine(80, 1000, 580, 1000, paint(mix('#000000', '#1c1a18', light * 1.2), 1, stroke=40))
+    # ignition + key
+    ix, iy = 760, 900
+    c.drawCircle(ix, iy, 46, paint(mix('#000000', '#5a5a5a', light * 1.4)))
+    c.drawCircle(ix, iy, 18, paint('#0a0a0a'))
+    ang = 18 * swing * math.sin(t * 3.1)
+    c.save(); c.translate(ix, iy); c.rotate(ang)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-30, -14, 70, 14), 12, 12), paint(mix('#000000', '#d8b45a', light * 1.8)))
+    c.drawCircle(70, 0, 34, paint(mix('#000000', '#c9a24a', light * 1.8), 1, stroke=7))
+    c.drawLine(70, 34, 60, 160, paint('#8a7a5a', 1, stroke=4))
+    c.save(); c.translate(60, 230); c.rotate(-6)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-60, -70, 60, 70), 8, 8), paint('#e6dfcf'))
+    f = skia.Font(FONT, 70)
+    c.drawString('CAR', -f.measureText('CAR') / 2, 25, f, paint('#2a2a2a'))
+    c.restore()
+    c.restore()
+    glow(c, ix, iy, 260, '#ffd27a', 0.25 * light)
+    # window frame + rain streaks on the glass
+    c.drawRect(skia.Rect(-400, -400, W + 400, 330), paint('#020203'))
+    c.drawRect(skia.Rect(-400, 1500, W + 400, H + 400), paint('#020203'))
+    c.drawRect(skia.Rect(0, 330, W, 1500), paint('#6a8aa0', 0.05))
+    r = rng_for(66)
+    for k in range(40):
+        x, y0 = r.random() * W, 330 + r.random() * 900
+        c.drawLine(x, y0, x + 6, y0 + 60 + r.random() * 160, paint('#cfe3ff', 0.18, stroke=3))
+    if head > 0:
+        glow(c, 540, 900, 900, '#fff6d8', 0.3 * head)
+
+
+def door_fingers(c, t, curl=0.0, push=0.0, light=0.4):
+    """Close on the door's edge where it's forced open on the chain: long grey fingers curl round from the hallway side.
+    push 0..1 squeezes the gap shut (you throw your weight on it)."""
+    ajar = 1.0 - 0.75 * push
+    door_chain_gap(c, t, ajar=ajar, face=0.0, lt=1.5, light=light, hall=0.7)
+    gx0 = 910 - 230 * ajar
+    if curl > 0:
+        for k in range(4):
+            y = 700 + k * 74 + 10 * math.sin(t * 5 + k)
+            ln = (230 - abs(k - 1.3) * 40) * curl
+            c.save(); c.translate(gx0 + 20, y); c.rotate(-4 + 3 * k)
+            path = skia.Path()   # long, thin, slightly bent grey finger
+            path.moveTo(0, -15); path.quadTo(-ln * 0.5, -22, -ln, -8); path.quadTo(-ln - 14, 4, -ln, 12)
+            path.quadTo(-ln * 0.5, 18, 0, 15); path.close()
+            c.drawPath(path, paint('#000000', 0.5, blur=8))
+            c.drawPath(path, paint('#bdb7a8'))
+            c.drawPath(path, paint('#3a3631', 0.6, stroke=3))
+            for j in (0.33, 0.66):   # knuckles
+                c.drawLine(-ln * j, -14, -ln * j + 5, 12, paint('#6a6458', 0.9, stroke=3))
+            c.drawOval(skia.Rect(-ln - 4, -8, -ln + 22, 9), paint('#8e877a'))   # nail
+            c.restore()
+        darkness(c, gx0 - 80, 800, 520, dark=0.5, tint=0.0)
+
+
+def wall_clock(c, t, h=4, m=0.0, light=0.55):
+    """Round office wall clock on the olive wallpaper; second hand ticking."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light)))
+    r = rng_for(12)
+    for k in range(18):
+        x = k * 70 + 20
+        c.drawLine(x, -400, x, H + 400, paint('#000000', 0.08, stroke=10))
+    cx, cy, R = 540, 860, 360
+    c.drawCircle(cx + 14, cy + 22, R + 30, paint('#000000', 0.6, blur=24))
+    c.drawCircle(cx, cy, R + 30, paint(mix('#000000', '#2a2420', light * 1.6)))
+    c.drawCircle(cx, cy, R, paint(mix('#000000', '#e8e0cc', light * 1.5)))
+    for k in range(60):
+        a = k * math.pi / 30
+        r0 = R - (50 if k % 5 == 0 else 22)
+        c.drawLine(cx + r0 * math.sin(a), cy - r0 * math.cos(a), cx + (R - 10) * math.sin(a), cy - (R - 10) * math.cos(a),
+                   paint('#1a1a1a', 1, stroke=12 if k % 5 == 0 else 4))
+    ha = (h % 12 + m / 60) * math.pi / 6
+    ma = m * math.pi / 30
+    sa = int(t * 1) * math.pi / 30
+    c.drawLine(cx, cy, cx + 190 * math.sin(ha), cy - 190 * math.cos(ha), paint('#111111', 1, stroke=26))
+    c.drawLine(cx, cy, cx + 290 * math.sin(ma), cy - 290 * math.cos(ma), paint('#111111', 1, stroke=16))
+    c.drawLine(cx, cy, cx + 310 * math.sin(sa), cy - 310 * math.cos(sa), paint(RED, 1, stroke=6))
+    c.drawCircle(cx, cy, 20, paint(RED))
+    glow(c, cx - 120, cy - 140, 260, '#ffffff', 0.12)
+
+
+def under_door(c, t, feet=1.0, shadows=1.0, light=0.8, shuffle=0.0):
+    """Lying on the carpet, looking at the gap under the office door: a bright strip of hallway light, one pair of shoes
+    standing in it, and each shoe throws a shadow across the lit carpet on your side (a real person)."""
+    c.drawRect(FULL, paint('#050404'))
+    c.drawRect(skia.Rect(-400, -400, W + 400, 880), paint(mix('#000000', '#4a2f1b', 0.35)))     # door bottom
+    for k in range(14):
+        x = k * 90
+        c.drawLine(x, -400, x + 5, 880, paint('#000000', 0.15, stroke=4))
+    gy0, gy1 = 880, 960
+    c.drawRect(skia.Rect(-400, gy0, W + 400, gy1), paint('#ffd9a0', 0.95 * light))
+    g = skia.Paint(); g.setShader(lin_shader(0, gy1, 0, H, [mix('#000000', CARPET, 0.9), '#0a0405']))
+    c.drawRect(skia.Rect(-400, gy1, W + 400, H + 400), g)
+    # hallway light spilling under the door onto your carpet
+    q = skia.Paint(AntiAlias=True)
+    q.setShader(rad_shader(540, gy1, 760, [('#ffd9a0', 0.55 * light), ('#ffd9a0', 0.0)]))
+    c.drawRect(skia.Rect(-400, gy1, W + 400, H + 400), q)
+    r = rng_for(5)
+    for k in range(400):   # carpet pile catching the light
+        x, y = r.random() * W, gy1 + r.random() * 900
+        c.drawCircle(x, y, 3, paint('#ffd9a0', 0.14 * light * max(0, 1 - (y - gy1) / 700)))
+    for k, fx in enumerate((400, 660)):
+        dx = 12 * shuffle * math.sin(t * 7 + k)
+        if feet > 0 and shadows > 0:
+            _poly(c, [(fx - 70 + dx, gy1), (fx + 70 + dx, gy1), (fx + 230 + dx * 2, 1460), (fx - 30 + dx * 2, 1460)],
+                  paint('#000000', 0.85 * feet * shadows, blur=10))
+        if feet > 0:
+            sh = skia.Path()   # shoe toes in the gap
+            sh.moveTo(fx - 80 + dx, gy1); sh.lineTo(fx - 80 + dx, gy0 + 18); sh.quadTo(fx + dx, gy0 - 4, fx + 80 + dx, gy0 + 18)
+            sh.lineTo(fx + 80 + dx, gy1); sh.close()
+            c.drawPath(sh, paint('#0a0806', feet))
+    glow(c, 540, gy0, 600, '#ffd9a0', 0.25 * light)
+
+
+def office_window(c, t, face=0.0, lt=0.0, blinds=1.0, light=0.45):
+    """The office's back window from inside: venetian blinds, the dark lot behind; face 0..1 pressed between the slats."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light)))
+    x0, x1, y0, y1 = 120, 960, 300, 1320
+    c.drawRect(skia.Rect(x0 - 40, y0 - 40, x1 + 40, y1 + 40), paint(mix('#000000', '#2a2016', light * 1.6)))
+    c.drawRect(skia.Rect(x0, y0, x1, y1), paint('#05070b'))
+    glow(c, 300, 1250, 500, '#ffb35a', 0.25)       # the lot lamp far away
+    if face > 0:
+        c.save(); c.clipRect(skia.Rect(x0, y0, x1, y1))
+        scare_face(c, 560, 820, lerp(0.55, 0.95, ease_out(face)) + 0.02 * lt, t, open_=ease(seg(lt, 0.1, 0.8)), tilt=-3)
+        c.restore()
+    n = 22
+    for k in range(n):   # slats (pulled half open)
+        y = y0 + k * (y1 - y0) / n
+        hgt = (y1 - y0) / n * (0.55 * blinds)
+        c.drawRect(skia.Rect(x0, y, x1, y + hgt), paint(mix('#000000', '#d8d0b8', light * 1.3)))
+        c.drawLine(x0, y + hgt, x1, y + hgt, paint('#000000', 0.4, stroke=3))
+    for sx in (x0 + 160, x1 - 160):
+        c.drawLine(sx, y0, sx, y1, paint('#bfb59a', 0.6, stroke=4))
+    c.drawRect(skia.Rect(x0 - 60, y1 + 40, x1 + 60, y1 + 80), paint(mix('#000000', '#3a2a1a', light * 1.6)))   # sill

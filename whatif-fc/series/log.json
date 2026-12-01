@@ -1,5 +1,5 @@
 {
- "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-11-30 run: ns01 vote B 6-0, posted ns02-b-stayed, skipped ns02-a-opened, built ns03-a-answered + ns03-b-hung-up. The 2026-12-01 run counts the ns02-b votes, posts the winning ns03 branch, marks the other 'skipped', then builds both ns04 branches.",
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-01 run: ns02-b vote B 1-0, posted ns03-b-hung-up, skipped ns03-a-answered, built ns04-a + ns04-b. The 2026-12-02 run counts the ns03-b votes, posts the winning ns04 branch, marks the other 'skipped', then builds both ns05 branches.",
  "arcs": [
   {
    "id": "arc01-el-viejo",
@@ -59,7 +59,8 @@
    "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending.",
    "canon": [
     "ep1 (ns01): 3:00 a.m., three knocks at the office door; a voice exactly like Hale's says 'It's me. Hale. I forgot my key.' The rules note's P.S. says 'I always have my key.' Peephole: a tall Hale-shaped figure far down the hall, back turned; it whispers 'Open the door.' Then its face fills the peephole. Vote: A open it / B don't.",
-    "ep2 (ns02-b, viewers voted B 6-0): you kept the door shut. On the office monitor the Visitor walks into Room 9. 3:17 the desk phone rings, LCD 'ROOM 9'. Hale's voice: 'Don't open that door.' Room 9's camera (CAM 07): the receiver hangs off the stand, nobody holding it. It says your name (rule 3). Its face fills Room 9's camera. Vote: A answer / B hang up."
+    "ep2 (ns02-b, viewers voted B 6-0): you kept the door shut. On the office monitor the Visitor walks into Room 9. 3:17 the desk phone rings, LCD 'ROOM 9'. Hale's voice: 'Don't open that door.' Room 9's camera (CAM 07): the receiver hangs off the stand, nobody holding it. It says your name (rule 3). Its face fills Room 9's camera. Vote: A answer / B hang up.",
+    "ep3 (ns03-b, viewers voted B 1-0): you slammed the phone down; Room 9's lamp went out. 3:33 headlights in the lot; CAM 01: Mr. Hale by his old grey sedan, keys on his belt, but he casts no shadow under the lot lamp (the car does). Hale's voice at the office door: 'It's me. I've got my key.' The deadbolt turned by itself while Hale was still by his car on CAM 01. The door banged open against the chain: its face in the gap ('Let me in'). Vote: A run to Hale / B hold the door."
    ],
    "outline": [
     {
@@ -419,13 +420,44 @@
      "permalink": "https://www.instagram.com/reel/DgX9R80JWW3/"
     }
    },
-   "vote_count_on_or_after": "2026-12-01"
+   "vote_count_on_or_after": "2026-12-01",
+   "vote": {
+    "A": 0,
+    "B": 1,
+    "result": "B",
+    "decided_by": "most votes",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "instagram": {
+      "A": 0,
+      "B": 1,
+      "comments_read": 2,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-01 17:36 UTC",
+    "options": {
+     "A": "ANSWER",
+     "B": "HANG UP"
+    }
+   }
   },
   {
    "ep": "ns03",
    "slug": "ns03-a-answered",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "skipped",
    "built": "2026-11-30 (re-cut v2)",
    "video": "whatif-fc/videos/ns03-a-answered.mp4",
    "duration_s": 20.0,
@@ -459,13 +491,13 @@
     },
     "tie_break": "A"
    },
-   "note": "Growth format v2 (20 s, full-screen feeds, standalone hook 'NEVER SAY / YOUR NAME.'). Frame 1 = its face full-screen on Room 9's camera. Shots: caller-ID LCD with your voice's waveform, hall lights dying (full-screen CCTV), torn note sliding under the door, torn note close-up (rules 4 + 5), handle turning, flashlight dying. Plant: rule 5 'IT CAN'T SEE IN THE DARK' 6.6-8.8 s and 18.4-19.5 s. Scare 11.5 s (flashlight back on, face right there) + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s."
+   "note": "Growth format v2 (20 s, full-screen feeds, standalone hook 'NEVER SAY / YOUR NAME.'). Frame 1 = its face full-screen on Room 9's camera. Shots: caller-ID LCD with your voice's waveform, hall lights dying (full-screen CCTV), torn note sliding under the door, torn note close-up (rules 4 + 5), handle turning, flashlight dying. Plant: rule 5 'IT CAN'T SEE IN THE DARK' 6.6-8.8 s and 18.4-19.5 s. Scare 11.5 s (flashlight back on, face right there) + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s. Skipped 2026-12-01: ns02-b vote went B (1-0)."
   },
   {
    "ep": "ns03",
    "slug": "ns03-b-hung-up",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "posted",
    "built": "2026-11-30 (re-cut v2)",
    "video": "whatif-fc/videos/ns03-b-hung-up.mp4",
    "duration_s": 20.0,
@@ -500,7 +532,36 @@
     },
     "tie_break": "B"
    },
-   "note": "Growth format v2 (20 s, full-screen feeds, standalone hook 'HE HAS A KEY. / DON'T LET HIM IN.'). Frame 1 = its face full-screen on Room 9's camera, hard cut at 0.75 s to the receiver slammed down. Shots: motel exterior + car pulling in, CAM 01 Hale by his car, office door (Hale's voice), deadbolt turning by itself, Hale still at his car, door forced open on its chain with the face in the gap. Plant: Hale casts no shadow on CAM 01 (3.4-5.4, 9.0-11.4, 18.4-19.5 s). Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s."
+   "note": "Growth format v2 (20 s, full-screen feeds, standalone hook 'HE HAS A KEY. / DON'T LET HIM IN.'). Frame 1 = its face full-screen on Room 9's camera, hard cut at 0.75 s to the receiver slammed down. Shots: motel exterior + car pulling in, CAM 01 Hale by his car, office door (Hale's voice), deadbolt turning by itself, Hale still at his car, door forced open on its chain with the face in the gap. Plant: Hale casts no shadow on CAM 01 (3.4-5.4, 9.0-11.4, 18.4-19.5 s). Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop into the face at 19.5 s. Cover = 11.9 s.",
+   "posts": {
+    "youtube": {
+     "video_id": "U1dvRWzFgAg",
+     "posted": "2026-12-01",
+     "via": "buffer",
+     "buffer_post_id": "6b0f05ba8dbacba4d493d0af",
+     "title": "Never Let Him In, Even With a Key | Night Shift Rules Ep 3 #Shorts",
+     "url": "https://www.youtube.com/shorts/U1dvRWzFgAg"
+    },
+    "tiktok": {
+     "posted": "2026-12-01",
+     "via": "buffer",
+     "buffer_post_id": "6b0f05bdbfb4e8cc123b5e9a",
+     "cover_offset_ms": 11900,
+     "video_id": "7714391054287506721",
+     "url": "https://tiktok.com/@cortex_creator/video/7714391054287506721"
+    },
+    "instagram": {
+     "media_id": "18577717732076411",
+     "posted": "2026-12-01",
+     "via": "windsor",
+     "pinned_comment_id": "17980908833932163",
+     "cover_offset_ms": 11900,
+     "permalink": "https://www.instagram.com/reel/DgaiF57zW02/",
+     "trial": false,
+     "trial_note": "Trial Reel refused: 'this Instagram account has too few followers to create trial reels'. Posted as a normal Reel."
+    }
+   },
+   "vote_count_on_or_after": "2026-12-02"
   }
  ],
  "accounts": {
@@ -900,6 +961,23 @@
     },
     "vote": "B 6 - A 0 (YouTube 5, TikTok 1, Instagram 0)",
     "takeaway": "Numbers barely moved since day 1: TikTok stalled at 779 (first test batch again), YouTube grew only 1,128 -> 1,220. YouTube still delivers nearly all votes (5 of 6). Instagram gave no votes at all. Every vote was B (the safe option): viewers comment more readily on the cautious option; keep both options tempting."
+   },
+   "latest_2026-12-01": {
+    "youtube": {
+     "views": 1228,
+     "likes": 20,
+     "comments": 5
+    },
+    "tiktok": {
+     "views": 789,
+     "likes": 19,
+     "comments": 1
+    },
+    "instagram": {
+     "views": 145,
+     "likes": 5,
+     "skip_rate_3s": 0.5
+    }
    }
   },
   "analysis-2026-11-30": {
@@ -922,6 +1000,52 @@
     "what_to_post": "Fix tomorrow's Ep 3 only (no extra post today)",
     "instagram_trial_reels": "Yes, auto-share if good (SS_PERFORMANCE)"
    }
+  },
+  "ns02-b-stayed": {
+   "checked": "2026-12-01 17:40 UTC (~24 h; Windsor cache, YouTube/TikTok summary also from Buffer)",
+   "youtube": {
+    "views": 1162,
+    "likes": 18,
+    "comments": 0,
+    "engagement_rate_pct": 1.55
+   },
+   "tiktok": {
+    "video_id": "7714019968160943399",
+    "views": 745,
+    "avg_watch_s": 5.41,
+    "full_watch_rate": 0.046,
+    "retention": {
+     "1s": 0.69,
+     "2s": 0.49,
+     "3s": 0.34,
+     "5s": 0.22,
+     "8s": 0.15,
+     "25s": 0.04
+    },
+    "likes": 24,
+    "comments": 0,
+    "shares": 1,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 216,
+    "avg_watch_s": 13.2,
+    "skip_rate_3s": 0.371,
+    "likes": 7,
+    "comments": 2,
+    "comments_note": "1 real vote (B) + our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 0.0,
+    "tiktok_comments": 0.0,
+    "instagram_comments": 4.6,
+    "tiktok_shares": 1.3,
+    "shares_all": 0.5
+   },
+   "vote": "B 1 - A 0 (Instagram 1, YouTube 0, TikTok 0)",
+   "takeaway": "Votes collapsed from 6 (ns01) to 1: YouTube went from 5 comments to 0 on the same views (1.16k). TikTok 3 s hold fell to 34% (ns01 39%), avg watch 5.4 s: ns02-b opened on a recap ('You didn't open the door') and a 26 s cut. Instagram improved (skip 37% vs 50%, 13.2 s avg, first real vote, most views of the horror Reels). First TikTok share on a horror episode. ns03 (posted today) is the first growth-format-v2 test: standalone hook, 20 s, full-screen."
   }
  }
 }

@@ -1,0 +1,477 @@
+{
+ "id": "ns05-b",
+ "slug": "ns05-b-kept-it-shut",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns04-b-held-the-door",
+ "branch": "B",
+ "title_internal": "Night Shift Rules 5B: Room 9 Goes Dark",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 152,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 5 · YOU VOTED: B",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "LIGHT ON IN 9?",
+  "line2": "DON'T LOOK.",
+  "until": 1.4,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "Room 9's light is on. Don't look.",
+   "caption": "ROOM 9'S LIGHT IS ON. DON'T LOOK.",
+   "hl": [
+    "LOOK."
+   ],
+   "anchor": 0.25,
+   "speed": 1.35
+  },
+  {
+   "text": "You kept it shut. Hale walked away.",
+   "caption": "YOU KEPT IT SHUT. HALE WALKED AWAY.",
+   "hl": [
+    "SHUT."
+   ],
+   "anchor": 1.5,
+   "speed": 1.35
+  },
+  {
+   "text": "Straight to Room 9.",
+   "caption": "STRAIGHT TO ROOM 9.",
+   "hl": [
+    "9."
+   ],
+   "anchor": 3.2,
+   "speed": 1.25
+  },
+  {
+   "text": "I know you're in there.",
+   "caption": "\"I KNOW YOU'RE IN THERE.\"",
+   "hl": [
+    "KNOW"
+   ],
+   "anchor": 5.1,
+   "speed": 1.2,
+   "voice": "bm_george",
+   "pitch": -1
+  },
+  {
+   "text": "Then every light went out.",
+   "caption": "THEN EVERY LIGHT WENT OUT.",
+   "hl": [
+    "OUT."
+   ],
+   "anchor": 6.9,
+   "speed": 1.3
+  },
+  {
+   "text": "Hale was gone. Just his keys.",
+   "caption": "HALE WAS GONE. JUST HIS KEYS.",
+   "hl": [
+    "GONE."
+   ],
+   "anchor": 8.85,
+   "speed": 1.35
+  },
+  {
+   "text": "Room 9 went dark.",
+   "caption": "ROOM 9 WENT DARK.",
+   "hl": [
+    "DARK."
+   ],
+   "anchor": 10.3,
+   "speed": 1.3
+  },
+  {
+   "text": "Come and get him.",
+   "caption": "\"COME AND GET HIM.\"",
+   "hl": [
+    "GET"
+   ],
+   "anchor": 11.65,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "Save Hale, or wait for dawn?",
+   "caption": "SAVE HALE, OR WAIT FOR DAWN?",
+   "hl": [
+    "SAVE",
+    "DAWN?"
+   ],
+   "anchor": 13.7,
+   "speed": 1.25
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode six.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 6.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.6,
+   "speed": 1.35
+  },
+  {
+   "text": "Its light is off now.",
+   "caption": "ITS LIGHT IS OFF NOW.",
+   "hl": [
+    "OFF"
+   ],
+   "anchor": 18.4,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "It took Hale. What do you do?",
+  "A": "SAVE HALE",
+  "B": "WAIT FOR DAWN",
+  "keywords": {
+   "A": [
+    "SAVE HALE",
+    "SAVE HIM",
+    "SAVE",
+    "GO GET HIM",
+    "GET HIM",
+    "HELP HALE",
+    "HELP HIM",
+    "HELP",
+    "GO TO ROOM 9"
+   ],
+   "B": [
+    "WAIT FOR DAWN",
+    "WAIT",
+    "DAWN",
+    "STAY INSIDE",
+    "STAY",
+    "HIDE",
+    "DON'T GO",
+    "DONT GO"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": 0.25,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    7.0,
+    0.3
+   ],
+   [
+    8.3,
+    0.0
+   ],
+   [
+    8.9,
+    0.0
+   ],
+   [
+    9.0,
+    0.2
+   ],
+   [
+    11.3,
+    0.12
+   ],
+   [
+    11.35,
+    0
+   ],
+   [
+    20,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.4,
+    0.2
+   ],
+   [
+    3.0,
+    0.22
+   ],
+   [
+    5.0,
+    0.28
+   ],
+   [
+    6.8,
+    0.3
+   ],
+   [
+    8.5,
+    0.1
+   ],
+   [
+    8.8,
+    0.18
+   ],
+   [
+    11.5,
+    0.4
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    20,
+    0.2
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.4,
+    43.7
+   ],
+   [
+    4.6,
+    41.2
+   ],
+   [
+    8.6,
+    43.7
+   ],
+   [
+    11.5,
+    46.2
+   ],
+   [
+    13.6,
+    41.2
+   ],
+   [
+    20,
+    46.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "static",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.25
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.0
+   },
+   {
+    "type": "thump",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "creak",
+    "t": 0.2,
+    "gain": 0.5,
+    "dur": 0.8,
+    "f0": 320,
+    "f1": 170
+   },
+   {
+    "type": "footsteps",
+    "t": 2.0,
+    "n": 4,
+    "step": 0.3,
+    "gain": 0.3
+   },
+   {
+    "type": "static",
+    "t": 3.0,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "footsteps",
+    "t": 3.1,
+    "n": 6,
+    "step": 0.3,
+    "gain": 0.2
+   },
+   {
+    "type": "knock",
+    "t": 5.0,
+    "n": 3,
+    "gap": 0.3,
+    "gain": 0.45,
+    "f": 160
+   },
+   {
+    "type": "creak",
+    "t": 5.6,
+    "gain": 0.4,
+    "dur": 1.0,
+    "f0": 240,
+    "f1": 140
+   },
+   {
+    "type": "static",
+    "t": 6.8,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "thump",
+    "t": 7.4,
+    "gain": 0.4,
+    "dur": 0.2,
+    "f": 70
+   },
+   {
+    "type": "thump",
+    "t": 7.75,
+    "gain": 0.5,
+    "dur": 0.2,
+    "f": 65
+   },
+   {
+    "type": "thump",
+    "t": 8.1,
+    "gain": 0.6,
+    "dur": 0.25,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 8.4,
+    "gain": 0.6,
+    "dur": 0.4
+   },
+   {
+    "type": "static",
+    "t": 8.8,
+    "gain": 0.3,
+    "dur": 0.3
+   },
+   {
+    "type": "thump",
+    "t": 10.3,
+    "gain": 0.5,
+    "dur": 0.3,
+    "f": 55
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.4,
+    "until": 11.3,
+    "period": 0.55,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "sting",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "thump",
+    "t": 11.5,
+    "gain": 0.8,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "static",
+    "t": 11.5,
+    "gain": 0.6,
+    "dur": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 18.4,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "static",
+    "t": 19.5,
+    "gain": 0.5,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "Room 9's Light Is On. Don't Look | Night Shift Rules Ep 5",
+  "description": "You kept the door shut, so Mr. Hale walked to Room 9: \"I know you're in there.\" Then every light went out. When they came back, Hale was gone. Only his keys were left, and Room 9 went dark.\nNight Shift Rules, Episode 5. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nIt took Hale. Comment A (save Hale) or B (wait for dawn). Most votes decides Episode 6 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "motel horror",
+   "3am"
+  ],
+  "hook": "You kept the door shut, so Mr. Hale walked to Room 9. Then every light went out, and Hale was gone.",
+  "cover_offset_ms": 11900,
+  "pinned_comment": "Read Rule 2 again: 'If its light is on, don't look.' Now watch 0:10 👀 Then vote: A = SAVE HALE, B = WAIT FOR DAWN. Most votes decides Episode 6, the finale. Follow so you don't miss who makes it to 6 a.m."
+ }
+}

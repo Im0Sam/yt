@@ -1,0 +1,457 @@
+{
+ "id": "ns05-a",
+ "slug": "ns05-a-let-him-in",
+ "arc": "arc02-night-shift-rules",
+ "branch_of": "ns04-b-held-the-door",
+ "branch": "A",
+ "title_internal": "Night Shift Rules 5A: Two Hales",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 151,
+ "style": {
+  "hl_col": "#ff2b2b",
+  "hook2_col": "#ff2b2b",
+  "badge": "EP 5 · YOU VOTED: A",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HAS A SHADOW?",
+  "line2": "LET HIM IN.",
+  "until": 1.4,
+  "pulse_at": 0.3
+ },
+ "lines": [
+  {
+   "text": "If he has a shadow, let him in.",
+   "caption": "IF HE HAS A SHADOW, LET HIM IN.",
+   "hl": [
+    "SHADOW,"
+   ],
+   "anchor": 0.25,
+   "speed": 1.3
+  },
+  {
+   "text": "You opened the door. Hale stepped in.",
+   "caption": "YOU OPENED THE DOOR. HALE STEPPED IN.",
+   "hl": [
+    "HALE"
+   ],
+   "anchor": 1.5,
+   "speed": 1.35
+  },
+  {
+   "text": "It wears me. Lights on till six.",
+   "caption": "\"IT WEARS ME. LIGHTS ON TILL SIX.\"",
+   "hl": [
+    "SIX.\""
+   ],
+   "anchor": 3.45,
+   "speed": 1.35,
+   "voice": "bm_george",
+   "pitch": -1
+  },
+  {
+   "text": "Then the power died.",
+   "caption": "THEN THE POWER DIED.",
+   "hl": [
+    "DIED."
+   ],
+   "anchor": 5.55,
+   "speed": 1.25
+  },
+  {
+   "text": "Your light found Hale by the door.",
+   "caption": "YOUR LIGHT FOUND HALE BY THE DOOR.",
+   "hl": [
+    "DOOR."
+   ],
+   "anchor": 6.9,
+   "speed": 1.3
+  },
+  {
+   "text": "That's not me.",
+   "caption": "\"THAT'S NOT ME.\"",
+   "hl": [
+    "NOT"
+   ],
+   "anchor": 9.1,
+   "speed": 1.1,
+   "voice": "bm_george",
+   "pitch": -1
+  },
+  {
+   "text": "He was right behind you.",
+   "caption": "HE WAS RIGHT BEHIND YOU.",
+   "hl": [
+    "BEHIND"
+   ],
+   "anchor": 10.05,
+   "speed": 1.35
+  },
+  {
+   "text": "Which one?",
+   "caption": "\"WHICH ONE?\"",
+   "hl": [
+    "WHICH"
+   ],
+   "anchor": 11.65,
+   "speed": 0.95,
+   "voice": "bm_lewis",
+   "pitch": -4,
+   "fx": "whisper",
+   "fill": "#ff2b2b"
+  },
+  {
+   "text": "By the door, or behind you?",
+   "caption": "BY THE DOOR, OR BEHIND YOU?",
+   "hl": [
+    "DOOR,",
+    "BEHIND"
+   ],
+   "anchor": 13.7,
+   "speed": 1.3
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode six.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 6.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.3,
+   "speed": 1.35
+  },
+  {
+   "text": "Watch the wall.",
+   "caption": "WATCH THE WALL.",
+   "hl": [
+    "WALL."
+   ],
+   "anchor": 18.4,
+   "speed": 1.25
+  }
+ ],
+ "choice": {
+  "question": "Two Hales. Which one is real?",
+  "A": "BY THE DOOR",
+  "B": "BEHIND YOU",
+  "keywords": {
+   "A": [
+    "BY THE DOOR",
+    "THE ONE BY THE DOOR",
+    "THE DOOR",
+    "DOOR",
+    "FIRST ONE",
+    "FIRST",
+    "LEFT"
+   ],
+   "B": [
+    "BEHIND YOU",
+    "THE ONE BEHIND YOU",
+    "BEHIND ME",
+    "BEHIND",
+    "SECOND ONE",
+    "SECOND",
+    "RIGHT"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": 0.25,
+  "crowd": [
+   [
+    0,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.3
+   ],
+   [
+    5.4,
+    0.3
+   ],
+   [
+    6.0,
+    0.35
+   ],
+   [
+    6.05,
+    0
+   ],
+   [
+    20,
+    0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.25
+   ],
+   [
+    1.4,
+    0.3
+   ],
+   [
+    3.4,
+    0.2
+   ],
+   [
+    6.0,
+    0.08
+   ],
+   [
+    6.8,
+    0.18
+   ],
+   [
+    9.0,
+    0.28
+   ],
+   [
+    11.5,
+    0.4
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    20,
+    0.2
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    46.2
+   ],
+   [
+    1.4,
+    43.7
+   ],
+   [
+    4.6,
+    41.2
+   ],
+   [
+    8.6,
+    43.7
+   ],
+   [
+    11.5,
+    46.2
+   ],
+   [
+    13.6,
+    41.2
+   ],
+   [
+    20,
+    46.2
+   ]
+  ],
+  "events": [
+   {
+    "type": "knock",
+    "t": 0.0,
+    "n": 2,
+    "gap": 0.12,
+    "gain": 0.45,
+    "f": 140
+   },
+   {
+    "type": "sting",
+    "t": 0.3,
+    "gain": 0.8,
+    "dur": 1.0
+   },
+   {
+    "type": "thump",
+    "t": 0.3,
+    "gain": 0.7,
+    "dur": 0.35,
+    "f": 55
+   },
+   {
+    "type": "creak",
+    "t": 0.25,
+    "gain": 0.5,
+    "dur": 0.9,
+    "f0": 300,
+    "f1": 180
+   },
+   {
+    "type": "footsteps",
+    "t": 1.45,
+    "n": 3,
+    "step": 0.3,
+    "gain": 0.3
+   },
+   {
+    "type": "thump",
+    "t": 2.6,
+    "gain": 0.8,
+    "dur": 0.35,
+    "f": 65
+   },
+   {
+    "type": "thump",
+    "t": 2.9,
+    "gain": 0.5,
+    "dur": 0.15,
+    "f": 240
+   },
+   {
+    "type": "static",
+    "t": 3.4,
+    "gain": 0.2,
+    "dur": 0.2
+   },
+   {
+    "type": "static",
+    "t": 5.4,
+    "gain": 0.4,
+    "dur": 0.6
+   },
+   {
+    "type": "thump",
+    "t": 6.0,
+    "gain": 0.9,
+    "dur": 0.3,
+    "f": 900
+   },
+   {
+    "type": "thump",
+    "t": 6.0,
+    "gain": 0.8,
+    "dur": 0.45,
+    "f": 50
+   },
+   {
+    "type": "whoosh",
+    "t": 6.8,
+    "gain": 0.25,
+    "dur": 0.6,
+    "lo": 1500,
+    "hi": 400
+   },
+   {
+    "type": "heartbeat",
+    "t": 7.6,
+    "until": 9.0,
+    "period": 0.75,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 9.6,
+    "gain": 0.4,
+    "dur": 0.4,
+    "lo": 2500,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 9.7,
+    "gain": 0.6,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.2,
+    "until": 11.3,
+    "period": 0.55,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "sting",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 2.0
+   },
+   {
+    "type": "thump",
+    "t": 11.5,
+    "gain": 0.8,
+    "dur": 0.4,
+    "f": 50
+   },
+   {
+    "type": "static",
+    "t": 11.5,
+    "gain": 0.6,
+    "dur": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "static",
+    "t": 18.4,
+    "gain": 0.35,
+    "dur": 0.25
+   },
+   {
+    "type": "static",
+    "t": 19.5,
+    "gain": 0.5,
+    "dur": 0.5
+   }
+  ]
+ },
+ "publish": {
+  "title": "If He Has a Shadow, Let Him In | Night Shift Rules Ep 5",
+  "description": "You opened the door. Mr. Hale stepped in and locked it: \"It wears my face. Keep the lights on till six.\" Then the power died, and there were two of him.\nNight Shift Rules, Episode 5. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nTwo Hales. Which one is real? Comment A (the one by the door) or B (the one behind you). Most votes decides Episode 6 👇\n\n#horror #scary #shorts",
+  "hashtags": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrortok"
+  ],
+  "hashtags_instagram": [
+   "#horror",
+   "#scary",
+   "#creepy",
+   "#scarystories",
+   "#horrorstories"
+  ],
+  "tags": [
+   "night shift rules",
+   "horror short",
+   "scary story",
+   "creepy animation",
+   "rules horror",
+   "you decide",
+   "motel horror",
+   "3am"
+  ],
+  "hook": "You opened the door and Mr. Hale stepped in. Then the power died, and there were two of him.",
+  "cover_offset_ms": 11900,
+  "pinned_comment": "Pause at 0:07 and watch the wall behind him 👀 Then vote: A = BY THE DOOR, B = BEHIND YOU. Most votes decides Episode 6, the finale. Follow so you don't miss who makes it to 6 a.m."
+ }
+}

@@ -50,6 +50,11 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
   `office_window` (the office's back window with venetian blinds), `scare_face(glasses=1)` (its face behind Hale's glasses).
 - **The real Mr. Hale's voice** (ns04-b): Kokoro `bm_george`, pitch -1, no whisper, white captions. The Visitor imitating
   him stays `bm_lewis` + whisper, red captions. **Shadow rule:** the real Hale casts a shadow; the thing wearing him doesn't.
+- ns05 props/places (`engine/horror.py`): `doorway` (a door swung open onto a lit hallway or onto Room 9's lamp light,
+  Hale or the Visitor standing in it, long shadow toward you), `ceiling_tube` (office fluorescent popping out),
+  `office_dark` (the office by flashlight only; a real Hale throws a hard shadow on the wall, the copy throws none:
+  `silhouette` helper), `keys_on_carpet` (Hale's key ring in front of Room 9; the light strip under its door).
+  In "which one is real" moments both Hales speak in Hale's real voice (`bm_george`, white captions); the shadow is the tell.
 - New characters get a one-line visual description here.
 
 ## Episode formula (horror + vote)
@@ -149,6 +154,14 @@ of TikTok viewers reached 25 s. These override earlier rules where they differ:
     Instagram improved (skip 37%, 13.2 s avg, 216 views, best horror Reel). This backs rule 18 (no recap openers).
     **Instagram Trial Reels are refused for this account** ("too few followers to create trial reels", 2026-12-01):
     keep trying `trial_params` each run (it becomes available with more followers) and fall back to a normal Reel.
+24. **Data 2026-12-02 (ns03-b, first v2 episode, 20 s, face opener, ~24 h):** worse everywhere. YouTube 414 views
+    (ns02-b 1.2k, every earlier Short 1.1-1.8k except ep004's prop opener at 224), TikTok 3 s hold 30% (39 -> 34 -> 30%
+    over three face/recap openers), avg watch 4.4 s (22% of length, same share as before), IG skip 62% (ns02-b 37%).
+    Votes 2, all TikTok. **Rule 19 changes:** frame 1 is no longer the face close-up (a big static face reads as
+    "jump-scare bait" and gets swiped). From ns05: frame 1 = a figure in motion in a lit doorway (a door swinging open on
+    someone at 0.3 s) with the rule as hook text; keep the face for the scare at 11.5 s. Compare ns05's 3 s hold and
+    YouTube views against ns03-b/ns04-b. If YouTube stays low on 20 s cuts, test 26-28 s again (YouTube favoured them).
+    Instagram Trial Reels still refused (2026-12-02).
 
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,

@@ -1112,3 +1112,163 @@ def office_window(c, t, face=0.0, lt=0.0, blinds=1.0, light=0.45):
     for sx in (x0 + 160, x1 - 160):
         c.drawLine(sx, y0, sx, y1, paint('#bfb59a', 0.6, stroke=4))
     c.drawRect(skia.Rect(x0 - 60, y1 + 40, x1 + 60, y1 + 80), paint(mix('#000000', '#3a2a1a', light * 1.6)))   # sill
+
+
+# ================================================================ added for ns05 (open doorways, the ceiling tube, the
+# office in the dark by flashlight, Hale's keys on the hall carpet, Hale close)
+def silhouette(c, draw, alpha=0.7, blur=8):
+    """Run draw(c) into a layer and flatten it to a black shadow shape (for shadows thrown on walls)."""
+    p = skia.Paint()
+    p.setColorFilter(skia.ColorFilters.Blend(skia.ColorBLACK, skia.BlendMode.kSrcIn))
+    p.setAlphaf(alpha)
+    if blur:
+        p.setImageFilter(skia.ImageFilters.Blur(blur, blur))
+    c.saveLayer(None, p)
+    draw(c)
+    c.restore()
+
+
+def doorway(c, t, open_=1.0, who='hale', near=0.0, shadow=1.0, light=0.45, inside='hall', plate=None, room='office'):
+    """A door seen square-on, swung open inward (hinge left) onto a lit space with a figure standing in it, backlit.
+    inside: 'hall' (fluorescent hallway: from the office) or 'room9' (warm lamp light: Room 9 from the hallway).
+    who: 'hale' | 'visitor' | None. near 0..1: the figure steps toward you. shadow 0..1: the long shadow it throws
+    toward you across the floor (the thing wearing Hale throws none). room: what's on our side ('office' | 'hall')."""
+    fx0, fx1, fy0, fy1 = 250, 830, 300, 1500
+    near_wall = mix('#000000', WALL, 0.22 if room == 'hall' else 0.16)
+    c.drawRect(FULL, paint(near_wall))
+    for k in range(14):
+        c.drawLine(k * 90 + 20, -400, k * 90 + 20, fy1, paint('#000000', 0.12, stroke=12))
+    floor_c = CARPET if room == 'hall' else '#1c1410'
+    c.drawRect(skia.Rect(-400, fy1, W + 400, H + 400), paint(mix('#000000', floor_c, 0.6)))
+    warm = '#ffcf7a' if inside == 'room9' else '#e8f5d0'
+    # what's beyond the door
+    c.save(); c.clipRect(skia.Rect(fx0, fy0, fx1, fy1))
+    if inside == 'room9':
+        c.drawRect(skia.Rect(fx0, fy0, fx1, fy1), paint('#6a5434'))
+        c.drawRect(skia.Rect(fx0, 1220, fx1, fy1), paint('#4a2418'))
+        c.drawRect(skia.Rect(fx0 + 380, 1080, fx1 + 40, 1320), paint('#8a8270'))        # bed corner
+        c.drawRect(skia.Rect(fx0 + 380, 1040, fx1 + 40, 1090), paint('#d8d2c0'))
+        glow(c, 690, 820, 420, '#ffd27a', 0.8)
+    else:
+        c.drawRect(skia.Rect(fx0, fy0, fx1, fy1), paint(mix(WALL, '#e8f5d0', 0.25)))
+        c.drawRect(skia.Rect(fx0, 1300, fx1, fy1), paint(mix(CARPET, '#000000', 0.1)))
+        c.drawRect(skia.Rect(fx0 + 300, 520, fx0 + 520, 1300), paint(DOORC))           # a door across the hall
+        f = skia.Font(FONT, 70)
+        c.drawString('6', fx0 + 410 - f.measureText('6') / 2, 680, f, paint('#c9a24a', 0.8))
+        glow(c, 540, fy0 + 40, 520, '#e8f5d0', 0.6 * (0.7 + 0.3 * flicker(t, 5, dead=0.1)))
+    c.restore()
+    # light spilling through the doorway across our floor, and the figure's shadow inside it
+    sp = skia.Path(); sp.moveTo(fx0, fy1); sp.lineTo(fx1, fy1); sp.lineTo(fx1 + 420, H + 200); sp.lineTo(fx0 - 420, H + 200)
+    sp.close()
+    c.drawPath(sp, paint(warm, 0.28 * open_, blur=18))
+    hh = lerp(1000, 1650, ease(near))
+    gy = fy1 + lerp(0, 260, ease(near))
+    if who and shadow > 0:
+        sh = skia.Path(); w0 = 0.14 * hh
+        sh.moveTo(540 - w0, gy); sh.lineTo(540 + w0, gy); sh.lineTo(540 + 2.4 * w0, H + 200); sh.lineTo(540 - 2.4 * w0, H + 200)
+        sh.close()
+        c.drawPath(sh, paint('#000000', 0.8 * shadow * open_, blur=10))
+    if who == 'hale':
+        from characters import hale as _hale
+        _hale(c, 540, gy, hh, t, view='front', light=light, rim=warm, rim_a=0.85)
+    elif who == 'visitor':
+        from characters import visitor as _vis
+        _vis(c, 540, gy, hh * 0.95, t, view='front', light=light, rim=warm, rim_a=0.9)
+    # frame + the door leaf swinging in toward the hinge side
+    c.drawRect(skia.Rect(fx0 - 40, fy0 - 40, fx0, fy1), paint('#1a120c'))
+    c.drawRect(skia.Rect(fx1, fy0 - 40, fx1 + 40, fy1), paint('#1a120c'))
+    c.drawRect(skia.Rect(fx0 - 40, fy0 - 40, fx1 + 40, fy0), paint('#1a120c'))
+    ex = lerp(fx1, fx0 - 200, ease_out(open_))
+    ty, by = lerp(fy0, fy0 - 160, open_), lerp(fy1, fy1 + 210, open_)
+    leaf = [(fx0, fy0), (ex, ty), (ex, by), (fx0, fy1)]
+    _poly(c, leaf, paint(mix('#000000', '#4a2f1b', 0.5 if open_ < 0.5 else 0.3)))
+    _poly(c, leaf, paint('#000000', 0.5, stroke=6))
+    if plate and open_ < 0.98:
+        px = lerp(fx0, ex, 0.5); pw = abs(ex - fx0) * 0.3
+        c.drawRect(skia.Rect(px - pw / 2, 520, px + pw / 2, 700), paint('#8a6a2a'))
+        f = skia.Font(FONT, 160)
+        c.save(); c.translate(px, 670); c.scale(max(0.05, abs(ex - fx0) / (fx1 - fx0)), 1)
+        c.drawString(plate, -f.measureText(plate) / 2, 0, f, paint('#e8c46a')); c.restore()
+
+
+def ceiling_tube(c, t, on=1.0, spark=0.0):
+    """Looking straight up at the office's fluorescent light: stained ceiling tiles, a long tube in a metal housing.
+    on 0..1, spark 0..1: a pop of white at the end cap as it dies."""
+    c.drawRect(FULL, paint(mix('#0a0a08', '#9a957e', 0.15 + 0.6 * on)))
+    for k in range(-2, 14):
+        c.drawLine(k * 160 - 80, -400, k * 160 + 40, H + 400, paint('#000000', 0.25, stroke=6))
+    for k in range(-2, 16):
+        c.drawLine(-400, k * 160, W + 400, k * 160 - 60, paint('#000000', 0.25, stroke=6))
+    r = rng_for(31)
+    for k in range(6):   # water stains
+        c.drawCircle(r.random() * W, r.random() * H, 60 + 90 * r.random(), paint('#5a4a2a', 0.25 * (0.3 + on), blur=30))
+    c.save(); c.translate(540, 860); c.rotate(-58)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-760, -120, 760, 120), 18, 18), paint('#3a3a36'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-760, -120, 760, 120), 18, 18), paint('#000000', 0.5, stroke=8))
+    for dy in (-45, 45):
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-700, dy - 26, 700, dy + 26), 26, 26), paint(mix('#55554e', '#fbfff0', on)))
+        if on > 0.05:
+            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-700, dy - 26, 700, dy + 26), 26, 26), paint('#f4fbe8', 0.6 * on, blur=26))
+    for ex in (-720, 720):
+        c.drawRect(skia.Rect(ex - 30, -100, ex + 30, 100), paint('#22221f'))
+    c.restore()
+    glow(c, 540, 860, 900, '#e8f5d0', 0.55 * on)
+    if spark > 0:
+        sx, sy = 540 + 720 * math.cos(math.radians(-58)), 860 + 720 * math.sin(math.radians(-58))
+        glow(c, sx, sy, 260 * spark, '#ffffff', 0.9 * spark)
+        rr = rng_for(int(t * 30))
+        for k in range(12):
+            a = rr.random() * 6.28; L = 60 + 220 * rr.random() * spark
+            c.drawLine(sx, sy, sx + L * math.cos(a), sy + L * math.sin(a), paint('#fff6d0', spark, stroke=4))
+
+
+def office_dark(c, t, beam_x=540, beam_y=900, beam_r=360, figs=(), light=0.75):
+    """The office with the power out, lit only by your flashlight. figs: list of dicts
+    dict(x, y, h, shadow=True, sx=60, sy=-30): Mr. Hale figures; one with shadow=True throws a hard flashlight shadow on
+    the wall behind him (the real one), shadow=False throws none (the thing wearing him)."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light)))
+    for k in range(18):
+        c.drawLine(k * 70 + 20, -400, k * 70 + 20, 1420, paint('#000000', 0.08, stroke=10))
+    c.drawRect(skia.Rect(-400, 1420, W + 400, H + 400), paint(mix('#000000', '#2a1e16', light)))
+    c.drawRect(skia.Rect(-400, 1405, W + 400, 1425), paint(mix('#000000', '#1a120c', light)))
+    # the office door (left) with its chain, a rules note pinned beside it; the desk + dead monitor (right)
+    c.drawRect(skia.Rect(-60, 300, 330, 1420), paint(mix('#000000', '#4a2f1b', light)))
+    c.drawLine(40, 700, 250, 730, paint(mix('#000000', '#b8b0a0', light), 1, stroke=6))
+    c.drawCircle(260, 860, 18, paint(mix('#000000', '#c9a24a', light)))
+    c.drawRect(skia.Rect(380, 520, 560, 760), paint(mix('#000000', '#e6dfcf', light * 0.9)))
+    for k in range(5):
+        c.drawLine(400, 560 + k * 36, 400 + 120 - 15 * (k % 3), 560 + k * 36, paint('#141414', 0.6 * light, stroke=5))
+    c.drawRect(skia.Rect(760, 1080, 1180, 1440), paint(mix('#000000', '#6a5a44', light)))
+    c.drawRect(skia.Rect(800, 840, 1080, 1080), paint(mix('#000000', '#3b3a36', light)))
+    c.drawRect(skia.Rect(830, 870, 1050, 1040), paint('#0a0c0b'))
+    from characters import hale as _hale
+    for fg in figs:
+        if fg.get('shadow'):
+            silhouette(c, lambda cc, fg=fg: _hale(cc, fg['x'] + fg.get('sx', 70), fg['y'] + fg.get('sy', -40),
+                                                  fg['h'] * 1.12, t, view='front', light=1.0, rim_a=0.0), 0.85, 6)
+    for fg in sorted(figs, key=lambda d: d['h']):
+        _hale(c, fg['x'], fg['y'], fg['h'], t, view='front', light=fg.get('light', light), rim='#fff4d8', rim_a=0.3)
+    # flashlight beam pool
+    q = skia.Paint(AntiAlias=True)
+    q.setShader(rad_shader(beam_x, beam_y, beam_r, [('#fff4d8', 0.30), ('#fff4d8', 0.0)]))
+    c.drawRect(FULL, q)
+    darkness(c, beam_x, beam_y, beam_r, dark=0.97, tint=0.06)
+
+
+def keys_on_carpet(c, t, room_light=0.0, light=0.7):
+    """Lying low on the hallway carpet outside Room 9: Mr. Hale's key ring dropped in front of the shut door;
+    room_light 0..1 = the strip of lamp light under Room 9's door (0 = dark: the clue)."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light * 0.7)))
+    c.drawRect(skia.Rect(160, -400, 920, 760), paint(mix('#000000', '#4a2f1b', light)))      # Room 9's door, lower half
+    c.drawRect(skia.Rect(240, -200, 840, 600), paint(mix('#000000', '#2a1a0e', light * 1.4), 1, stroke=10))
+    c.drawRect(skia.Rect(160, 740, 920, 772), paint(mix('#0a0604', '#ffcf7a', room_light)))
+    if room_light > 0:
+        glow(c, 540, 772, 420, '#ffcf7a', 0.35 * room_light)
+    g = skia.Paint(); g.setShader(lin_shader(0, 772, 0, H, [mix('#000000', CARPET, light * 0.9), mix('#000000', '#5a2a1c', light)]))
+    c.drawRect(skia.Rect(-400, 772, W + 400, H + 400), g)
+    for k in range(-6, 8):   # diamond carpet pattern in perspective
+        c.drawLine(540 + k * 60, 772, 540 + k * 420, H + 200, paint('#000000', 0.18, stroke=5))
+    for k in range(6):
+        y = 772 + (k + 1) ** 1.8 * 30
+        c.drawLine(-400, y, W + 400, y, paint('#000000', 0.15, stroke=4))
+    key_ring(c, 560, 1000, 0.9, t, light=light * 1.2, missing=0)

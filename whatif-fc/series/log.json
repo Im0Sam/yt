@@ -1,5 +1,5 @@
 {
- "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-02 run: ns03-b vote B 2-0 (TikTok), posted ns04-b-held-the-door, skipped ns04-a-ran-to-hale, built ns05-a + ns05-b. The 2026-12-03 run counts the ns04-b votes, posts the winning ns05 branch, marks the other 'skipped', then builds both ns06 branches (ns06 = arc finale: dawn at 6 a.m.).",
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-03 run: ns04-b vote B 1-0 (TikTok), posted ns05-b-kept-it-shut, skipped ns05-a-let-him-in, built ns06-a + ns06-b (the finale; its vote decides the ending). The 2026-12-04 run counts the ns05-b votes, posts the winning ns06 branch, then builds both endings (ns07-a / ns07-b, no vote: the arc's last episode, which teases the next arc).",
  "arcs": [
   {
    "id": "arc01-el-viejo",
@@ -61,7 +61,8 @@
     "ep1 (ns01): 3:00 a.m., three knocks at the office door; a voice exactly like Hale's says 'It's me. Hale. I forgot my key.' The rules note's P.S. says 'I always have my key.' Peephole: a tall Hale-shaped figure far down the hall, back turned; it whispers 'Open the door.' Then its face fills the peephole. Vote: A open it / B don't.",
     "ep2 (ns02-b, viewers voted B 6-0): you kept the door shut. On the office monitor the Visitor walks into Room 9. 3:17 the desk phone rings, LCD 'ROOM 9'. Hale's voice: 'Don't open that door.' Room 9's camera (CAM 07): the receiver hangs off the stand, nobody holding it. It says your name (rule 3). Its face fills Room 9's camera. Vote: A answer / B hang up.",
     "ep3 (ns03-b, viewers voted B 1-0): you slammed the phone down; Room 9's lamp went out. 3:33 headlights in the lot; CAM 01: Mr. Hale by his old grey sedan, keys on his belt, but he casts no shadow under the lot lamp (the car does). Hale's voice at the office door: 'It's me. I've got my key.' The deadbolt turned by itself while Hale was still by his car on CAM 01. The door banged open against the chain: its face in the gap ('Let me in'). Vote: A run to Hale / B hold the door.",
-    "ep4 (ns04-b, viewers voted B 2-0): you held the door; long grey fingers curled round its edge; you slammed it and locked it. 4:00 a.m. silence. CAM 04: Mr. Hale walked down the hall to the office, and he threw a shadow. 'It's me. The real me.' Under the door: two feet, two shadows. Its face at the office's back window behind you: 'Don't open it.' Vote: A open the door / B keep it shut."
+    "ep4 (ns04-b, viewers voted B 2-0): you held the door; long grey fingers curled round its edge; you slammed it and locked it. 4:00 a.m. silence. CAM 04: Mr. Hale walked down the hall to the office, and he threw a shadow. 'It's me. The real me.' Under the door: two feet, two shadows. Its face at the office's back window behind you: 'Don't open it.' Vote: A open the door / B keep it shut.",
+    "ep5 (ns05-b, viewers voted B 1-0): you kept the door shut; under it Hale's feet walked away. CAM 04: Hale walked straight to Room 9, its door ajar and lit: 'I know you're in there.' Something crossed the light. Every hall light died. When they came back Hale was gone; only his key ring lay on the carpet outside Room 9, and Room 9's light went out. Its face: 'Come and get him.' 5:00 a.m. Vote: A save Hale / B wait for dawn."
    ],
    "outline": [
     {
@@ -726,13 +727,44 @@
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels'). Posted as a normal Reel."
     }
    },
-   "vote_count_on_or_after": "2026-12-03"
+   "vote_count_on_or_after": "2026-12-03",
+   "vote": {
+    "A": 0,
+    "B": 1,
+    "result": "B",
+    "decided_by": "most votes",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 1,
+      "comments_read": 1,
+      "counted": true
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-03 17:36 UTC",
+    "options": {
+     "A": "OPEN THE DOOR",
+     "B": "KEEP IT SHUT"
+    }
+   }
   },
   {
    "ep": "ns05",
    "slug": "ns05-a-let-him-in",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "skipped",
    "built": "2026-12-02",
    "duration_s": 20.0,
    "branch_of": "ns04-b-held-the-door",
@@ -764,13 +796,13 @@
     },
     "tie_break": "A"
    },
-   "note": "Growth format v2 (20 s) but with a figure-in-motion opener (2026-12-02 data: face openers kept losing at 3 s). Frame 1: the office door swings open at 0.3 s onto Hale in the hallway light, his long shadow across the floor; hook 'HAS A SHADOW? / LET HIM IN.' New shots: doorway (horror.doorway), Hale close (rain drips), ceiling tube popping (ceiling_tube), dark office by flashlight with wall shadows (office_dark), the second Hale with no shadow. Plant: shadow on the wall 6.8-9.0 s and 18.4-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop at 19.5 s. Cover = 11.9 s."
+   "note": "Growth format v2 (20 s) but with a figure-in-motion opener (2026-12-02 data: face openers kept losing at 3 s). Frame 1: the office door swings open at 0.3 s onto Hale in the hallway light, his long shadow across the floor; hook 'HAS A SHADOW? / LET HIM IN.' New shots: doorway (horror.doorway), Hale close (rain drips), ceiling tube popping (ceiling_tube), dark office by flashlight with wall shadows (office_dark), the second Hale with no shadow. Plant: shadow on the wall 6.8-9.0 s and 18.4-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, loop at 19.5 s. Cover = 11.9 s. Skipped 2026-12-03: ns04-b vote went B (1-0)."
   },
   {
    "ep": "ns05",
    "slug": "ns05-b-kept-it-shut",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "posted",
    "built": "2026-12-02",
    "duration_s": 20.0,
    "branch_of": "ns04-b-held-the-door",
@@ -805,7 +837,36 @@
     },
     "tie_break": "A"
    },
-   "note": "Growth format v2 (20 s) with a figure-in-motion opener. Frame 1: Room 9's door bursts open on lamp light with the Visitor standing in it; hook 'LIGHT ON IN 9? / DON'T LOOK.' New shots: Room 9 doorway (doorway inside='room9'), Hale's feet leaving under the door, CAM 04 Hale walking to Room 9, Room 9 ajar with something crossing the light, CAM 04 lamps dying one by one, Hale's key ring on the carpet with Room 9's light going out (keys_on_carpet). Plant: Room 9's light OFF 10.3-11.4 s and 18.4-19.5 s. Scare 11.5 s, vote card 13.6-18.4 s over the 5:00 clock, loop at 19.5 s. Cover = 11.9 s."
+   "note": "Growth format v2 (20 s) with a figure-in-motion opener. Frame 1: Room 9's door bursts open on lamp light with the Visitor standing in it; hook 'LIGHT ON IN 9? / DON'T LOOK.' New shots: Room 9 doorway (doorway inside='room9'), Hale's feet leaving under the door, CAM 04 Hale walking to Room 9, Room 9 ajar with something crossing the light, CAM 04 lamps dying one by one, Hale's key ring on the carpet with Room 9's light going out (keys_on_carpet). Plant: Room 9's light OFF 10.3-11.4 s and 18.4-19.5 s. Scare 11.5 s, vote card 13.6-18.4 s over the 5:00 clock, loop at 19.5 s. Cover = 11.9 s.",
+   "vote_count_on_or_after": "2026-12-04",
+   "posts": {
+    "youtube": {
+     "video_id": "wufgn20p1sY",
+     "url": "https://www.youtube.com/watch?v=wufgn20p1sY",
+     "posted": "2026-12-03",
+     "via": "buffer",
+     "buffer_post_id": "6b11a8b63293f6dc48d512fb",
+     "title": "Room 9's Light Is On. Don't Look | Night Shift Rules Ep 5 #Shorts"
+    },
+    "tiktok": {
+     "posted": "2026-12-03",
+     "via": "buffer",
+     "buffer_post_id": "6b11a8b9c3d57107e1f3db67",
+     "cover_offset_ms": 11900,
+     "video_id": "7715133212246297889",
+     "url": "https://tiktok.com/@cortex_creator/video/7715133212246297889"
+    },
+    "instagram": {
+     "media_id": "18099454367483282",
+     "posted": "2026-12-03",
+     "via": "windsor",
+     "pinned_comment_id": "18136796263775827",
+     "cover_offset_ms": 11900,
+     "permalink": "https://www.instagram.com/reel/DgfrqnoCY6e/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels'). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {
@@ -1364,7 +1425,59 @@
     "shares_all": 0.0
    },
    "vote": "B 2 - A 0 (TikTok 2, YouTube 0, Instagram 0)",
-   "takeaway": "First growth-format-v2 episode (20 s, full-screen, face opener) did worse on every platform: YouTube 414 views (ns02-b 1.2k), TikTok 3 s hold 30% (ns02-b 34%, ns01 39%), avg 4.4 s (22% of length, about the same share as before), IG skip 62% (ns02-b 37%). Votes all came from TikTok (2.6 per 1k). Three face/recap openers in a row lost 39 -> 34 -> 30% at 3 s, so ns05 opens on a figure in motion (a door swinging open on someone) instead of a face close-up."
+   "takeaway": "First growth-format-v2 episode (20 s, full-screen, face opener) did worse on every platform: YouTube 414 views (ns02-b 1.2k), TikTok 3 s hold 30% (ns02-b 34%, ns01 39%), avg 4.4 s (22% of length, about the same share as before), IG skip 62% (ns02-b 37%). Votes all came from TikTok (2.6 per 1k). Three face/recap openers in a row lost 39 -> 34 -> 30% at 3 s, so ns05 opens on a figure in motion (a door swinging open on someone) instead of a face close-up.",
+   "youtube_48h": {
+    "checked": "2026-12-03",
+    "views": 419,
+    "likes": 5,
+    "comments": 0
+   }
+  },
+  "ns04-b-held-the-door": {
+   "checked": "2026-12-03 17:45 UTC (~24 h; Windsor cache, YouTube from Buffer at 17:33 UTC)",
+   "youtube": {
+    "views": 896,
+    "likes": 6,
+    "comments": 0,
+    "engagement_rate_pct": 0.67
+   },
+   "tiktok": {
+    "video_id": "7714762126237175073",
+    "views": 721,
+    "avg_watch_s": 5.79,
+    "full_watch_rate": 0.059,
+    "retention": {
+     "1s": 0.69,
+     "2s": 0.49,
+     "3s": 0.36,
+     "5s": 0.26,
+     "8s": 0.19,
+     "11s": 0.15,
+     "19s": 0.05
+    },
+    "likes": 39,
+    "comments": 1,
+    "shares": 1,
+    "new_followers": 1
+   },
+   "instagram": {
+    "views": 134,
+    "avg_watch_s": 7.2,
+    "skip_rate_3s": 0.482,
+    "likes": 2,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 0.0,
+    "tiktok_comments": 1.4,
+    "instagram_comments": 0.0,
+    "shares_all": 0.57
+   },
+   "vote": "B 1 - A 0 (TikTok 1, YouTube 0, Instagram 0)",
+   "takeaway": "Recovered from ns03-b on every platform without changing format: YouTube 414 -> 896 views, TikTok 3 s hold 30 -> 36%, 5 s 17 -> 26%, 8 s 12 -> 19%, avg 4.4 -> 5.8 s, best TikTok likes yet (39) and first share + follow of the horror lane; IG skip 62 -> 48%. Still only 1 vote. The door-shove at 0.9 s (motion in frame 1) may have helped; ns05-b (first door-swinging opener) is the real test."
   }
  }
 }

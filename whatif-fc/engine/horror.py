@@ -22,6 +22,7 @@ RED = '#ff2b2b'
 CRT_FULL = False
 CRT_LIFT = 140
 DARK_SCALE = 1.0
+HALE_KEYS = True    # ns06: False once his key ring is off his belt (dropped outside Room 9)
 
 
 # ---------------------------------------------------------------- light
@@ -455,7 +456,7 @@ def vote_option(c, y, letter, label, fill, a, pulse=1.0, size=96):
     c.restore()
 
 
-def vote_card(c, t, lt, question, a_label, b_label, next_ep):
+def vote_card(c, t, lt, question, a_label, b_label, next_ep, footer=None):
     """Overlay: question, A (red) / B (dark) option cards, 'COMMENT A OR B · YOU DECIDE EP n'. Draw over a dark bg."""
     c.drawRect(FULL, paint('#000000', 0.35))
     al = ease(seg(lt, 0.0, 0.3))
@@ -470,7 +471,7 @@ def vote_card(c, t, lt, question, a_label, b_label, next_ep):
     vote_option(c, y0, 'A', a_label, '#7a1010', ease_out(seg(lt, 0.15, 0.45)), pa)
     vote_option(c, y0 + 200, 'B', b_label, '#1c1c22', ease_out(seg(lt, 0.45, 0.75)), 2 - pa)
     f3 = skia.Font(FONT, 64)
-    s_ = 'COMMENT  A  OR  B  ·  YOU DECIDE EP %d' % next_ep
+    s_ = footer or ('COMMENT  A  OR  B  ·  YOU DECIDE EP %d' % next_ep)
     c.drawString(s_, 540 - f3.measureText(s_) / 2, y0 + 460, f3, paint(RED, ease(seg(lt, 0.9, 1.3))))
 
 
@@ -1092,13 +1093,17 @@ def under_door(c, t, feet=1.0, shadows=1.0, light=0.8, shuffle=0.0):
     glow(c, 540, gy0, 600, '#ffd9a0', 0.25 * light)
 
 
-def office_window(c, t, face=0.0, lt=0.0, blinds=1.0, light=0.45):
+def office_window(c, t, face=0.0, lt=0.0, blinds=1.0, light=0.45, dawn=0.0):
     """The office's back window from inside: venetian blinds, the dark lot behind; face 0..1 pressed between the slats."""
     c.drawRect(FULL, paint(mix('#000000', WALL, light)))
     x0, x1, y0, y1 = 120, 960, 300, 1320
     c.drawRect(skia.Rect(x0 - 40, y0 - 40, x1 + 40, y1 + 40), paint(mix('#000000', '#2a2016', light * 1.6)))
-    c.drawRect(skia.Rect(x0, y0, x1, y1), paint('#05070b'))
-    glow(c, 300, 1250, 500, '#ffb35a', 0.25)       # the lot lamp far away
+    c.drawRect(skia.Rect(x0, y0, x1, y1), paint(mix('#05070b', '#4a6a9a', dawn)))
+    glow(c, 300, 1250, 500, '#ffb35a', 0.25 * (1 - dawn))       # the lot lamp far away
+    if dawn > 0:   # first light: a pale blue band low on the horizon
+        g = skia.Paint(); g.setShader(lin_shader(0, y0, 0, y1, [mix('#05070b', '#3a5480', dawn), mix('#05070b', '#c9d8f0', dawn)]))
+        c.drawRect(skia.Rect(x0, y0, x1, y1), g)
+        glow(c, 540, y1, 700, '#bcd2ff', 0.35 * dawn)
     if face > 0:
         c.save(); c.clipRect(skia.Rect(x0, y0, x1, y1))
         scare_face(c, 560, 820, lerp(0.55, 0.95, ease_out(face)) + 0.02 * lt, t, open_=ease(seg(lt, 0.1, 0.8)), tilt=-3)
@@ -1140,10 +1145,14 @@ def doorway(c, t, open_=1.0, who='hale', near=0.0, shadow=1.0, light=0.45, insid
         c.drawLine(k * 90 + 20, -400, k * 90 + 20, fy1, paint('#000000', 0.12, stroke=12))
     floor_c = CARPET if room == 'hall' else '#1c1410'
     c.drawRect(skia.Rect(-400, fy1, W + 400, H + 400), paint(mix('#000000', floor_c, 0.6)))
-    warm = '#ffcf7a' if inside == 'room9' else '#e8f5d0'
+    warm = '#ffcf7a' if inside == 'room9' else ('#fff4d8' if inside == 'room9dark' else '#e8f5d0')
     # what's beyond the door
     c.save(); c.clipRect(skia.Rect(fx0, fy0, fx1, fy1))
-    if inside == 'room9':
+    if inside == 'room9dark':
+        c.drawRect(skia.Rect(fx0, fy0, fx1, fy1), paint('#2a2418'))
+        c.drawRect(skia.Rect(fx0, 1220, fx1, fy1), paint('#2a140e'))
+        c.drawRect(skia.Rect(fx0 + 380, 1080, fx1 + 40, 1320), paint('#4a4638'))
+    elif inside == 'room9':
         c.drawRect(skia.Rect(fx0, fy0, fx1, fy1), paint('#6a5434'))
         c.drawRect(skia.Rect(fx0, 1220, fx1, fy1), paint('#4a2418'))
         c.drawRect(skia.Rect(fx0 + 380, 1080, fx1 + 40, 1320), paint('#8a8270'))        # bed corner
@@ -1170,10 +1179,17 @@ def doorway(c, t, open_=1.0, who='hale', near=0.0, shadow=1.0, light=0.45, insid
         c.drawPath(sh, paint('#000000', 0.8 * shadow * open_, blur=10))
     if who == 'hale':
         from characters import hale as _hale
-        _hale(c, 540, gy, hh, t, view='front', light=light, rim=warm, rim_a=0.85)
+        _hale(c, 540, gy, hh, t, view='front', light=light, rim=warm, rim_a=0.85, key=HALE_KEYS)
     elif who == 'visitor':
         from characters import visitor as _vis
         _vis(c, 540, gy, hh * 0.95, t, view='front', light=light, rim=warm, rim_a=0.9)
+    if inside == 'room9dark':   # only your flashlight inside: a beam circle on the figure's chest
+        c.save(); c.clipRect(skia.Rect(fx0, fy0, fx1, fy1))
+        q = skia.Paint(AntiAlias=True)
+        q.setShader(rad_shader(540, gy - hh * 0.62, 330, [('#000000', 0.0), ('#000000', 0.15), ('#000000', 0.88)], [0, 0.55, 1]))
+        c.drawRect(skia.Rect(fx0, fy0, fx1, fy1), q)
+        glow(c, 540, gy - hh * 0.62, 300, '#fff4d8', 0.18)
+        c.restore()
     # frame + the door leaf swinging in toward the hinge side
     c.drawRect(skia.Rect(fx0 - 40, fy0 - 40, fx0, fy1), paint('#1a120c'))
     c.drawRect(skia.Rect(fx1, fy0 - 40, fx1 + 40, fy1), paint('#1a120c'))
@@ -1255,7 +1271,7 @@ def office_dark(c, t, beam_x=540, beam_y=900, beam_r=360, figs=(), light=0.75):
     darkness(c, beam_x, beam_y, beam_r, dark=0.97, tint=0.06)
 
 
-def keys_on_carpet(c, t, room_light=0.0, light=0.7):
+def keys_on_carpet(c, t, room_light=0.0, light=0.7, ring=True):
     """Lying low on the hallway carpet outside Room 9: Mr. Hale's key ring dropped in front of the shut door;
     room_light 0..1 = the strip of lamp light under Room 9's door (0 = dark: the clue)."""
     c.drawRect(FULL, paint(mix('#000000', WALL, light * 0.7)))
@@ -1271,4 +1287,194 @@ def keys_on_carpet(c, t, room_light=0.0, light=0.7):
     for k in range(6):
         y = 772 + (k + 1) ** 1.8 * 30
         c.drawLine(-400, y, W + 400, y, paint('#000000', 0.15, stroke=4))
-    key_ring(c, 560, 1000, 0.9, t, light=light * 1.2, missing=0)
+    if ring:
+        key_ring(c, 560, 1000, 0.9, t, light=light * 1.2, missing=0)
+
+
+# ================================================================ added for ns06 (the finale: Room 9 by flashlight, the key
+# in Room 9's lock, the clock radio, the bathroom door, hiding under the desk, hands on Hale's keys, dawn in the blinds)
+def reach_hand(c, x, y, sc, ang=0.0, kind='you', light=0.7, curl=0.3):
+    """A hand reaching down into frame from above, fingers toward (x, y). kind 'you' = your hand (navy sleeve, normal
+    proportions); 'it' = the Visitor's (brown cardigan cuff, grey-pale skin, fingers far too long and thin)."""
+    it = kind == 'it'
+    skin = '#b9b3a6' if it else '#8a6a52'
+    cuff = '#3e2b1e' if it else '#1f2a3a'
+    fl, fw = (330, 20) if it else (120, 30)
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, sc)
+    c.drawRect(skia.Rect(-110, -1400, 110, -360), paint(mix('#000000', cuff, light)))          # sleeve
+    c.drawRect(skia.Rect(-120, -420, 120, -350), paint(mix('#000000', mix(cuff, '#000000', 0.3), light)))
+    palm = skia.Path(); palm.addRRect(skia.RRect.MakeRectXY(skia.Rect(-95, -360, 95, -160), 50, 50))
+    c.drawPath(palm, paint(mix('#000000', skin, light)))
+    for k in range(4):
+        fx = -72 + k * 48
+        L = fl * (0.85 + 0.15 * (k in (1, 2)))
+        ex = fx * (1.9 if it else 1.3)                # fingers fan out from the palm
+        p = skia.Path(); p.moveTo(fx, -175)
+        p.cubicTo(fx, -175 + L * 0.45, ex + 10 * curl, -175 + L * 0.85, ex - 40 * curl, -175 + L - 30 * curl)
+        c.drawPath(p, paint(mix('#000000', skin, light), 1, stroke=fw))
+        c.drawCircle(ex - 40 * curl, -175 + L - 30 * curl, fw * 0.42, paint(mix('#000000', mix(skin, '#000000', 0.25), light)))
+        if it:   # knuckle creases
+            for u in (0.35, 0.7):
+                c.drawLine(fx - fw / 2, -175 + L * u, fx + fw / 2, -175 + L * u, paint('#5a554c', 0.6, stroke=3))
+    tp = skia.Path(); tp.moveTo(85, -300); tp.quadTo(170, -240, 150, -120 if it else -170)
+    c.drawPath(tp, paint(mix('#000000', skin, light), 1, stroke=fw * 1.1))
+    c.drawPath(palm, paint('#000000', 0.25, stroke=4))
+    c.restore()
+
+
+def key_in_lock(c, t, insert=1.0, turn=0.0, light=0.55, tag='9'):
+    """Extreme close-up of Room 9's brass doorknob and keyhole from the hallway, Hale's key ring sliding in, the paper
+    tag swinging; turn 0..1 turns the key a quarter."""
+    d = skia.Paint()
+    d.setShader(lin_shader(0, 0, W, 0, [mix('#000000', '#4a2f1b', light), mix('#000000', '#3a2414', light)]))
+    c.drawRect(FULL, d)
+    r = rng_for(19)
+    for k in range(36):
+        xx = r.random() * W
+        c.drawLine(xx, -400, xx + r.random() * 10 - 5, H + 400, paint('#000000', 0.12, stroke=3 + r.random() * 5))
+    cx, cy = 520, 820
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(cx - 150, cy - 420, cx + 150, cy + 420), 70, 70), paint('#000000', 0.5, blur=20))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(cx - 140, cy - 410, cx + 140, cy + 410), 70, 70), paint(mix('#000000', '#a8842e', light * 1.7)))
+    c.drawCircle(cx, cy - 170, 210, paint('#000000', 0.5, blur=18))
+    c.drawCircle(cx, cy - 170, 200, paint(mix('#000000', '#c9a24a', light * 1.8)))
+    c.drawCircle(cx - 70, cy - 240, 70, paint('#fff1c0', 0.25 * light, blur=24))
+    ky = cy + 160
+    c.drawCircle(ky * 0 + cx, ky - 24, 26, paint('#050403'))
+    c.drawRect(skia.Rect(cx - 12, ky - 20, cx + 12, ky + 40), paint('#050403'))
+    # the key: comes in from the right, bow + shank; tag on the ring hangs below
+    off = lerp(380, 0, ease_out(insert))
+    c.save(); c.translate(cx + off, ky)
+    sw = 1.0 - 0.85 * turn                     # bow foreshortens as it turns
+    c.drawRect(skia.Rect(-10, -14, 150, 14), paint(mix('#000000', '#d8b45a', light * 1.8)))
+    c.drawOval(skia.Rect(150, -70 * sw - 10, 290, 70 * sw + 10), paint(mix('#000000', '#d8b45a', light * 1.8)))
+    c.drawCircle(220, 0, 22 * sw + 4, paint(mix('#000000', '#3a2414', light)))
+    sway = 8 * math.sin(t * 3.1) * (1 - turn * 0.5)
+    c.save(); c.translate(250, 40); c.rotate(sway)
+    c.drawCircle(0, 60, 64, paint(mix('#000000', '#b8913a', light * 1.6), 1, stroke=10))   # ring
+    for k, a in enumerate((40, 70, 110, 140)):
+        aa = math.radians(a)
+        x0, y0 = 64 * math.cos(aa), 60 + 64 * math.sin(aa)
+        c.drawLine(x0, y0, x0 + 30 * math.cos(aa), y0 + 150, paint(mix('#000000', '#9a7a32', light * 1.6), 1, stroke=14))
+    c.drawLine(0, 124, 10, 230, paint('#d8d0b8', 0.8, stroke=3))
+    c.save(); c.translate(10, 230); c.rotate(-8)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-60, 0, 60, 120), 8, 8), paint(mix('#000000', '#e6dcc0', light * 1.6)))
+    f = skia.Font(FONT, 96)
+    c.drawString(tag, -f.measureText(tag) / 2, 98, f, paint('#8a1010'))
+    c.restore(); c.restore(); c.restore()
+
+
+def clock_radio(c, t, text='5:58', light=0.45, blink=True):
+    """The bedside clock radio in dark Room 9: red digits glowing on the nightstand, the dead lamp's base beside it."""
+    c.drawRect(FULL, paint(mix('#000000', '#2a2418', light * 0.6)))
+    c.drawRect(skia.Rect(-400, 1000, W + 400, H + 400), paint(mix('#000000', '#2a1a10', light)))   # nightstand top
+    c.drawRect(skia.Rect(-400, 990, W + 400, 1010), paint(mix('#000000', '#4a3020', light)))
+    c.drawRect(skia.Rect(820, 520, 900, 1000), paint(mix('#000000', '#1a120c', light)))              # lamp stem
+    _poly(c, [(740, 330), (980, 330), (1060, 540), (660, 540)], paint(mix('#000000', '#3a3428', light)))
+    x0, y0, x1, y1 = 120, 620, 760, 1000
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0 + 10, y0 + 20, x1 + 10, y1 + 10), 30, 30), paint('#000000', 0.6, blur=16))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0, y0, x1, y1), 30, 30), paint(mix('#000000', '#3a342c', light * 1.4)))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0 + 50, y0 + 60, x1 - 50, y1 - 70), 14, 14), paint('#0c0303'))
+    on = 1.0 if not blink or int(t * 2) % 2 == 0 else 0.0
+    f = skia.Font(FONT, 250)
+    w = f.measureText(text)
+    tx, ty = (x0 + x1) / 2 - w / 2, y0 + 270
+    c.drawString(text, tx, ty, f, paint('#ff2b2b', 0.9, blur=14))
+    c.drawString(text, tx, ty, f, paint('#ff4a3a'))
+    glow(c, (x0 + x1) / 2, y0 + 170, 420, '#ff2b2b', 0.35)
+    for k in range(5):
+        c.drawCircle(x0 + 90 + k * 26, y1 - 36, 6, paint('#000000', 0.7))
+
+
+def bath_door(c, t, ajar=0.2, light=0.6, beam=(540, 860, 420)):
+    """Room 9's bathroom door by flashlight: white-painted panels gone yellow, ajar onto pure black."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light * 0.8)))
+    for k in range(14):
+        c.drawLine(k * 90 + 20, -400, k * 90 + 20, H + 400, paint('#000000', 0.12, stroke=12))
+    x0, x1, y0, y1 = 230, 850, 140, 1680
+    c.drawRect(skia.Rect(x0 - 40, y0 - 40, x1 + 40, y1), paint(mix('#000000', '#d8d0b8', light * 0.9)))
+    gap = 320 * ajar
+    c.drawRect(skia.Rect(x0, y0, x0 + gap, y1), paint('#020202'))
+    leaf = skia.Rect(x0 + gap, y0, x1, y1)
+    c.drawRect(leaf, paint(mix('#000000', '#cfc5a2', light)))
+    for (a, b, cc, dd) in ((x0 + gap + 60, 260, x1 - 60, 820), (x0 + gap + 60, 920, x1 - 60, 1580)):
+        if cc > a + 20:
+            c.drawRect(skia.Rect(a, b, cc, dd), paint('#000000', 0.25, stroke=10))
+    c.drawCircle(x0 + gap + 70, 960, 30, paint(mix('#000000', '#c9a24a', light * 1.6)))
+    c.drawRect(skia.Rect(-400, y1, W + 400, H + 400), paint(mix('#000000', '#3a1e16', light)))
+    darkness(c, beam[0], beam[1], beam[2], dark=0.92, tint=0.05)
+
+
+def room9_dark(c, t, beam=(540, 820, 380), hale_a=1.0, hale_x=540, hale_h=1250, shadow=1.0, light=0.75, sx=110, sy=-40):
+    """Inside Room 9 with the lamp dead, lit only by your flashlight: wallpaper, headboard, the dead lamp, Mr. Hale
+    standing by the bed facing you. shadow 0..1 = the hard flashlight shadow he throws on the wall (the real one)."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light)))
+    for k in range(18):
+        c.drawLine(k * 70 + 20, -400, k * 70 + 20, 1450, paint('#000000', 0.08, stroke=10))
+    c.drawRect(skia.Rect(-400, 1450, W + 400, H + 400), paint(mix('#000000', '#3a1e16', light)))
+    c.drawRect(skia.Rect(-120, 980, 300, 1300), paint(mix('#000000', '#2a1a10', light)))           # headboard (left)
+    _poly(c, [(-200, 1300), (420, 1300), (520, 1600), (-200, 1600)], paint(mix('#000000', '#8a8270', light)))
+    c.drawRect(skia.Rect(860, 1150, 1120, 1450), paint(mix('#000000', '#2a1a10', light)))           # nightstand
+    _poly(c, [(890, 960), (1050, 960), (1090, 1080), (850, 1080)], paint(mix('#000000', '#3a3428', light)))
+    c.drawRect(skia.Rect(955, 1080, 985, 1150), paint(mix('#000000', '#1a120c', light)))
+    c.drawRect(skia.Rect(400, 420, 700, 640), paint(mix('#000000', '#2a2016', light)))              # a framed print
+    c.drawRect(skia.Rect(420, 440, 680, 620), paint(mix('#000000', '#5a6a5a', light * 0.7)))
+    from characters import hale as _hale
+    gy = 1480
+    if hale_a > 0 and shadow > 0:
+        silhouette(c, lambda cc: _hale(cc, hale_x + sx, gy + sy, hale_h * 1.12, t, view='front', light=1.0, rim_a=0.0, key=HALE_KEYS),
+                   0.85 * shadow * hale_a, 6)
+    if hale_a > 0:
+        _hale(c, hale_x, gy, hale_h, t, view='front', light=light * hale_a, rim='#fff4d8', rim_a=0.3, key=HALE_KEYS)
+    q = skia.Paint(AntiAlias=True)
+    q.setShader(rad_shader(beam[0], beam[1], beam[2], [('#fff4d8', 0.28), ('#fff4d8', 0.0)]))
+    c.drawRect(FULL, q)
+    darkness(c, beam[0], beam[1], beam[2], dark=0.95, tint=0.06)
+
+
+def _legs(c, x, top, floor, h, t, step=0.0, light=0.6, face=1):
+    """Two long, too-thin trouser legs (the Visitor's) from `top` down to the floor at x; step 0..1 walk phase."""
+    for k, dx in enumerate((-55, 55)):
+        ph = math.sin((step + k * 0.5) * math.pi * 2)
+        lx = x + dx + 30 * ph
+        lift = max(0, ph) * 40
+        c.drawRect(skia.Rect(lx - 26, top, lx + 26, floor - 50 - lift), paint(mix('#000000', '#5a524a', light)))
+        c.drawLine(lx + 20, top, lx + 20, floor - 60 - lift, paint('#e8f5d0', 0.45 * light, stroke=6))   # door-light rim
+        c.drawLine(lx - 12, top, lx - 10, floor - 60 - lift, paint('#000000', 0.3, stroke=4))
+        sh = skia.Path()
+        sh.moveTo(lx - 34, floor - 60 - lift); sh.lineTo(lx + 30, floor - 60 - lift)
+        sh.quadTo(lx + 30 + 90 * face, floor - 40 - lift, lx + 40 + 110 * face, floor - lift)
+        sh.lineTo(lx - 34, floor - lift); sh.close()
+        c.drawPath(sh, paint(mix('#000000', '#3a2e24', light * 1.5)))
+        c.drawPath(sh, paint('#e8f5d0', 0.3 * light, stroke=3))
+
+
+def under_desk(c, t, door=0.0, legs_x=None, step=0.0, light=0.55, dawn=0.0, face=1, inner=None):
+    """Hiding under the office desk, looking out: the desk's underside and side panels frame the view; across the dark
+    office the door stands open onto the lit hallway, its light spilling across the floor. legs_x: the Visitor's long
+    legs standing in that light, and they throw no shadow (a real person would). dawn tints the room blue-grey."""
+    c.drawRect(FULL, paint(mix('#060504', '#1a2230', dawn * 0.6)))
+    fl = 1250
+    g = skia.Paint(); g.setShader(lin_shader(0, 760, 0, H, [mix('#000000', '#2a1e16', light * 0.7), mix('#000000', '#3a2a1e', light)]))
+    c.drawRect(skia.Rect(-400, 760, W + 400, H + 400), g)
+    c.drawRect(skia.Rect(-400, 300, W + 400, 760), paint(mix('#000000', WALL, light * 0.5)))
+    dx0, dx1 = 600, 860                         # the office door, far wall
+    c.drawRect(skia.Rect(dx0 - 20, 330, dx1 + 20, 770), paint(mix('#000000', '#1a120c', light)))
+    if door > 0:
+        c.drawRect(skia.Rect(dx0, 350, dx0 + (dx1 - dx0) * door, 760), paint('#dfe8c8', 0.95))
+        glow(c, dx0 + 120, 560, 380, '#e8f5d0', 0.45 * door)
+        sp = skia.Path(); sp.moveTo(dx0, 760); sp.lineTo(dx0 + (dx1 - dx0) * door, 760)
+        sp.lineTo(dx0 + (dx1 - dx0) * door + 520, fl + 400); sp.lineTo(dx0 - 380, fl + 400); sp.close()
+        c.drawPath(sp, paint('#e8f5d0', 0.32 * door, blur=16))
+    c.drawRect(skia.Rect(dx0 + (dx1 - dx0) * door, 350, dx1, 760), paint(mix('#000000', '#4a2f1b', light * 0.8)))
+    if legs_x is not None:   # near the desk: legs huge, cut off by the desk underside
+        _legs(c, legs_x, 200, 1180, 1, t, step, light=0.55 + 0.3 * door, face=face)
+    if inner:   # anything in the opening, in front of the room but behind the desk frame (e.g. a face hanging down)
+        inner(c)
+    # desk underside (top) and side panels (left/right), very close and dark
+    c.drawRect(skia.Rect(-400, -400, W + 400, 300), paint('#0b0806'))
+    c.drawRect(skia.Rect(-400, 260, W + 400, 300), paint('#1c140e'))
+    _poly(c, [(-400, -400), (110, 300), (110, H + 400), (-400, H + 400)], paint('#0d0a07'))
+    _poly(c, [(W + 400, -400), (970, 300), (970, H + 400), (W + 400, H + 400)], paint('#0d0a07'))
+    c.drawLine(110, 300, 110, H + 400, paint('#2a1e14', 1, stroke=8))
+    c.drawLine(970, 300, 970, H + 400, paint('#2a1e14', 1, stroke=8))
+    darkness(c, 600, 900, 1000, dark=0.45, tint=0.0)

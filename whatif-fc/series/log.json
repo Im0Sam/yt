@@ -56,7 +56,7 @@
     "- HALE",
     "P.S. I always have my key."
    ],
-   "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending. 2026-12-02: ns05 is the penultimate episode; ns06 is the finale (dawn at 6 a.m.), its vote decides the ending.",
+   "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending. 2026-12-02: ns05 is the penultimate episode; ns06 is the finale (dawn at 6 a.m.), its vote decides the ending. 2026-12-03: ns06 (finale) built as two branches; its vote picks the ending, ns07 (no vote, ~20 s), which closes the arc and teases arc03.",
    "canon": [
     "ep1 (ns01): 3:00 a.m., three knocks at the office door; a voice exactly like Hale's says 'It's me. Hale. I forgot my key.' The rules note's P.S. says 'I always have my key.' Peephole: a tall Hale-shaped figure far down the hall, back turned; it whispers 'Open the door.' Then its face fills the peephole. Vote: A open it / B don't.",
     "ep2 (ns02-b, viewers voted B 6-0): you kept the door shut. On the office monitor the Visitor walks into Room 9. 3:17 the desk phone rings, LCD 'ROOM 9'. Hale's voice: 'Don't open that door.' Room 9's camera (CAM 07): the receiver hangs off the stand, nobody holding it. It says your name (rule 3). Its face fills Room 9's camera. Vote: A answer / B hang up.",
@@ -123,6 +123,24 @@
      "branch_of": "ns04-b-held-the-door",
      "branch": "B",
      "beat": "Frame 1: Room 9's door bursts open on lamp light, the Visitor in it (rule 2). You kept the door shut; Hale's feet leave. CAM 04: Hale walks to Room 9, door ajar and lit. 'I know you're in there.' Something crosses the slit. The hall lights die one by one. Lights back: Hale gone, only his key ring on the carpet; Room 9's light goes out. Scare: its face, 'Come and get him.' Vote: A save Hale / B wait for dawn. Clue: Room 9's light is OFF (rule 2 only forbids looking while it's on)."
+    },
+    {
+     "ep": "ns06",
+     "slug": "ns06-a-saved-hale",
+     "branch_of": "ns05-b-kept-it-shut",
+     "branch": "A",
+     "beat": "Finale. Frame 1: Room 9's door swings open on the dark room; your flashlight finds Hale inside. You picked his key ring off the carpet; key 9 opened Room 9 (its light is off, so rule 2 lets you look). Hale, frightened, throws a hard shadow on the wall: 'It wanted you to come.' The door locks behind you. Clock radio 5:58. The bathroom door ajar on black; something breathing. Scare: its face, 'Stay with us.' Vote (decides the ending): A run with Hale / B hide till dawn. Clue: his shadow ('He has a shadow. Right?')."
+    },
+    {
+     "ep": "ns06",
+     "slug": "ns06-b-waited",
+     "branch_of": "ns05-b-kept-it-shut",
+     "branch": "B",
+     "beat": "Finale. Frame 1: the office door swings open on the Visitor, backlit, no shadow. You waited; a long grey hand picked Hale's keys off the carpet. CAM 04: it walks up the hall to the office, keys swinging. The deadbolt turns: 'I always have my key.' (the P.S.). You hide under the desk; its long legs walk in and stop beside you. Silence. Scare: its face hangs upside-down under the desk edge, 'Found you.' 5:59. Vote (decides the ending): A run for it / B don't move. Clue: the window behind the blinds is turning blue (dawn)."
+    },
+    {
+     "ep": "ns07",
+     "beat": "Ending (no vote): the winning ns06 option plays out at 6:00 a.m. Build both endings (ns07-a / ns07-b) once the ns06 branch is posted. Close the arc, then write arc03 per the bible (new place, new rules note, can keep the Visitor) and tease it in the ending's last seconds."
     }
    ]
   }
@@ -867,6 +885,90 @@
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels'). Posted as a normal Reel."
     }
    }
+  },
+  {
+   "ep": "ns06",
+   "slug": "ns06-a-saved-hale",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-12-03",
+   "duration_s": 20.0,
+   "branch_of": "ns05-b-kept-it-shut",
+   "video": "whatif-fc/videos/ns06-a-saved-hale.mp4",
+   "branch": "A",
+   "finale": true,
+   "choice": {
+    "question": "Two minutes to dawn. What do you do?",
+    "A": "RUN WITH HALE",
+    "B": "HIDE TILL DAWN",
+    "keywords": {
+     "A": [
+      "RUN WITH HALE",
+      "RUN WITH HIM",
+      "RUN",
+      "GO",
+      "LEAVE",
+      "GET OUT",
+      "ESCAPE",
+      "TAKE HALE",
+      "WITH HALE"
+     ],
+     "B": [
+      "HIDE TILL DAWN",
+      "HIDE",
+      "HIDE TILL SUNRISE",
+      "WAIT",
+      "DAWN",
+      "STAY",
+      "STAY PUT",
+      "WAIT FOR DAWN"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "Finale, growth format v2 (20 s), figure-in-motion opener. Frame 1: Room 9's door swings open on the dark room, Hale in your flashlight beam; hook '9 IS DARK NOW. / GO IN.' New shots: your hand lifting Hale's key ring (reach_hand kind='you'), key 9 in Room 9's lock (key_in_lock), Room 9 dark by flashlight with Hale's hard shadow on the wall (room9_dark), the door swinging shut behind you (doorway from inside), clock radio 5:58 (clock_radio), bathroom door ajar on black (bath_door). Hale without his keys (horror.HALE_KEYS=False). Plant: Hale's shadow 5.0-6.8 s and 18.4-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s ('YOU DECIDE THE ENDING'), loop at 19.5 s. Cover = 11.9 s."
+  },
+  {
+   "ep": "ns06",
+   "slug": "ns06-b-waited",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-12-03",
+   "duration_s": 20.0,
+   "branch_of": "ns05-b-kept-it-shut",
+   "video": "whatif-fc/videos/ns06-b-waited.mp4",
+   "branch": "B",
+   "finale": true,
+   "choice": {
+    "question": "It found you. What do you do?",
+    "A": "RUN FOR IT",
+    "B": "DON'T MOVE",
+    "keywords": {
+     "A": [
+      "RUN FOR IT",
+      "RUN",
+      "GO",
+      "ESCAPE",
+      "GET OUT",
+      "LEAVE",
+      "BOLT",
+      "RUN FOR THE DOOR"
+     ],
+     "B": [
+      "DON'T MOVE",
+      "DONT MOVE",
+      "DO NOT MOVE",
+      "STAY STILL",
+      "STAY",
+      "FREEZE",
+      "HIDE",
+      "WAIT",
+      "STAY PUT"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "note": "Finale, growth format v2 (20 s), figure-in-motion opener. Frame 1: the office door swings open on the Visitor, backlit, no shadow; hook 'NOT DAWN YET. / DON'T MOVE.' New shots: a long grey hand taking Hale's key ring (reach_hand kind='it'), CAM 04 the Visitor walking toward camera with the keys, deadbolt unlocking ('I always have my key.'), POV under the desk with the door opening (under_desk), its long legs walking in with no shadow, its face hanging upside-down under the desk edge, the blinds turning blue (office_window dawn). Plant: dawn in the window 13.6-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s ('YOU DECIDE THE ENDING'), loop at 19.5 s. Cover = 11.9 s."
   }
  ],
  "accounts": {

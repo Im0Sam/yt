@@ -85,6 +85,10 @@ if new data contradicts a rule, update the rule.
   option A and `<next>-b-<word>` for option B, each with `branch_of: <posted slug>` and `branch: "A"/"B"` in log.json.
   Each branch opens on the consequence of its choice and has its own new rule, scare, clue and A/B choice.
   (Example: ns01 posted → build `ns02-a-...` and `ns02-b-...`; tomorrow the votes on ns01 pick one.)
+- **If the episode you just posted is an arc finale (`finale: true`):** its vote picks the ending. Build both endings
+  (`<next>-a-<word>`, `<next>-b-<word>`, `branch_of` the finale, `ending: true`): ~20 s, the chosen option plays out at
+  6:00 a.m., no A/B vote card (end on a "follow for the next story" card and a 1–2 s tease of the next arc instead), no
+  `choice`. After an ending is posted, mark the arc `done`, write arc03 per the bible and build its first episode.
 - **Else, if another episode is already `ready`:** build nothing new (one is queued). You may polish it.
 - **Else:** build the next episode of the active arc. If the arc is complete, mark it `"status": "done"`, write a new arc
   per the bible and build its first episode.

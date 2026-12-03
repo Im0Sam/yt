@@ -160,6 +160,13 @@ for e in snd.get('events', []):
             bell = (np.sin(2 * np.pi * 440 * tt) + np.sin(2 * np.pi * 480 * tt)) * (np.sin(2 * np.pi * 20 * tt) > 0)
             add(bp(bell, 300, 4000) * np.minimum(1, tt * 60) * 0.5, st + k * (e.get('on', 1.4) + e.get('gap', 0.6)), g, pan)
             k += 1
+    elif ty == 'jingle':   # a key ring: short metallic clinks
+        jr = np.random.default_rng(int(st * 100))
+        for k in range(int(e.get('n', 7))):
+            tt = np.arange(int(0.18 * SR)) / SR
+            fq = jr.uniform(2600, 5200)
+            clink = (np.sin(2 * np.pi * fq * tt) + 0.5 * np.sin(2 * np.pi * fq * 2.7 * tt)) * np.exp(-tt * 38)
+            add(clink * 0.5, st + jr.uniform(0, float(e.get('dur', 0.6))), g, jr.uniform(-0.3, 0.3))
     elif ty == 'heartbeat':
         tb, per = st, float(e.get('period', 0.9))
         while tb < float(e['until']):

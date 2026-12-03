@@ -55,6 +55,14 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
   `office_dark` (the office by flashlight only; a real Hale throws a hard shadow on the wall, the copy throws none:
   `silhouette` helper), `keys_on_carpet` (Hale's key ring in front of Room 9; the light strip under its door).
   In "which one is real" moments both Hales speak in Hale's real voice (`bm_george`, white captions); the shadow is the tell.
+- ns06 (finale) props/places (`engine/horror.py`): `reach_hand` (a hand reaching down into frame: `kind='you'` navy
+  sleeve, `kind='it'` the Visitor's grey hand with fingers far too long), `key_in_lock` (Hale's key ring in Room 9's
+  brass lock, tag "9"), `room9_dark` (Room 9 with the lamp dead, flashlight only; Hale's hard shadow on the wall),
+  `clock_radio` (red LED "5:58" on Room 9's nightstand), `bath_door` (Room 9's bathroom door ajar on black),
+  `under_desk` (hiding under the office desk: the door across the room, its long legs walking in, `inner=` to draw a
+  face hanging upside-down), `office_window(dawn=)` (first light turning the blinds blue), `doorway(inside='room9dark')`.
+  `horror.HALE_KEYS = False` draws Hale without the key ring on his belt (after ns05-b he dropped it outside Room 9).
+  `vote_card(..., footer='... YOU DECIDE THE ENDING')` for the finale.
 - New characters get a one-line visual description here.
 
 ## Episode formula (horror + vote)
@@ -162,6 +170,11 @@ of TikTok viewers reached 25 s. These override earlier rules where they differ:
     someone at 0.3 s) with the rule as hook text; keep the face for the scare at 11.5 s. Compare ns05's 3 s hold and
     YouTube views against ns03-b/ns04-b. If YouTube stays low on 20 s cuts, test 26-28 s again (YouTube favoured them).
     Instagram Trial Reels still refused (2026-12-02).
+25. **Data 2026-12-03 (ns04-b, 20 s, face opener + door shove at 0.9 s, ~24 h):** recovered everywhere on the same format:
+    YouTube 896 views (ns03-b 414 at 24 h, 419 at 48 h), TikTok 3 s hold 36% (ns03-b 30%), 5 s 26% (17%), 8 s 19% (12%),
+    avg 5.8 s, 39 likes (best yet), the lane's first TikTok share and follow; IG skip 48% (62%). Votes still tiny (1, TikTok).
+    So 20 s is not what sank ns03-b; keep 20 s. ns05-b (posted 2026-12-03) is the first door-swinging opener: compare its
+    3 s hold and YouTube views with ns04-b before changing anything else. Trial Reels still refused (2026-12-03).
 
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,

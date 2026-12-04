@@ -1,5 +1,5 @@
 {
- "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-03 run: ns04-b vote B 1-0 (TikTok), posted ns05-b-kept-it-shut, skipped ns05-a-let-him-in, built ns06-a + ns06-b (the finale; its vote decides the ending). The 2026-12-04 run counts the ns05-b votes, posts the winning ns06 branch, then builds both endings (ns07-a / ns07-b, no vote: the arc's last episode, which teases the next arc).",
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-04 run: ns05-b vote 0-0 (tie-break A), posted ns06-a-saved-hale (the finale), skipped ns06-b-waited, built both endings ns07-a-ran-with-hale / ns07-b-hid-till-dawn (no vote, ~20 s, tease arc03 Fernhill Gas). The 2026-12-05 run counts the ns06-a votes (A run with Hale / B hide till dawn), posts the matching ending, then marks arc02 done, writes arc03 (Fernhill Gas) and builds its first episode.",
  "arcs": [
   {
    "id": "arc01-el-viejo",
@@ -56,13 +56,14 @@
     "- HALE",
     "P.S. I always have my key."
    ],
-   "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending. 2026-12-02: ns05 is the penultimate episode; ns06 is the finale (dawn at 6 a.m.), its vote decides the ending. 2026-12-03: ns06 (finale) built as two branches; its vote picks the ending, ns07 (no vote, ~20 s), which closes the arc and teases arc03.",
+   "plan": "Loose 6-episode arc; votes bend it. Ideas to draw on: Room 9's light (rule 2), someone calling your name (rule 3), the real Hale arriving with his key, the CCTV room, the torn bottom half of the rules note, the parking lot at 4 a.m., dawn as the finish line (survive until 6 a.m.). Finale vote decides the ending. 2026-12-02: ns05 is the penultimate episode; ns06 is the finale (dawn at 6 a.m.), its vote decides the ending. 2026-12-03: ns06 (finale) built as two branches; its vote picks the ending, ns07 (no vote, ~20 s), which closes the arc and teases arc03. 2026-12-04: ns06-a posted; both endings built (ns07-a ran with Hale: fire exit at sunrise, its face stops at the daylight, 'See you tonight.'; ns07-b hid till dawn: under Room 9's bed, sunrise, then the clock flicks back to 3:00 and three knocks). Both end on THE END card + a tease of arc03: FERNHILL GAS, a lonely 24-hour gas station on an empty highway, a dark car rolling in with its headlights OFF ('New shift. New rules.').",
    "canon": [
     "ep1 (ns01): 3:00 a.m., three knocks at the office door; a voice exactly like Hale's says 'It's me. Hale. I forgot my key.' The rules note's P.S. says 'I always have my key.' Peephole: a tall Hale-shaped figure far down the hall, back turned; it whispers 'Open the door.' Then its face fills the peephole. Vote: A open it / B don't.",
     "ep2 (ns02-b, viewers voted B 6-0): you kept the door shut. On the office monitor the Visitor walks into Room 9. 3:17 the desk phone rings, LCD 'ROOM 9'. Hale's voice: 'Don't open that door.' Room 9's camera (CAM 07): the receiver hangs off the stand, nobody holding it. It says your name (rule 3). Its face fills Room 9's camera. Vote: A answer / B hang up.",
     "ep3 (ns03-b, viewers voted B 1-0): you slammed the phone down; Room 9's lamp went out. 3:33 headlights in the lot; CAM 01: Mr. Hale by his old grey sedan, keys on his belt, but he casts no shadow under the lot lamp (the car does). Hale's voice at the office door: 'It's me. I've got my key.' The deadbolt turned by itself while Hale was still by his car on CAM 01. The door banged open against the chain: its face in the gap ('Let me in'). Vote: A run to Hale / B hold the door.",
     "ep4 (ns04-b, viewers voted B 2-0): you held the door; long grey fingers curled round its edge; you slammed it and locked it. 4:00 a.m. silence. CAM 04: Mr. Hale walked down the hall to the office, and he threw a shadow. 'It's me. The real me.' Under the door: two feet, two shadows. Its face at the office's back window behind you: 'Don't open it.' Vote: A open the door / B keep it shut.",
-    "ep5 (ns05-b, viewers voted B 1-0): you kept the door shut; under it Hale's feet walked away. CAM 04: Hale walked straight to Room 9, its door ajar and lit: 'I know you're in there.' Something crossed the light. Every hall light died. When they came back Hale was gone; only his key ring lay on the carpet outside Room 9, and Room 9's light went out. Its face: 'Come and get him.' 5:00 a.m. Vote: A save Hale / B wait for dawn."
+    "ep5 (ns05-b, viewers voted B 1-0): you kept the door shut; under it Hale's feet walked away. CAM 04: Hale walked straight to Room 9, its door ajar and lit: 'I know you're in there.' Something crossed the light. Every hall light died. When they came back Hale was gone; only his key ring lay on the carpet outside Room 9, and Room 9's light went out. Its face: 'Come and get him.' 5:00 a.m. Vote: A save Hale / B wait for dawn.",
+    "ep6 (ns06-a, the finale; ns05-b vote was a 0-0 tie, tie-break A = save Hale): Room 9's door swung open on the dark room; you had picked Hale's key ring off the carpet and key 9 opened Room 9 (its light was off, so rule 2 let you look). Inside by flashlight Mr. Hale stood frightened, throwing a hard shadow on the wall (the real one): 'It wanted you to come.' The door swung shut and locked behind you. The clock radio said 5:58. The bathroom door stood ajar on black; something breathed in there. Its face came out of the dark: 'Stay with us.' Vote (decides the ending): A run with Hale / B hide till dawn."
    ],
    "outline": [
     {
@@ -140,9 +141,14 @@
     },
     {
      "ep": "ns07",
-     "beat": "Ending (no vote): the winning ns06 option plays out at 6:00 a.m. Build both endings (ns07-a / ns07-b) once the ns06 branch is posted. Close the arc, then write arc03 per the bible (new place, new rules note, can keep the Visitor) and tease it in the ending's last seconds."
+     "beat": "Ending (no vote): the winning ns06-a option plays out at 6:00 a.m. Built 2026-12-04 as ns07-a-ran-with-hale / ns07-b-hid-till-dawn; the ns06-a vote picks one on 2026-12-05. Both tease arc03 (Fernhill Gas). After it is posted: mark arc02 done, write arc03 and build its first episode."
     }
-   ]
+   ],
+   "arc03_tease": {
+    "place": "Fernhill Gas: a lonely 24-hour gas station on an empty highway (original, fictional). Flat white canopy light, two red pumps, a small lit kiosk, a green FERNHILL GAS / red OPEN 24H pole sign (horror.gas_station).",
+    "rule_1_teased": "A car pulls in with its headlights OFF (the tease shot). Suggested Rule 1: If a car pulls in with its headlights off, don't go out to the pumps.",
+    "note": "The ns07 endings promise 'new shift, new rules' at this place; arc03 should start here. The Visitor may return (it said 'See you tonight')."
+   }
   }
  ],
  "episodes": [
@@ -884,13 +890,45 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels'). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-04 17:36 UTC",
+    "options": {
+     "A": "SAVE HALE",
+     "B": "WAIT FOR DAWN"
+    },
+    "note": "No votes on any platform (TikTok 0 comments per Buffer and Windsor; YouTube 0 in Windsor; IG only our pinned comment). Tie-break A."
    }
   },
   {
    "ep": "ns06",
    "slug": "ns06-a-saved-hale",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "posted",
    "built": "2026-12-03",
    "duration_s": 20.0,
    "branch_of": "ns05-b-kept-it-shut",
@@ -926,13 +964,42 @@
     },
     "tie_break": "A"
    },
-   "note": "Finale, growth format v2 (20 s), figure-in-motion opener. Frame 1: Room 9's door swings open on the dark room, Hale in your flashlight beam; hook '9 IS DARK NOW. / GO IN.' New shots: your hand lifting Hale's key ring (reach_hand kind='you'), key 9 in Room 9's lock (key_in_lock), Room 9 dark by flashlight with Hale's hard shadow on the wall (room9_dark), the door swinging shut behind you (doorway from inside), clock radio 5:58 (clock_radio), bathroom door ajar on black (bath_door). Hale without his keys (horror.HALE_KEYS=False). Plant: Hale's shadow 5.0-6.8 s and 18.4-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s ('YOU DECIDE THE ENDING'), loop at 19.5 s. Cover = 11.9 s."
+   "note": "Finale, growth format v2 (20 s), figure-in-motion opener. Frame 1: Room 9's door swings open on the dark room, Hale in your flashlight beam; hook '9 IS DARK NOW. / GO IN.' New shots: your hand lifting Hale's key ring (reach_hand kind='you'), key 9 in Room 9's lock (key_in_lock), Room 9 dark by flashlight with Hale's hard shadow on the wall (room9_dark), the door swinging shut behind you (doorway from inside), clock radio 5:58 (clock_radio), bathroom door ajar on black (bath_door). Hale without his keys (horror.HALE_KEYS=False). Plant: Hale's shadow 5.0-6.8 s and 18.4-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s ('YOU DECIDE THE ENDING'), loop at 19.5 s. Cover = 11.9 s.",
+   "vote_count_on_or_after": "2026-12-05",
+   "posts": {
+    "youtube": {
+     "video_id": "popcoRyuUM8",
+     "url": "https://www.youtube.com/watch?v=popcoRyuUM8",
+     "posted": "2026-12-04",
+     "via": "buffer",
+     "buffer_post_id": "6b12fa2aff336df634f6a3d5",
+     "title": "If Room 9's Light Is Off, Go In | Night Shift Rules Ep 6 #Shorts"
+    },
+    "tiktok": {
+     "posted": "2026-12-04",
+     "via": "buffer",
+     "buffer_post_id": "6b12fa2c9220c29b36e40be8",
+     "cover_offset_ms": 11900,
+     "video_id": "7715504249135762727",
+     "url": "https://tiktok.com/@cortex_creator/video/7715504249135762727"
+    },
+    "instagram": {
+     "media_id": "18128725015927960",
+     "posted": "2026-12-04",
+     "via": "windsor",
+     "pinned_comment_id": "17975986614192328",
+     "cover_offset_ms": 11900,
+     "permalink": "https://www.instagram.com/reel/DgiQcOOIj5s/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-04). Posted as a normal Reel."
+    }
+   }
   },
   {
    "ep": "ns06",
    "slug": "ns06-b-waited",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "skipped",
    "built": "2026-12-03",
    "duration_s": 20.0,
    "branch_of": "ns05-b-kept-it-shut",
@@ -968,7 +1035,34 @@
     },
     "tie_break": "B"
    },
-   "note": "Finale, growth format v2 (20 s), figure-in-motion opener. Frame 1: the office door swings open on the Visitor, backlit, no shadow; hook 'NOT DAWN YET. / DON'T MOVE.' New shots: a long grey hand taking Hale's key ring (reach_hand kind='it'), CAM 04 the Visitor walking toward camera with the keys, deadbolt unlocking ('I always have my key.'), POV under the desk with the door opening (under_desk), its long legs walking in with no shadow, its face hanging upside-down under the desk edge, the blinds turning blue (office_window dawn). Plant: dawn in the window 13.6-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s ('YOU DECIDE THE ENDING'), loop at 19.5 s. Cover = 11.9 s."
+   "note": "Finale, growth format v2 (20 s), figure-in-motion opener. Frame 1: the office door swings open on the Visitor, backlit, no shadow; hook 'NOT DAWN YET. / DON'T MOVE.' New shots: a long grey hand taking Hale's key ring (reach_hand kind='it'), CAM 04 the Visitor walking toward camera with the keys, deadbolt unlocking ('I always have my key.'), POV under the desk with the door opening (under_desk), its long legs walking in with no shadow, its face hanging upside-down under the desk edge, the blinds turning blue (office_window dawn). Plant: dawn in the window 13.6-19.5 s. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s ('YOU DECIDE THE ENDING'), loop at 19.5 s. Cover = 11.9 s. Skipped 2026-12-04: ns05-b vote was a 0-0 tie, tie_break A (save Hale).",
+   "video_deleted": "2026-12-04 (skipped branch)"
+  },
+  {
+   "ep": "ns07",
+   "slug": "ns07-a-ran-with-hale",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-12-04",
+   "duration_s": 20.0,
+   "branch_of": "ns06-a-saved-hale",
+   "branch": "A",
+   "ending": true,
+   "video": "whatif-fc/videos/ns07-a-ran-with-hale.mp4",
+   "note": "THE ENDING for option A (RUN WITH HALE), ~20 s, no vote. Frame 1: running down the hall behind Hale (back view) as a ceiling panel bursts; hook 'SURVIVE TILL 6 / RUN.'. New shots: Hale running ahead (hale view='back'), looking back as the Visitor walks after you and the lamps die behind it, hall clock 5:59, the fire exit's push bar and the door swinging out onto sunrise (exit_door), the lot at dawn with Hale's long morning shadow and VACANCY going out (dawn_lot / motel_front dawn=), its face in the dark doorway stopping at the daylight (scare 11.5 s, 'See you tonight.'), THE END card (end_card), arc03 tease FERNHILL GAS with a car rolling in lights-off (gas_station), follow card. Cover = 11.9 s."
+  },
+  {
+   "ep": "ns07",
+   "slug": "ns07-b-hid-till-dawn",
+   "arc": "arc02-night-shift-rules",
+   "status": "ready",
+   "built": "2026-12-04",
+   "duration_s": 20.0,
+   "branch_of": "ns06-a-saved-hale",
+   "branch": "B",
+   "ending": true,
+   "video": "whatif-fc/videos/ns07-b-hid-till-dawn.mp4",
+   "note": "THE ENDING for option B (HIDE TILL DAWN), ~20 s, no vote. Frame 1: Room 9's bathroom door bangs open on the Visitor standing in the black; hook 'SURVIVE TILL 6 / HIDE.'. New shots: POV under Room 9's bed (under_bed), its long legs walking out of the bathroom to the bedside, clock radio 5:59, Hale whispering 'Don't breathe.', silence, its face sliding in sideways at floor level (scare 11.5 s, 'Found you.'), a bar of sunrise sliding under the curtain across the carpet (under_bed dawn=), twist: the clock radio flicks from 6:00 back to 3:00 and three knocks, THE END? card, arc03 tease FERNHILL GAS (gas_station), follow card. Cover = 11.9 s."
   }
  ],
  "accounts": {
@@ -1579,7 +1673,65 @@
     "shares_all": 0.57
    },
    "vote": "B 1 - A 0 (TikTok 1, YouTube 0, Instagram 0)",
-   "takeaway": "Recovered from ns03-b on every platform without changing format: YouTube 414 -> 896 views, TikTok 3 s hold 30 -> 36%, 5 s 17 -> 26%, 8 s 12 -> 19%, avg 4.4 -> 5.8 s, best TikTok likes yet (39) and first share + follow of the horror lane; IG skip 62 -> 48%. Still only 1 vote. The door-shove at 0.9 s (motion in frame 1) may have helped; ns05-b (first door-swinging opener) is the real test."
+   "takeaway": "Recovered from ns03-b on every platform without changing format: YouTube 414 -> 896 views, TikTok 3 s hold 30 -> 36%, 5 s 17 -> 26%, 8 s 12 -> 19%, avg 4.4 -> 5.8 s, best TikTok likes yet (39) and first share + follow of the horror lane; IG skip 62 -> 48%. Still only 1 vote. The door-shove at 0.9 s (motion in frame 1) may have helped; ns05-b (first door-swinging opener) is the real test.",
+   "tiktok_48h": {
+    "checked": "2026-12-04",
+    "views": 723,
+    "avg_watch_s": 5.79,
+    "likes": 39,
+    "comments": 1,
+    "shares": 1
+   },
+   "instagram_48h": {
+    "checked": "2026-12-04",
+    "views": 134,
+    "skip_rate_3s": 0.482
+   }
+  },
+  "ns05-b-kept-it-shut": {
+   "checked": "2026-12-04 17:45 UTC (~24 h; Windsor cache; Buffer YouTube metrics not refreshed since post time, Windsor has no YouTube row yet)",
+   "youtube": {
+    "views": null,
+    "note": "not available yet (Buffer metrics last updated 2026-12-03 17:38, Windsor YouTube analytics lag)",
+    "comments": 0
+   },
+   "tiktok": {
+    "video_id": "7715133212246297889",
+    "views": 244,
+    "avg_watch_s": 4.69,
+    "full_watch_rate": 0.035,
+    "retention": {
+     "1s": 0.71,
+     "2s": 0.46,
+     "3s": 0.32,
+     "5s": 0.19,
+     "8s": 0.13,
+     "11s": 0.11,
+     "19s": 0.03
+    },
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 103,
+    "avg_watch_s": 6.6,
+    "skip_rate_3s": 0.543,
+    "likes": 1,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": null,
+    "tiktok_comments": 0.0,
+    "instagram_comments": 0.0,
+    "shares_all": 0.0
+   },
+   "vote": "A 0 - B 0 (tie, tie_break A = SAVE HALE)",
+   "takeaway": "First door-swinging (figure-in-motion) opener did not beat ns04-b: TikTok 3 s hold 32% (ns04-b 36%), 5 s 19% (26%), 8 s 13% (19%), avg 4.7 s (5.8), and only 244 views at 24 h (every earlier TikTok got 720-810), so TikTok did not even give it the usual test batch. IG skip 54% (48%), 103 views. Zero votes anywhere. Episode 5 of a serial with a dark, distant opener reads as 'mid-story' to cold viewers."
   }
  }
 }

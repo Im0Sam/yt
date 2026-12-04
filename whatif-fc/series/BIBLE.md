@@ -63,6 +63,12 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
   face hanging upside-down), `office_window(dawn=)` (first light turning the blinds blue), `doorway(inside='room9dark')`.
   `horror.HALE_KEYS = False` draws Hale without the key ring on his belt (after ns05-b he dropped it outside Room 9).
   `vote_card(..., footer='... YOU DECIDE THE ENDING')` for the finale.
+- ns07 (the endings) props/places (`engine/horror.py`): `exit_door` (the hallway's fire exit with push bar and red EXIT
+  sign, swinging out onto the lot at sunrise), `motel_front(dawn=)` / `dawn_lot` (the Wren at sunrise, neon fading, Hale
+  close with a long morning shadow), `under_bed` (POV under Room 9's bed: bathroom door on black, curtained window,
+  the Visitor's legs at the bedside, `dawn=` a bar of sunrise across the carpet), `end_card` (THE END + red "FOLLOW FOR
+  THE NEXT STORY" banner, no vote), `gas_station` (arc03 tease: FERNHILL GAS, canopy, two red pumps, kiosk, a car rolling
+  in with its headlights off). Hale running away from camera: `characters.hale(view='back')`.
 - New characters get a one-line visual description here.
 
 ## Episode formula (horror + vote)
@@ -175,6 +181,15 @@ of TikTok viewers reached 25 s. These override earlier rules where they differ:
     avg 5.8 s, 39 likes (best yet), the lane's first TikTok share and follow; IG skip 48% (62%). Votes still tiny (1, TikTok).
     So 20 s is not what sank ns03-b; keep 20 s. ns05-b (posted 2026-12-03) is the first door-swinging opener: compare its
     3 s hold and YouTube views with ns04-b before changing anything else. Trial Reels still refused (2026-12-03).
+
+26. **Data 2026-12-04 (ns05-b, 20 s, door swinging open on the Visitor at 0.3 s, ~24 h):** the figure-in-motion opener did
+    not beat the face + shove opener. TikTok only 244 views at 24 h (every earlier TikTok got 720-810: it did not even get
+    the usual first test batch), 3 s hold 32% (ns04-b 36%), 5 s 19% (26%), 8 s 13% (19%), avg 4.7 s; IG 103 views, skip
+    54% (48%). **Zero votes on all three platforms** (first time); the finale went to the tie-break. YouTube views for
+    ns05-b weren't readable yet (Buffer metrics stale, Windsor lag). Five episodes deep, each post reads as "part 5" to cold
+    viewers and votes have shrunk 6 -> 1 -> 2 -> 1 -> 0. For arc03: make every episode a complete mini-story (rule, scare,
+    twist) that a cold viewer can follow, keep the vote as a bonus, and make frame 1 the scariest *and* clearest image
+    (big, lit, centred, moving toward camera). Trial Reels still refused (2026-12-04).
 
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,

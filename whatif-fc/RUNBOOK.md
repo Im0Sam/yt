@@ -64,6 +64,9 @@ Account and channel ids are in `series/log.json` → `accounts`. Two connectors 
      `thumb_offset` = the scare-face time in ms and `trial_params {"graduation_strategy": "SS_PERFORMANCE"}` (Trial Reel,
      Samir 2026-11-30, BIBLE rule 20; if that call returns an error about the trial and no media id, post again without
      `trial_params` and say so in the report; never post twice when a media id came back). Then `create_comment` with `media_id` and `message` = publish.pinned_comment. Record `trial: true/false`.
+   - **Ending episodes** (`ending: true`, no `choice`): TikTok/IG captions start "THE ENDING you chose 👇 Night Shift Rules,
+     Episode n." + genre phrase + the hook + "Would you take the job? Comment YES or NO" + the share line + guardrail line +
+     hashtags. YouTube title = publish.title + " #Shorts". There is no vote to count on the next run.
    - If Buffer fails for a platform, mark it `PENDING` (or, for TikTok only, send Samir the file with SendUserFile and a
      ready-to-paste caption, recording `tiktok: "MANUAL"`). Do not fall back to Windsor `upload_video` for YouTube: it was
      rate-limited 11 times in a row in Nov 2026.

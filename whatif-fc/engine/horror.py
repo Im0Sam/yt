@@ -726,9 +726,12 @@ def car(c, x, y, sc, t, head=1.0, light=0.5, shadow=1.0):
                       (x + (hx + 420) * sc, y + 700 * sc), (x + (hx - 420) * sc, y + 700 * sc)], p)
 
 
-def motel_front(c, t, cam_y=0.0, vacancy=1.0, light=1.0):
-    """Night exterior: dark sky, the long low motel with lit doors, the red WREN MOTEL neon and a green VACANCY sign."""
-    sky(c, '#020308', '#0b1220', 0, 1100)
+def motel_front(c, t, cam_y=0.0, vacancy=1.0, light=1.0, dawn=0.0):
+    """Night exterior: dark sky, the long low motel with lit doors, the red WREN MOTEL neon and a green VACANCY sign.
+    dawn 0..1 (ns07): the sky goes deep blue with a pale peach horizon behind the building."""
+    sky(c, mix('#020308', '#24365e', dawn), mix('#0b1220', '#e8b48a', dawn), 0, 1100)
+    if dawn > 0:
+        glow(c, 200, 700, 900, '#ffd2a0', 0.35 * dawn)
     c.save(); c.translate(0, cam_y)
     # building
     c.drawRect(skia.Rect(-400, 700, W + 400, 1120), paint(mix('#000000', '#2a2a22', light)))
@@ -747,7 +750,7 @@ def motel_front(c, t, cam_y=0.0, vacancy=1.0, light=1.0):
     neon_text(c, 'VACANCY', 750, 560, 80, '#3cff6a', on=vacancy)
     c.restore()
     # asphalt
-    g = skia.Paint(); g.setShader(lin_shader(0, 1120 + cam_y, 0, H, ['#0c0c0e', '#17171a']))
+    g = skia.Paint(); g.setShader(lin_shader(0, 1120 + cam_y, 0, H, [mix('#0c0c0e', '#3a3e4c', dawn), mix('#17171a', '#4a4c58', dawn)]))
     c.drawRect(skia.Rect(-400, 1120 + cam_y, W + 400, H + 400), g)
     for k in range(6):
         x0 = -300 + k * 300
@@ -1478,3 +1481,166 @@ def under_desk(c, t, door=0.0, legs_x=None, step=0.0, light=0.55, dawn=0.0, face
     c.drawLine(110, 300, 110, H + 400, paint('#2a1e14', 1, stroke=8))
     c.drawLine(970, 300, 970, H + 400, paint('#2a1e14', 1, stroke=8))
     darkness(c, 600, 900, 1000, dark=0.45, tint=0.0)
+
+
+# ================================================================ added for ns07 (the endings: the fire exit at dawn,
+# the motel lot at sunrise, hiding under Room 9's bed, the end card, and the arc03 tease: Fernhill Gas)
+def exit_door(c, t, open_=0.0, light=0.5, dawn=1.0, bar=0.0):
+    """The hallway's fire exit seen head-on from inside: grey metal door with a push bar, red EXIT sign above.
+    open_ 0..1 swings it outward onto the parking lot at dawn (pale blue sky, peach horizon); bar 0..1 = bar pushed in."""
+    c.drawRect(FULL, paint(mix('#000000', WALL, light)))
+    for k in range(14):
+        c.drawLine(k * 90 + 20, -400, k * 90 + 20, 1560, paint('#000000', 0.12, stroke=12))
+    c.drawRect(skia.Rect(-400, 1560, W + 400, H + 400), paint(mix('#000000', CARPET, light)))
+    x0, x1, y0, y1 = 230, 850, 380, 1560
+    # outside (seen through the opening)
+    g = skia.Paint(); g.setShader(lin_shader(0, y0, 0, y1, [mix('#05070b', '#5a78b0', dawn), mix('#05070b', '#f2c8a0', dawn)]))
+    c.drawRect(skia.Rect(x0, y0, x1, y1), g)
+    c.drawRect(skia.Rect(x0, 1260, x1, y1), paint(mix('#08080a', '#5a5c66', dawn)))     # asphalt
+    c.drawRect(skia.Rect(x0 + 60, 1150, x0 + 330, 1265), paint(mix('#000000', '#2b3036', 0.4 + 0.3 * dawn)))  # Hale's car
+    glow(c, 540, 1240, 520, '#ffe0b8', 0.55 * dawn * open_)
+    # light pouring in across the carpet
+    sp = skia.Path(); sp.moveTo(x0, y1); sp.lineTo(x1, y1); sp.lineTo(x1 + 500, H + 300); sp.lineTo(x0 - 500, H + 300); sp.close()
+    c.drawPath(sp, paint('#ffe6c8', 0.38 * open_ * dawn, blur=18))
+    # frame + sign
+    c.drawRect(skia.Rect(x0 - 40, y0 - 40, x1 + 40, y0), paint('#2a2a28'))
+    c.drawRect(skia.Rect(x0 - 40, y0, x0, y1), paint('#2a2a28')); c.drawRect(skia.Rect(x1, y0, x1 + 40, y1), paint('#2a2a28'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(400, 200, 680, 320), 10, 10), paint('#1a0404'))
+    neon_text(c, 'EXIT', 540, 296, 110, '#ff2020', on=0.9 + 0.1 * flicker(t, 4))
+    # the door leaf swinging outward (hinge right): shrinks toward the right jamb
+    ex = lerp(x0, x1 - 60, ease_out(open_))
+    if open_ < 0.995:
+        leaf = [(ex, y0 + 30 * open_), (x1, y0), (x1, y1), (ex, y1 - 30 * open_)]
+        _poly(c, leaf, paint(mix('#000000', '#6a6e70', light * (1 - 0.5 * open_))))
+        _poly(c, leaf, paint('#000000', 0.5, stroke=6))
+        by = 1020
+        bw = (x1 - ex) * 0.8
+        bx = ex + (x1 - ex) * 0.1
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(bx, by - 26 + 12 * bar, bx + bw, by + 26 + 12 * bar), 12, 12),
+                    paint(mix('#000000', '#b8bcbe', light * 1.5)))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(bx, by - 26 + 12 * bar, bx + bw, by + 26 + 12 * bar), 12, 12), paint('#000000', 0.4, stroke=4))
+
+
+def dawn_lot(c, t, dawn=1.0, vacancy=0.0, hale_a=1.0, hale_x=330, hale_h=760, hale_view='front', walk=0.0):
+    """The Wren's lot at sunrise: the motel behind (neon fading out), and Mr. Hale close in the foreground on the
+    asphalt with a long morning shadow stretching toward you (the real one has a shadow)."""
+    motel_front(c, t, cam_y=60, vacancy=vacancy, light=0.6 + 0.3 * dawn, dawn=dawn)
+    from characters import hale as _hale
+    gy = 1560 + 20 * math.sin(walk * math.pi * 2)
+    if hale_a > 0:
+        silhouette(c, lambda cc: (cc.save(), cc.translate(hale_x, gy), cc.scale(1.0, -0.55), cc.rotate(-24),
+                                  _hale(cc, 0, 0, hale_h, t, view='front', light=1.0, rim_a=0.0, key=False), cc.restore()),
+                   0.7 * dawn * hale_a, 6)
+        _hale(c, hale_x, gy, hale_h, t, view=hale_view, light=0.55 + 0.4 * dawn, rim='#ffd2a0', rim_a=0.7, key=False)
+    q = skia.Paint(); q.setShader(lin_shader(0, 0, 0, H, [('#ffcf9a', 0.10 * dawn), ('#000000', 0.0)]))
+    c.drawRect(FULL, q)
+
+
+def under_bed(c, t, legs_x=None, step=0.0, light=0.5, dawn=0.0, bath=0.8, inner=None, legs_light=0.55):
+    """Lying under Room 9's bed, looking out across the floor: the box spring a hand's width above you, the bedspread's
+    fringe hanging at the edge; across the room the bathroom door stands open on black and the curtained window.
+    legs_x: the Visitor's long legs standing at the bedside (no shadow). dawn 0..1: a bar of sunrise slides in under the
+    curtain and across the carpet toward you."""
+    c.drawRect(FULL, paint(mix('#050403', '#1a2230', dawn * 0.5)))
+    floor_y = 900
+    g = skia.Paint(); g.setShader(lin_shader(0, floor_y, 0, H, [mix('#000000', '#3a1e16', light * 0.6), mix('#000000', '#4a2a1e', light)]))
+    c.drawRect(skia.Rect(-400, floor_y, W + 400, H + 400), g)
+    c.drawRect(skia.Rect(-400, 420, W + 400, floor_y), paint(mix('#000000', WALL, light * 0.55)))
+    # bathroom door (left, open on black) and curtained window (right) across the room
+    c.drawRect(skia.Rect(140, 460, 420, floor_y), paint(mix('#000000', '#cfc5a2', light * 0.7)))
+    c.drawRect(skia.Rect(170, 480, 170 + 230 * bath, floor_y), paint('#010101'))
+    c.drawRect(skia.Rect(620, 440, 1010, floor_y - 60), paint(mix('#000000', '#4a2a2a', light * 0.8)))
+    for k in range(7):
+        c.drawLine(640 + k * 55, 440, 640 + k * 55, floor_y - 60, paint('#000000', 0.25, stroke=8))
+    if dawn > 0:
+        c.drawRect(skia.Rect(780, 440, 800 + 30 * dawn, floor_y - 60), paint('#ffe0b0', 0.8 * dawn))       # gap in curtains
+        glow(c, 800, 600, 260, '#ffd8a8', 0.5 * dawn)
+        sb = skia.Path(); sb.moveTo(760, floor_y); sb.lineTo(840, floor_y)
+        sb.lineTo(lerp(840, 700, dawn), lerp(floor_y, H + 200, dawn)); sb.lineTo(lerp(760, 300, dawn), lerp(floor_y, H + 200, dawn)); sb.close()
+        c.drawPath(sb, paint('#ffd8a8', 0.45 * dawn, blur=14))
+    if legs_x is not None:
+        _legs(c, legs_x, 120, 1320, 1, t, step, light=legs_light, face=-1)
+    if inner:
+        inner(c)
+    # bed underside (top, close), fringe of the bedspread, the bed's legs, the floor right under your chin
+    c.drawRect(skia.Rect(-400, -400, W + 400, 330), paint('#0a0806'))
+    for k in range(9):
+        c.drawLine(-100 + k * 150, 0, -60 + k * 150, 330, paint('#1c140e', 1, stroke=18))
+    r = rng_for(7)
+    for k in range(70):
+        x = -20 + k * 16
+        c.drawLine(x, 300, x + r.uniform(-6, 6), 360 + r.uniform(0, 40), paint('#3a2a20', 0.9, stroke=6))
+    c.drawRect(skia.Rect(60, 330, 110, 1000), paint('#0d0a07')); c.drawRect(skia.Rect(970, 330, 1020, 1000), paint('#0d0a07'))
+    darkness(c, 600, 900, 1000, dark=0.4 * (1 - 0.5 * dawn), tint=0.0)
+
+
+def end_card(c, t, lt, title='THE END', sub='YOU SURVIVED THE NIGHT.', follow='FOLLOW FOR THE NEXT STORY'):
+    """Ending overlay (no vote): 'NIGHT SHIFT RULES' small, a big title, a sub line, then the red follow banner.
+    Kept above the bottom 20% (UI zone). Draw over a dimmed background."""
+    c.drawRect(FULL, paint('#000000', 0.45 * ease(seg(lt, 0.0, 0.3))))
+    a0 = ease(seg(lt, 0.0, 0.3)); a1 = ease_out(seg(lt, 0.15, 0.45)); a2 = ease(seg(lt, 0.5, 0.9))
+    f0 = skia.Font(FONT, 70)
+    s0 = 'NIGHT SHIFT RULES'
+    c.drawString(s0, 540 - f0.measureText(s0) / 2, 470, f0, paint('#ffffff', 0.85 * a0))
+    f1 = skia.Font(FONT, 230)
+    c.save(); c.translate(540, 680); sc = 0.9 + 0.1 * a1; c.scale(sc, sc)
+    c.drawString(title, -f1.measureText(title) / 2 + 6, 6, f1, paint('#000000', 0.6 * a1, blur=8))
+    c.drawString(title, -f1.measureText(title) / 2, 0, f1, paint(RED, a1))
+    c.restore()
+    if sub:
+        f2 = skia.Font(FONT, 84)
+        c.drawString(sub, 540 - f2.measureText(sub) / 2, 810, f2, paint('#ffffff', a2))
+    if follow:
+        af = ease_out(seg(lt, 0.9, 1.2))
+        pulse = 1 + 0.05 * math.sin(t * 8) * (lt > 1.3)
+        f3 = skia.Font(FONT, 88)
+        w = f3.measureText(follow)
+        c.save(); c.translate(540, 1010); c.scale(pulse * (0.8 + 0.2 * af), pulse * (0.8 + 0.2 * af))
+        rr = skia.RRect.MakeRectXY(skia.Rect(-w / 2 - 34, -80, w / 2 + 34, 36), 18, 18)
+        c.drawRRect(rr, paint('#000000', 0.6 * af, blur=14))
+        c.drawRRect(rr, paint('#c41212', 0.95 * af))
+        c.drawRRect(rr, paint('#ffffff', 0.9 * af, stroke=5))
+        c.drawString(follow, -w / 2, 10, f3, paint('#ffffff', af))
+        c.restore()
+
+
+def gas_station(c, t, car=0.0, flick=1.0, light=0.8):
+    """Arc03 tease: FERNHILL GAS, a lonely 24-hour gas station on an empty highway at night. Flat white canopy light over
+    two pumps, a small lit kiosk, a tall price sign; car 0..1 = a dark car rolling in with its headlights OFF."""
+    sky(c, '#010205', '#070b14', 0, 1150)
+    r = rng_for(41)
+    for k in range(40):
+        c.drawCircle(r.random() * W, r.random() * 700, 1.5 + r.random() * 1.5, paint('#ffffff', 0.25 + 0.3 * r.random()))
+    c.drawRect(skia.Rect(-400, 1150, W + 400, H + 400), paint('#101012'))
+    on = flick
+    # kiosk
+    c.drawRect(skia.Rect(620, 820, 1010, 1160), paint(mix('#000000', '#3a3a34', light)))
+    c.drawRect(skia.Rect(650, 880, 980, 1060), paint(mix('#20262a', '#e8f5d0', 0.75 * on)))
+    glow(c, 815, 970, 360, '#e8f5d0', 0.35 * on)
+    # price sign
+    c.drawRect(skia.Rect(170, 380, 190, 1150), paint('#151515'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(40, 250, 330, 560), 14, 14), paint('#0e1a12'))
+    neon_text(c, 'FERNHILL', 185, 330, 64, '#3cff6a', on=0.85 * on + 0.1)
+    neon_text(c, 'GAS', 185, 410, 70, '#3cff6a', on=0.85 * on + 0.1)
+    neon_text(c, 'OPEN 24H', 185, 520, 56, '#ff3030', on=0.9 * flicker(t, 11, dead=0.2))
+    # canopy
+    _poly(c, [(-100, 640), (1180, 640), (1180, 720), (-100, 720)], paint(mix('#000000', '#d8d8d0', 0.5 * light)))
+    c.drawRect(skia.Rect(-100, 712, 1180, 728), paint('#ffffff', 0.9 * on))
+    glow(c, 540, 760, 700, '#f4fbff', 0.5 * on)
+    p = skia.Paint(AntiAlias=True); p.setShader(rad_shader(540, 1240, 800, [('#f4fbff', 0.30 * on), ('#f4fbff', 0.0)]))
+    c.drawRect(skia.Rect(-400, 1150, W + 400, H + 400), p)
+    for px in (300, 560):   # pumps + canopy posts
+        c.drawRect(skia.Rect(px - 14, 720, px + 14, 1200), paint(mix('#000000', '#8a8a84', light)))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(px + 40, 1010, px + 150, 1240), 10, 10), paint(mix('#000000', '#b02020', light)))
+        c.drawRect(skia.Rect(px + 55, 1040, px + 135, 1090), paint('#0b1410'))
+        c.drawRect(skia.Rect(px + 30, 1240, px + 160, 1260), paint('#000000', 0.6))
+    # the car rolling in from the left, lights off
+    if car > 0:
+        cx = lerp(-700, 160, ease_out(car))
+        c.save(); c.translate(cx, 1330); c.scale(-0.75, 0.75)
+        _poly(c, [(-260, -40), (260, -40), (260, -190), (-260, -190)], paint('#08090b'))
+        _poly(c, [(-170, -190), (170, -190), (130, -300), (-130, -300)], paint('#060708'))
+        for wx in (-170, 170):
+            c.drawOval(skia.Rect(wx - 50, -60, wx + 50, 10), paint('#000000'))
+        c.drawRect(skia.Rect(-260, -192, 260, -186), paint('#f4fbff', 0.35))   # canopy light on its roof edge
+        c.restore()

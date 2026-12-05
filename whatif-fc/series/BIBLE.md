@@ -71,6 +71,26 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
   in with its headlights off). Hale running away from camera: `characters.hale(view='back')`.
 - New characters get a one-line visual description here.
 
+## Arc03: Fernhill Gas (from 2026-12-05; arc02 at the Wren Motel is done)
+- **Fernhill Gas:** a fictional 24-hour gas station alone on an empty two-lane highway at night: a flat white-lit
+  canopy with a red fascia stripe over two pump islands with big number boards **1** (left) and **2** (right), red pumps,
+  a small glass kiosk with the register, a green-on-black price sign "FERNHILL GAS / OPEN 24H" (`horror.gas_station`).
+- **You (POV):** the new graveyard-shift clerk, alone in the kiosk. Navy sleeve (`reach_hand(kind='you')`).
+- **Mae:** the owner, who wrote the rules and signs "- MAE". Not shown yet; when she is: a sturdy woman in her 60s,
+  short white hair, red quilted vest over a plaid shirt, reading glasses on a chain. She arrives at 6 a.m.
+- **The car:** a boxy dark sedan (`horror.car(head=0)`, headlights always OFF), driven by a too-tall thin silhouette with
+  two pinpoint eye glints (`horror.car_driver`); when its dome light clicks on, the seat is empty.
+- **The Visitor** followed you from the Wren ("See you tonight."): same face (`scare_face`), same long grey hands.
+- **Mae's rules** (`horror.FERN_RULES`): 1. If a car pulls in with its headlights off, don't serve it. 2. Never turn off
+  the canopy lights. 3. Don't look in the back seat. Signed "- MAE". **P.S. The last clerk served it.**
+- fg01 shots (`engine/horror.py`): `forecourt` + `kiosk_frame` (looking out of the kiosk window: canopy, pumps 1/2,
+  counter and register in the foreground), `note_focus(rows, hl_rows)` (any rules note on a counter), `pump_console`
+  (intercom grille with a red TALK light, PUMP 1 READY / PUMP 2 LOCKED buttons; `buttons=False` for the intercom only),
+  `fuel_gauge` (the car's dashboard, needle on F), `face_on_glass` (scare: face + long hands flat on the kiosk glass).
+  Sounds: `screech` (tyres), `buzzer` (intercom), `click` (dome light / switch).
+- Badge for arc03: "NEW STORY · EP n" on ep 1, then "EP n · YOU VOTED: X". TikTok/IG genre phrase: "Scary gas station
+  story." YouTube titles: rule first, then "| Night Shift Rules: Fernhill Gas Ep n".
+
 ## Episode formula (horror + vote)
 1. **0–0.5 s:** a moving, loud first frame: an impact, a knock, a light bursting, a glitch, with `sting` or `knock`.
 2. **Hook text = the rule** ("RULE 2:" / "DON'T LOOK.") and the first VO line says the same rule.
@@ -190,6 +210,16 @@ of TikTok viewers reached 25 s. These override earlier rules where they differ:
     viewers and votes have shrunk 6 -> 1 -> 2 -> 1 -> 0. For arc03: make every episode a complete mini-story (rule, scare,
     twist) that a cold viewer can follow, keep the vote as a bonus, and make frame 1 the scariest *and* clearest image
     (big, lit, centred, moving toward camera). Trial Reels still refused (2026-12-04).
+
+27. **Data 2026-12-05 (ns06-a finale, ~24 h; ns07-a ending posted today):** the serial kept sinking on TikTok and IG:
+    ns06-a TikTok 263 views (second post in a row stuck at ~250, no 700-view test batch), 3 s hold 26% (lowest ever),
+    5 s 16%, avg 4.0 s; IG 67 views, skip 60%. YouTube gave the only votes (2, both A, "a" and "pick a"); ns05-b reached
+    629 YouTube views at ~26 h. **Arc02 ends; arc03 (Fernhill Gas) is built as standalone mini-stories:** every
+    episode's hook is its own rule, no recap, a fresh place a cold viewer gets in 1 s. First test: fg01 (posting
+    2026-12-06), frame 1 = a car rushing at the camera and stopping at the glass (big, lit, centred, moving toward camera,
+    a figure inside). Compare its TikTok views (does it get the 700 batch back?), 3 s hold and YouTube views with ns04-b
+    (36%, 896) and ns06-a (26%). votes.py now also reads "pick a", "I pick B", "choose A", "go B", "team A".
+    Trial Reels still refused (2026-12-05).
 
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,

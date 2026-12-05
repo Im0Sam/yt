@@ -4,7 +4,8 @@ Each scheduled run **posts one episode** to YouTube Shorts and TikTok through **
 **Windsor.ai** (one video per platform), then **builds what tomorrow needs** so it is `ready` in advance. A failed render
 therefore never causes a missed post.
 
-Since 2026-11-28 the channel runs **Night Shift Rules**, an animated horror series where **viewers vote A or B in the
+Since 2026-11-28 the channel runs **Night Shift Rules** (arc02 Wren Motel done 2026-12-05; arc03 **Fernhill Gas**, slugs
+`fg01-...`, `fg02-a-...`, is active), an animated horror series where **viewers vote A or B in the
 comments and the most votes decides the next episode** (Samir's request). Read `series/BIBLE.md` and `series/log.json`
 first. Work from `whatif-fc/`.
 
@@ -56,7 +57,7 @@ Account and channel ids are in `series/log.json` → `accounts`. Two connectors 
      `assets [{video:{url}}]`, `metadata.youtube {type "short", title: publish.title + " #Shorts" (100 characters or fewer),
      categoryId "1", madeForKids false, privacy "public", isAiGenerated false}`.
    - **TikTok (Buffer)**: channel `accounts.buffer.channels.tiktok`, `text` = a TikTok caption starting "A or B? 👇 Most votes
-     decides Episode n+1." + a plain genre phrase ("Scary motel story.", BIBLE rule 21) + the hook + "A = ..., B = ..." + "Send this to the friend who would open it 👀" +
+     decides Episode n+1." + a plain genre phrase (publish.genre, e.g. "Scary gas station story.", BIBLE rule 21) + the hook + "A = ..., B = ..." + "Send this to the friend who would open it 👀" +
      "Fictional story, original characters." + hashtags (BIBLE rule 13), 2200 characters or fewer),
      `assets [{video:{url, metadata:{thumbnailOffset: <scare-face ms>}}}]`, `metadata.tiktok {title: publish.title}`.
    - **Instagram (Windsor)**: `connector "instagram"`, `action "create_video_post"`, with params `video_url`, `caption`

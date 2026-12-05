@@ -1,5 +1,5 @@
 {
- "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-04 run: ns05-b vote 0-0 (tie-break A), posted ns06-a-saved-hale (the finale), skipped ns06-b-waited, built both endings ns07-a-ran-with-hale / ns07-b-hid-till-dawn (no vote, ~20 s, tease arc03 Fernhill Gas). The 2026-12-05 run counts the ns06-a votes (A run with Hale / B hide till dawn), posts the matching ending, then marks arc02 done, writes arc03 (Fernhill Gas) and builds its first episode.",
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-05 run: ns06-a vote A 2-0 (all YouTube), posted the ending ns07-a-ran-with-hale, skipped ns07-b, marked arc02 done, wrote arc03 (Fernhill Gas, standalone episodes) and built fg01-no-headlights. The 2026-12-06 run posts fg01 (no vote to count: ns07 had none) and builds both fg02 branches (fg02-a-..., fg02-b-...); the 2026-12-07 run counts the fg01 votes.",
  "arcs": [
   {
    "id": "arc01-el-viejo",
@@ -46,7 +46,7 @@
   {
    "id": "arc02-night-shift-rules",
    "title": "Night Shift Rules",
-   "status": "active",
+   "status": "done",
    "started": "2026-11-28",
    "premise": "You (POV) take the night shift at the Wren Motel. The manager, Mr. Hale, left a list of rules. Something that wears Hale's shape (the Visitor) tests every rule. Each episode ends on an A/B choice; the most comment votes decides the next episode.",
    "rules_note": [
@@ -63,7 +63,8 @@
     "ep3 (ns03-b, viewers voted B 1-0): you slammed the phone down; Room 9's lamp went out. 3:33 headlights in the lot; CAM 01: Mr. Hale by his old grey sedan, keys on his belt, but he casts no shadow under the lot lamp (the car does). Hale's voice at the office door: 'It's me. I've got my key.' The deadbolt turned by itself while Hale was still by his car on CAM 01. The door banged open against the chain: its face in the gap ('Let me in'). Vote: A run to Hale / B hold the door.",
     "ep4 (ns04-b, viewers voted B 2-0): you held the door; long grey fingers curled round its edge; you slammed it and locked it. 4:00 a.m. silence. CAM 04: Mr. Hale walked down the hall to the office, and he threw a shadow. 'It's me. The real me.' Under the door: two feet, two shadows. Its face at the office's back window behind you: 'Don't open it.' Vote: A open the door / B keep it shut.",
     "ep5 (ns05-b, viewers voted B 1-0): you kept the door shut; under it Hale's feet walked away. CAM 04: Hale walked straight to Room 9, its door ajar and lit: 'I know you're in there.' Something crossed the light. Every hall light died. When they came back Hale was gone; only his key ring lay on the carpet outside Room 9, and Room 9's light went out. Its face: 'Come and get him.' 5:00 a.m. Vote: A save Hale / B wait for dawn.",
-    "ep6 (ns06-a, the finale; ns05-b vote was a 0-0 tie, tie-break A = save Hale): Room 9's door swung open on the dark room; you had picked Hale's key ring off the carpet and key 9 opened Room 9 (its light was off, so rule 2 let you look). Inside by flashlight Mr. Hale stood frightened, throwing a hard shadow on the wall (the real one): 'It wanted you to come.' The door swung shut and locked behind you. The clock radio said 5:58. The bathroom door stood ajar on black; something breathed in there. Its face came out of the dark: 'Stay with us.' Vote (decides the ending): A run with Hale / B hide till dawn."
+    "ep6 (ns06-a, the finale; ns05-b vote was a 0-0 tie, tie-break A = save Hale): Room 9's door swung open on the dark room; you had picked Hale's key ring off the carpet and key 9 opened Room 9 (its light was off, so rule 2 let you look). Inside by flashlight Mr. Hale stood frightened, throwing a hard shadow on the wall (the real one): 'It wanted you to come.' The door swung shut and locked behind you. The clock radio said 5:58. The bathroom door stood ajar on black; something breathed in there. Its face came out of the dark: 'Stay with us.' Vote (decides the ending): A run with Hale / B hide till dawn.",
+    "ep7 (ns07-a, THE ENDING; ns06-a vote A 2-0 = run with Hale): you ran down the hall behind Hale toward the EXIT sign as a ceiling light burst; looking back, the tall thing in Hale's cardigan walked after you and the lamps died behind it ('Stay with us.'). The hall clock: 5:59. You hit the fire exit's push bar and the door swung out onto sunrise. 6 a.m.: Hale, breathless, with a long morning shadow: 'It can't follow us out here.' Its face lunged out of the dark doorway and stopped dead at the line of daylight: 'See you tonight.' Hale: 'Same time tonight?' THE END. Tease: FERNHILL GAS, a car rolling in with its headlights off."
    ],
    "outline": [
     {
@@ -141,14 +142,40 @@
     },
     {
      "ep": "ns07",
-     "beat": "Ending (no vote): the winning ns06-a option plays out at 6:00 a.m. Built 2026-12-04 as ns07-a-ran-with-hale / ns07-b-hid-till-dawn; the ns06-a vote picks one on 2026-12-05. Both tease arc03 (Fernhill Gas). After it is posted: mark arc02 done, write arc03 and build its first episode."
+     "beat": "Ending (no vote): the winning ns06-a option plays out at 6:00 a.m. Built 2026-12-04 as ns07-a-ran-with-hale / ns07-b-hid-till-dawn; the ns06-a vote picks one on 2026-12-05. Both tease arc03 (Fernhill Gas). After it is posted: mark arc02 done, write arc03 and build its first episode.",
+     "slug": "ns07-a-ran-with-hale"
     }
    ],
    "arc03_tease": {
     "place": "Fernhill Gas: a lonely 24-hour gas station on an empty highway (original, fictional). Flat white canopy light, two red pumps, a small lit kiosk, a green FERNHILL GAS / red OPEN 24H pole sign (horror.gas_station).",
     "rule_1_teased": "A car pulls in with its headlights OFF (the tease shot). Suggested Rule 1: If a car pulls in with its headlights off, don't go out to the pumps.",
     "note": "The ns07 endings promise 'new shift, new rules' at this place; arc03 should start here. The Visitor may return (it said 'See you tonight')."
-   }
+   },
+   "ended": "2026-12-05"
+  },
+  {
+   "id": "arc03-fernhill-gas",
+   "title": "Night Shift Rules: Fernhill Gas",
+   "status": "active",
+   "started": "2026-12-05",
+   "premise": "You (POV) work the graveyard shift alone at Fernhill Gas, a 24-hour gas station on an empty highway. The owner, Mae, taped a list of rules to the register. The Visitor followed the night shift here ('See you tonight.'): now it comes in a dark car with its headlights off. Each episode is a complete mini-story a cold viewer can follow (one rule, one scare, one twist) and ends on an A/B vote that decides the next one.",
+   "rules_note": [
+    "FERNHILL GAS - NIGHT RULES",
+    "1. If a car pulls in with its headlights off, don't serve it.",
+    "2. Never turn off the canopy lights.",
+    "3. Don't look in the back seat.",
+    "- MAE",
+    "P.S. The last clerk served it."
+   ],
+   "plan": "Loose 5-6 episode arc; votes bend it. Every episode stands alone: its own rule as the hook (understandable with no earlier episode), one scare, a clue, a vote. Ideas: the car at pump 2 (rule 1), the canopy lights (rule 2), the back seat (rule 3), the last clerk (P.S.: his name tag, his jacket still on the hook, his voice on the intercom), the restroom key on a big wooden paddle and the restroom round the back, the walk-in cooler, the CCTV of the forecourt, the phone booth by the road, a trucker who stops at 4 a.m. (real or not?), Mae arriving at 6 a.m. Finale vote decides the ending.",
+   "outline": [
+    {
+     "ep": "fg01",
+     "slug": "fg01-no-headlights",
+     "beat": "Rule 1. A dark car with its headlights off slams to a stop at the kiosk glass, a too-tall silhouette at the wheel. The intercom: 'Pump two, please.' You don't unlock it. At pump 2 its interior light clicks on: nobody's driving. The fuel gauge reads FULL (clue: it doesn't want gas). Its face slams onto the kiosk glass: 'Pump two. Or I come in.' Vote: A unlock pump 2 / B kill the lights (each breaks a rule)."
+    }
+   ],
+   "canon": []
   }
  ],
  "episodes": [
@@ -1122,6 +1149,46 @@
    "ending": true,
    "video": "whatif-fc/videos/ns07-b-hid-till-dawn.mp4",
    "note": "THE ENDING for option B (HIDE TILL DAWN), ~20 s, no vote. Frame 1: Room 9's bathroom door bangs open on the Visitor standing in the black; hook 'SURVIVE TILL 6 / HIDE.'. New shots: POV under Room 9's bed (under_bed), its long legs walking out of the bathroom to the bedside, clock radio 5:59, Hale whispering 'Don't breathe.', silence, its face sliding in sideways at floor level (scare 11.5 s, 'Found you.'), a bar of sunrise sliding under the curtain across the carpet (under_bed dawn=), twist: the clock radio flicks from 6:00 back to 3:00 and three knocks, THE END? card, arc03 tease FERNHILL GAS (gas_station), follow card. Cover = 11.9 s."
+  },
+  {
+   "ep": "fg01",
+   "slug": "fg01-no-headlights",
+   "arc": "arc03-fernhill-gas",
+   "status": "ready",
+   "built": "2026-12-05",
+   "duration_s": 20.0,
+   "video": "whatif-fc/videos/fg01-no-headlights.mp4",
+   "choice": {
+    "question": "It wants pump 2. What do you do?",
+    "A": "UNLOCK PUMP 2",
+    "B": "KILL THE LIGHTS",
+    "keywords": {
+     "A": [
+      "UNLOCK PUMP 2",
+      "UNLOCK PUMP TWO",
+      "UNLOCK",
+      "UNLOCK IT",
+      "PUMP 2",
+      "PUMP TWO",
+      "SERVE IT",
+      "SERVE",
+      "GIVE IT GAS"
+     ],
+     "B": [
+      "KILL THE LIGHTS",
+      "LIGHTS OFF",
+      "TURN OFF THE LIGHTS",
+      "KILL LIGHTS",
+      "TURN THE LIGHTS OFF",
+      "LIGHTS",
+      "HIDE",
+      "DARK"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "note": "arc03 opener, growth format v2 (20 s), standalone mini-story (data note 27). Frame 1: the car with its headlights off rushes in and slams to a stop at the kiosk glass at 0.3 s (screech + thump), big and centred, a tall silhouette with pinpoint eyes at the wheel; hook 'NO LIGHTS? / DON'T SERVE IT.', badge 'NEW STORY · EP 1'. New shots (engine/horror.py): forecourt + kiosk_frame (view from the kiosk), car_driver (silhouette / empty seat with the dome light), note_focus with FERN_RULES (Mae's note), pump_console (intercom + PUMP 1/2 buttons), fuel_gauge (clue: FULL), face_on_glass (scare). New sounds: screech, buzzer, click. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, gauge rewatch 18.4-19.5 s, loop at 19.5 s. Cover = 11.9 s.",
+   "vote_count_on_or_after": "2026-12-07"
   }
  ],
  "accounts": {

@@ -1644,3 +1644,178 @@ def gas_station(c, t, car=0.0, flick=1.0, light=0.8):
             c.drawOval(skia.Rect(wx - 50, -60, wx + 50, 10), paint('#000000'))
         c.drawRect(skia.Rect(-260, -192, 260, -186), paint('#f4fbff', 0.35))   # canopy light on its roof edge
         c.restore()
+
+
+# ================================================================ arc03: FERNHILL GAS (fg01+)
+FERN_RULES = [("FERNHILL GAS - NIGHT RULES", 52, '#141414'),
+              ("", 8, '#000000'),
+              ("1. IF A CAR PULLS IN WITH ITS", 44, '#1b1b1b'), ("    HEADLIGHTS OFF, DON'T SERVE IT.", 44, '#1b1b1b'),
+              ("2. NEVER TURN OFF THE", 44, '#1b1b1b'), ("    CANOPY LIGHTS.", 44, '#1b1b1b'),
+              ("3. DON'T LOOK IN THE BACK SEAT.", 44, '#1b1b1b'),
+              ("", 20, '#000000'),
+              ("- MAE", 52, '#1b1b1b'),
+              ("", 24, '#000000'),
+              ("P.S. THE LAST CLERK SERVED IT.", 42, '#9a1a1a')]
+
+
+def note_focus(c, t, lt, rows, hl_rows, seed=303, cy=900, beam=True, counter='#2a2520'):
+    """A rules note taped to a counter, the given rows (indices into rows) highlighted red, the rest dimmed."""
+    rr = [(txt, sz, ('#b01818' if i in hl_rows else colr)) for i, (txt, sz, colr) in enumerate(rows)]
+    c.save()
+    k = ease_out(seg(lt, 0, 0.5))
+    z = 1.7 - 0.25 * k + 0.03 * lt
+    zoom(c, z, 540, 820)
+    c.drawRect(FULL, paint(counter))
+    r = rng_for(seed)
+    for i in range(40):   # laminate counter speckle
+        c.drawCircle(r.random() * W, r.random() * H, 2 + r.random() * 3, paint('#3a332b', 0.8))
+    note(c, 540, cy, -2.0, 1.12, rr)
+    c.restore()
+    ry = cy - 330 * 1.12 + sum(sz * 1.05 + 6 for _, sz, _ in rows[:hl_rows[0]]) * 1.12
+    ry = 820 + (ry - 820) * z
+    if beam:
+        darkness(c, 540 + 12 * math.sin(t * 2), ry + 40, 520, dark=0.75, warm='#eef6ff', tint=0.05)
+
+
+def forecourt(c, t, flick=1.0, light=0.85, lamps_off=0.0):
+    """Looking out of the kiosk's front window: the white-lit canopy over two pump islands (1 left, 2 right),
+    black night and an empty highway beyond. lamps_off 0..1 kills the canopy light."""
+    on = flick * (1 - lamps_off)
+    sky(c, '#010205', '#060a12', 0, 900)
+    c.drawRect(skia.Rect(-400, 860, W + 400, 900), paint('#0c0c0e'))
+    c.drawLine(-400, 880, W + 400, 880, paint('#d8c060', 0.25, stroke=4))      # far highway centre line
+    g = skia.Paint(); g.setShader(lin_shader(0, 900, 0, H, [mix('#060607', '#3a3c40', on * light), mix('#0a0a0b', '#5a5c60', on * light)]))
+    c.drawRect(skia.Rect(-400, 900, W + 400, H + 400), g)
+    p = skia.Paint(AntiAlias=True); p.setShader(rad_shader(540, 1250, 900, [('#f4fbff', 0.28 * on), ('#f4fbff', 0.0)]))
+    c.drawRect(skia.Rect(-400, 900, W + 400, H + 400), p)
+    # canopy underside (top of frame) with its light strips
+    _poly(c, [(-400, -400), (W + 400, -400), (W + 400, 330), (-400, 330)], paint(mix('#050505', '#c8ccd0', 0.55 * on + 0.05)))
+    for lx in (120, 420, 720, 1000):
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(lx - 90, 250, lx + 90, 300), 10, 10), paint(mix('#202020', '#ffffff', on)))
+        glow(c, lx, 290, 260, '#f4fbff', 0.45 * on)
+    c.drawRect(skia.Rect(-400, 322, W + 400, 346), paint(mix('#000000', '#b01818', 0.6 * light)))    # red fascia stripe
+    for px, num in ((250, '1'), (800, '2')):   # pump islands
+        c.drawRect(skia.Rect(px - 12, 346, px + 12, 1000), paint(mix('#000000', '#8a8a84', light * 0.8)))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(px - 150, 1060, px + 150, 1110), 8, 8), paint(mix('#000000', '#6a6a64', light)))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(px - 70, 820, px + 70, 1070), 12, 12), paint(mix('#000000', '#b02020', light)))
+        c.drawRect(skia.Rect(px - 50, 845, px + 50, 900), paint('#0b1410'))
+        f = skia.Font(FONT, 110)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(px - 55, 640, px + 55, 780), 12, 12), paint(mix('#000000', '#f2f2ea', light * (0.4 + 0.6 * on))))
+        c.drawString(num, px - f.measureText(num) / 2, 755, f, paint('#141414'))
+
+
+def car_driver(c, x, y, sc, t, who=1.0, dome=0.0, eyes=1.0):
+    """Drawn right after horror.car() with the same (x, y, sc): what's behind the windscreen. who 0..1 = the tall thin
+    silhouette at the wheel (head touching the roof, two pinpoint eye glints); dome 0..1 = the interior light on
+    (warm cabin glow, and the seat empty unless who > 0)."""
+    c.save(); c.translate(x, y); c.scale(sc, sc)
+    ws = skia.Path(); ws.moveTo(-150, -200); ws.lineTo(150, -200); ws.lineTo(118, -288); ws.lineTo(-118, -288); ws.close()
+    c.save(); c.clipPath(ws, doAntiAlias=True)
+    if dome > 0:
+        c.drawRect(skia.Rect(-160, -300, 160, -190), paint('#d8a860', 0.75 * dome))
+        glow(c, 0, -285, 160, '#ffe0a0', 0.8 * dome)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-108, -268, -18, -196), 14, 14), paint('#4a3424', dome))   # empty seat back
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-88, -286, -38, -262), 8, 8), paint('#3a281c', dome))      # headrest
+    if who > 0:   # long narrow head bent under the roof, sloping thin shoulders
+        hd = skia.Path(); hd.addOval(skia.Rect(-90, -330, -44, -234))
+        c.drawPath(hd, paint("#020202", who))
+        sh = skia.Path(); sh.moveTo(-104, -190); sh.lineTo(-96, -226); sh.quadTo(-72, -244, -50, -226); sh.lineTo(-30, -190); sh.close()
+        c.drawPath(sh, paint('#020202', who))
+        if eyes > 0:
+            for ex in (-76, -56):
+                c.drawCircle(ex, -272, 3.2, paint('#ffffff', who * eyes))
+                glow(c, ex, -272, 14, '#ffffff', 0.5 * who * eyes)
+    c.restore()
+    c.drawLine(-150, -200, -118, -288, paint('#ffffff', 0.12, stroke=4))   # glare streaks on the glass
+    c.drawLine(40, -200, 80, -288, paint('#ffffff', 0.10, stroke=10))
+    c.restore()
+
+
+def kiosk_frame(c, t, light=0.8, glare=1.0):
+    """The kiosk's window frame and counter in the foreground (bottom: counter top with the register edge and a
+    gum rack), faint reflections on the glass. Draw over forecourt()."""
+    c.drawLine(-100, 200, 400, 1500, paint('#ffffff', 0.04 * glare, stroke=70))
+    c.drawLine(650, 150, 1150, 1400, paint('#ffffff', 0.03 * glare, stroke=40))
+    fr = mix('#000000', '#2a2c30', light)
+    c.drawRect(skia.Rect(-400, -400, 30, H + 400), paint(fr)); c.drawRect(skia.Rect(W - 30, -400, W + 400, H + 400), paint(fr))
+    c.drawRect(skia.Rect(-400, 1480, W + 400, 1530), paint(fr))
+    g = skia.Paint(); g.setShader(lin_shader(0, 1530, 0, H, [mix('#000000', '#6a5a48', light), mix('#000000', '#3a3028', light)]))
+    c.drawRect(skia.Rect(-400, 1530, W + 400, H + 400), g)
+    c.drawRect(skia.Rect(700, 1560, 1100, 1700), paint(mix('#000000', '#c8c0b0', light * 0.8)))     # register
+    c.drawRect(skia.Rect(730, 1580, 900, 1640), paint('#0b1410'))
+    f = skia.Font(FONT, 46); c.drawString('$0.00', 745, 1630, f, paint('#3cff6a', 0.8))
+
+
+def pump_console(c, t, press=0.0, talk=0.0, led2_on=1.0, light=0.75, buttons=True):
+    """Close-up of the kiosk's pump control box: an intercom speaker grille with a red TALK light (talk 0..1 = it's
+    speaking), and two big buttons PUMP 1 (READY, green) / PUMP 2 (LOCKED, red). press 0..1 = your finger nearing
+    PUMP 2's button."""
+    c.drawRect(FULL, paint(mix('#000000', '#3a3028', light)))
+    body = skia.Rect(110, 330, 970, 1480)
+    c.drawRRect(skia.RRect.MakeRectXY(body.makeOffset(14, 22), 40, 40), paint('#000000', 0.6, blur=20))
+    c.drawRRect(skia.RRect.MakeRectXY(body, 40, 40), paint(mix('#000000', '#c9c2b2', light)))
+    c.drawRRect(skia.RRect.MakeRectXY(body, 40, 40), paint('#000000', 0.4, stroke=6))
+    # speaker grille
+    for i in range(-5, 6):
+        for j in range(-5, 6):
+            if i * i + j * j <= 26:
+                c.drawCircle(540 + i * 30, 600 + j * 30, 9, paint('#1a1815'))
+    c.drawCircle(830, 420, 26, paint(mix('#300000', '#ff2020', talk)))
+    if talk > 0.05:
+        glow(c, 830, 420, 110, '#ff3030', 0.7 * talk)
+    f = skia.Font(FONT, 40); c.drawString('TALK', 795, 490, f, paint('#2a2620'))
+    # buttons
+    for bx, lab, st, colr, on in ([] if not buttons else ((330, 'PUMP 1', 'READY', '#3cff6a', 1.0), (750, 'PUMP 2', 'LOCKED', '#ff2b2b', led2_on))):
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(bx - 170, 930, bx + 170, 1290), 26, 26), paint('#000000', 0.35, blur=8))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(bx - 160, 920, bx + 160, 1270), 26, 26), paint(mix('#000000', '#2a2a2a', light * 1.2)))
+        f1 = skia.Font(FONT, 92); c.drawString(lab, bx - f1.measureText(lab) / 2, 1060, f1, paint('#ffffff', 0.9))
+        c.drawRect(skia.Rect(bx - 120, 1110, bx + 120, 1210), paint('#0a0f0c'))
+        f2 = skia.Font(FONT, 78); c.drawString(st, bx - f2.measureText(st) / 2, 1190, f2, paint(colr, 0.35 + 0.65 * on))
+        if on > 0.3:
+            glow(c, bx, 1160, 150, colr, 0.35 * on)
+    if press > 0:
+        reach_hand(c, lerp(900, 760, ease(press)), lerp(700, 1040, ease(press)), 1.0, ang=-12, kind='you', light=0.75, curl=0.6)
+
+
+def fuel_gauge(c, t, needle=1.0, dome=1.0, light=0.7):
+    """Inside the dark car, close on the dashboard: the steering wheel's rim on the left, a big round fuel gauge
+    (E ... F, pump icon) lit orange, its needle at needle (0 = E, 1 = F). The interior light is on (dome)."""
+    c.drawRect(FULL, paint('#050404'))
+    glow(c, 540, 200, 900, '#ffd890', 0.35 * dome)
+    c.drawRect(skia.Rect(-400, 1250, W + 400, H + 400), paint(mix('#000000', '#1c1814', light)))     # dash top
+    cx, cy, R = 600, 880, 330
+    c.drawCircle(cx, cy, R + 40, paint('#0a0a0a'))
+    c.drawCircle(cx, cy, R + 40, paint(mix('#000000', '#6a6a6a', light), 1, stroke=14))
+    c.drawCircle(cx, cy, R, paint('#0d0b08'))
+    glow(c, cx, cy, R, '#ff9a30', 0.18)
+    a0, a1 = math.radians(215), math.radians(325)   # sweep from E (left) to F (right), across the top
+    for k in range(9):
+        a = a0 + (a1 - a0) * k / 8
+        r0 = R * (0.78 if k % 4 == 0 else 0.86)
+        c.drawLine(cx + r0 * math.cos(a), cy + r0 * math.sin(a), cx + R * 0.95 * math.cos(a), cy + R * 0.95 * math.sin(a),
+                   paint('#ffb050', 0.95, stroke=12 if k % 4 == 0 else 6))
+    f = skia.Font(FONT, 120)
+    c.drawString('E', cx - R * 0.72 - 30, cy + 70, f, paint('#ffb050'))
+    c.drawString('F', cx + R * 0.58 - 22, cy + 70, f, paint('#ffb050'))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(cx - 40, cy + 70, cx + 40, cy + 170), 8, 8), paint('#ffb050', 0.8))  # pump icon
+    a = a0 + (a1 - a0) * needle + 0.02 * math.sin(t * 9)
+    c.drawLine(cx, cy, cx + R * 0.9 * math.cos(a), cy + R * 0.9 * math.sin(a), paint('#ff4020', 1, stroke=16))
+    glow(c, cx + R * 0.8 * math.cos(a), cy + R * 0.8 * math.sin(a), 90, '#ff6030', 0.6)
+    c.drawCircle(cx, cy, 40, paint('#2a2a2a'))
+    # steering wheel rim crossing the left edge
+    c.drawArc(skia.Rect(-900, 300, 260, 1700), -60, 120, False, paint(mix('#000000', '#2a2622', light), 1, stroke=90))
+
+
+def face_on_glass(c, t, lt, k=1.0, light=0.85):
+    """Jump scare: the Visitor's face pressed to the kiosk window right in front of you, two long grey hands flat on
+    the glass beside it, its breath fogging the pane. k 0..1 = how far it has lunged in."""
+    sc = lerp(0.6, 1.05, ease_out(k)) + 0.01 * lt
+    glow(c, 540, 820, 700, '#f4fbff', 0.15 * light)
+    for side in (-1, 1):   # hands, palms flat on the glass (fingers up)
+        c.save(); c.translate(540 + side * lerp(330, 420, k), lerp(1250, 1080, k)); c.rotate(180 + side * 12)
+        reach_hand(c, 0, 0, 0.9 * sc, kind='it', light=light, curl=0.0)
+        c.restore()
+    scare_face(c, 540, 820, sc, t, open_=ease(seg(lt, 0.2, 0.9)), tilt=-4)
+    fog = skia.Paint(AntiAlias=True); fog.setShader(rad_shader(540, 1080, 300, [('#dfe8ee', 0.35 * k), ('#dfe8ee', 0.0)]))
+    c.drawCircle(540, 1080, 300, fog)
+    c.drawLine(-100, 200, 400, 1500, paint('#ffffff', 0.05, stroke=70))

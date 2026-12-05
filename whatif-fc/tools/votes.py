@@ -56,7 +56,7 @@ def parse(text):
     t = norm(text)
     if not t:
         return None
-    m = re.match(r"^(?:OPTION |VOTE |I VOTE |I CHOOSE |MY VOTE )?([AB])(?:\b|$)", t)
+    m = re.match(r"^(?:OPTION |VOTE |I VOTE |I CHOOSE |MY VOTE |PICK |I PICK |CHOOSE |GO |TEAM )?([AB])(?:\b|$)", t)
     if m:
         return m.group(1)
     # longest keyword first so "DON'T OPEN" beats "OPEN"

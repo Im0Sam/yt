@@ -993,6 +993,37 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-04). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 2,
+    "B": 0,
+    "result": "A",
+    "decided_by": "most votes",
+    "per_platform": {
+     "youtube": {
+      "A": 2,
+      "B": 0,
+      "comments_read": 2,
+      "counted": true
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-05 17:36 UTC",
+    "options": {
+     "A": "RUN WITH HALE",
+     "B": "HIDE TILL DAWN"
+    }
    }
   },
   {
@@ -1042,20 +1073,48 @@
    "ep": "ns07",
    "slug": "ns07-a-ran-with-hale",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "posted",
    "built": "2026-12-04",
    "duration_s": 20.0,
    "branch_of": "ns06-a-saved-hale",
    "branch": "A",
    "ending": true,
    "video": "whatif-fc/videos/ns07-a-ran-with-hale.mp4",
-   "note": "THE ENDING for option A (RUN WITH HALE), ~20 s, no vote. Frame 1: running down the hall behind Hale (back view) as a ceiling panel bursts; hook 'SURVIVE TILL 6 / RUN.'. New shots: Hale running ahead (hale view='back'), looking back as the Visitor walks after you and the lamps die behind it, hall clock 5:59, the fire exit's push bar and the door swinging out onto sunrise (exit_door), the lot at dawn with Hale's long morning shadow and VACANCY going out (dawn_lot / motel_front dawn=), its face in the dark doorway stopping at the daylight (scare 11.5 s, 'See you tonight.'), THE END card (end_card), arc03 tease FERNHILL GAS with a car rolling in lights-off (gas_station), follow card. Cover = 11.9 s."
+   "note": "THE ENDING for option A (RUN WITH HALE), ~20 s, no vote. Frame 1: running down the hall behind Hale (back view) as a ceiling panel bursts; hook 'SURVIVE TILL 6 / RUN.'. New shots: Hale running ahead (hale view='back'), looking back as the Visitor walks after you and the lamps die behind it, hall clock 5:59, the fire exit's push bar and the door swinging out onto sunrise (exit_door), the lot at dawn with Hale's long morning shadow and VACANCY going out (dawn_lot / motel_front dawn=), its face in the dark doorway stopping at the daylight (scare 11.5 s, 'See you tonight.'), THE END card (end_card), arc03 tease FERNHILL GAS with a car rolling in lights-off (gas_station), follow card. Cover = 11.9 s.",
+   "posts": {
+    "youtube": {
+     "video_id": "bvtHZeQouPM",
+     "url": "https://www.youtube.com/shorts/bvtHZeQouPM",
+     "posted": "2026-12-05",
+     "via": "buffer",
+     "buffer_post_id": "6b144bb5b4760ec00efd3f05",
+     "title": "Never Look Back Before 6 AM | Night Shift Rules Ending #Shorts"
+    },
+    "tiktok": {
+     "posted": "2026-12-05",
+     "via": "buffer",
+     "buffer_post_id": "6b144bb7917a597feb40ad87",
+     "cover_offset_ms": 11900,
+     "video_id": "7715875393156189479",
+     "url": "https://tiktok.com/@cortex_creator/video/7715875393156189479"
+    },
+    "instagram": {
+     "media_id": "18122624264099321",
+     "posted": "2026-12-05",
+     "via": "windsor",
+     "pinned_comment_id": "18118821260034294",
+     "cover_offset_ms": 11900,
+     "permalink": "https://www.instagram.com/reel/Dgk1T9UKZZ4/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-05). Posted as a normal Reel."
+    }
+   }
   },
   {
    "ep": "ns07",
    "slug": "ns07-b-hid-till-dawn",
    "arc": "arc02-night-shift-rules",
-   "status": "ready",
+   "status": "skipped",
    "built": "2026-12-04",
    "duration_s": 20.0,
    "branch_of": "ns06-a-saved-hale",
@@ -1731,7 +1790,73 @@
     "shares_all": 0.0
    },
    "vote": "A 0 - B 0 (tie, tie_break A = SAVE HALE)",
-   "takeaway": "First door-swinging (figure-in-motion) opener did not beat ns04-b: TikTok 3 s hold 32% (ns04-b 36%), 5 s 19% (26%), 8 s 13% (19%), avg 4.7 s (5.8), and only 244 views at 24 h (every earlier TikTok got 720-810), so TikTok did not even give it the usual test batch. IG skip 54% (48%), 103 views. Zero votes anywhere. Episode 5 of a serial with a dark, distant opener reads as 'mid-story' to cold viewers."
+   "takeaway": "First door-swinging (figure-in-motion) opener did not beat ns04-b: TikTok 3 s hold 32% (ns04-b 36%), 5 s 19% (26%), 8 s 13% (19%), avg 4.7 s (5.8), and only 244 views at 24 h (every earlier TikTok got 720-810), so TikTok did not even give it the usual test batch. IG skip 54% (48%), 103 views. Zero votes anywhere. Episode 5 of a serial with a dark, distant opener reads as 'mid-story' to cold viewers.",
+   "youtube_48h": {
+    "checked": "2026-12-05 (Buffer metrics from 2026-12-04 19:57 UTC, ~26 h)",
+    "views": 629,
+    "likes": 6,
+    "comments": 0
+   },
+   "tiktok_48h": {
+    "checked": "2026-12-05",
+    "views": 245,
+    "avg_watch_s": 4.67,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0
+   },
+   "instagram_48h": {
+    "checked": "2026-12-05",
+    "views": 104,
+    "skip_rate_3s": 0.57,
+    "avg_watch_s": 6.4
+   }
+  },
+  "ns06-a-saved-hale": {
+   "checked": "2026-12-05 17:40 UTC (~24 h; Windsor cache; YouTube from Buffer, metrics last updated 2026-12-04 19:57 UTC = ~2 h after posting)",
+   "youtube": {
+    "views": 246,
+    "views_note": "Buffer snapshot at ~2 h",
+    "likes": 4,
+    "comments": 2
+   },
+   "tiktok": {
+    "video_id": "7715504249135762727",
+    "views": 263,
+    "avg_watch_s": 4.04,
+    "full_watch_rate": 0.032,
+    "retention": {
+     "1s": 0.65,
+     "2s": 0.39,
+     "3s": 0.26,
+     "5s": 0.16,
+     "8s": 0.09,
+     "11s": 0.07,
+     "19s": 0.02
+    },
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 67,
+    "avg_watch_s": 6.9,
+    "skip_rate_3s": 0.6,
+    "likes": 2,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 8.1,
+    "tiktok_comments": 0.0,
+    "instagram_comments": 0.0,
+    "shares_all": 0.0
+   },
+   "vote": "A 2 - B 0 (YouTube 2, TikTok 0, Instagram 0)",
+   "takeaway": "Finale (episode 6 of a serial) is the weakest post yet on TikTok and IG: TikTok 263 views (2nd post in a row stuck at ~250, no 700-view test batch), 3 s hold 26% (lowest ever), avg 4.0 s; IG 67 views, skip 60%. YouTube gave the only votes (2, 8 per 1k on an early snapshot). Serial deep-episodes are dying with cold viewers: arc03 must be standalone episodes."
   }
  }
 }

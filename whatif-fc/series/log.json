@@ -1,5 +1,5 @@
 {
- "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-05 run: ns06-a vote A 2-0 (all YouTube), posted the ending ns07-a-ran-with-hale, skipped ns07-b, marked arc02 done, wrote arc03 (Fernhill Gas, standalone episodes) and built fg01-no-headlights. The 2026-12-06 run posts fg01 (no vote to count: ns07 had none) and builds both fg02 branches (fg02-a-..., fg02-b-...); the 2026-12-07 run counts the fg01 votes.",
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-06 run: posted fg01-no-headlights (YouTube + TikTok via Buffer, Instagram via Windsor; Trial Reel refused again), built both fg02 branches (fg02-a-served-it, fg02-b-killed-the-lights). The 2026-12-07 run counts the fg01 votes (A = unlock pump 2, B = kill the lights; tie-break B), posts the matching fg02 branch, skips the other and builds both fg03 branches.",
  "arcs": [
   {
    "id": "arc01-el-viejo",
@@ -173,9 +173,16 @@
      "ep": "fg01",
      "slug": "fg01-no-headlights",
      "beat": "Rule 1. A dark car with its headlights off slams to a stop at the kiosk glass, a too-tall silhouette at the wheel. The intercom: 'Pump two, please.' You don't unlock it. At pump 2 its interior light clicks on: nobody's driving. The fuel gauge reads FULL (clue: it doesn't want gas). Its face slams onto the kiosk glass: 'Pump two. Or I come in.' Vote: A unlock pump 2 / B kill the lights (each breaks a rule)."
+    },
+    {
+     "ep": "fg02",
+     "slug": "fg02-a-served-it / fg02-b-killed-the-lights",
+     "beat": "A (unlock pump 2): rule 3. PUMP 2 goes READY, the pump runs by itself (0.000 gallons), the receipt prints PAID: 1 CLERK, RUN is written in the back window's fog from inside, the last clerk's name tag (DALE) is pressed to the glass; the rear door flies open: 'Your turn. Get in.' Vote A run for the road / B hide in the cooler. B (kill the lights): rule 2. The CANOPY breaker thrown, the car empty, CAM 02 shows it by pump 1, the back of Mae's note: 'If the lights ever go out, it can come inside. The breaker is out back.' The door bell rings on nothing; its face beside you in the register's green glow: 'Dark now. I can come in.' Vote A lights back on / B hide in the cooler."
     }
    ],
-   "canon": []
+   "canon": [
+    "fg01 (posted 2026-12-06): at 3 a.m. a dark sedan with its headlights off slams to a stop at the kiosk glass, a too-tall silhouette with pinpoint eyes at the wheel. Mae's rules are taped to the register (1 headlights off: don't serve it; 2 never turn off the canopy lights; 3 don't look in the back seat; P.S. the last clerk served it). The intercom whispers 'Pump two, please.' You don't unlock PUMP 2 (LOCKED). At pump 2 the dome light clicks on: nobody is driving. The fuel gauge reads FULL. Its face and long grey hands slam onto the kiosk glass: 'Pump two. Or I come in.' Vote: A unlock pump 2 / B kill the lights."
+   ]
   }
  ],
  "episodes": [
@@ -1154,7 +1161,7 @@
    "ep": "fg01",
    "slug": "fg01-no-headlights",
    "arc": "arc03-fernhill-gas",
-   "status": "ready",
+   "status": "posted",
    "built": "2026-12-05",
    "duration_s": 20.0,
    "video": "whatif-fc/videos/fg01-no-headlights.mp4",
@@ -1188,7 +1195,117 @@
     "tie_break": "B"
    },
    "note": "arc03 opener, growth format v2 (20 s), standalone mini-story (data note 27). Frame 1: the car with its headlights off rushes in and slams to a stop at the kiosk glass at 0.3 s (screech + thump), big and centred, a tall silhouette with pinpoint eyes at the wheel; hook 'NO LIGHTS? / DON'T SERVE IT.', badge 'NEW STORY · EP 1'. New shots (engine/horror.py): forecourt + kiosk_frame (view from the kiosk), car_driver (silhouette / empty seat with the dome light), note_focus with FERN_RULES (Mae's note), pump_console (intercom + PUMP 1/2 buttons), fuel_gauge (clue: FULL), face_on_glass (scare). New sounds: screech, buzzer, click. Scare 11.5 s + 'A OR B? COMMENT NOW', vote card 13.6-18.4 s, gauge rewatch 18.4-19.5 s, loop at 19.5 s. Cover = 11.9 s.",
-   "vote_count_on_or_after": "2026-12-07"
+   "vote_count_on_or_after": "2026-12-07",
+   "posts": {
+    "youtube": {
+     "video_id": "jBbnnpfrn3I",
+     "url": "https://www.youtube.com/shorts/jBbnnpfrn3I",
+     "posted": "2026-12-06",
+     "via": "buffer",
+     "buffer_post_id": "6b159d0a53f3e69d92d50656",
+     "title": "No Headlights? Don't Serve It | Night Shift Rules: Fernhill Gas Ep 1 #Shorts"
+    },
+    "tiktok": {
+     "posted": "2026-12-06",
+     "via": "buffer",
+     "buffer_post_id": "6b159d0d53f3e69d92d50749",
+     "cover_offset_ms": 11900,
+     "video_id": "7716246288475442471",
+     "url": "https://tiktok.com/@cortex_creator/video/7716246288475442471"
+    },
+    "instagram": {
+     "media_id": "17888372460628694",
+     "posted": "2026-12-06",
+     "via": "windsor",
+     "pinned_comment_id": "18129536962903893",
+     "cover_offset_ms": 11900,
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-06). Posted as a normal Reel.",
+     "permalink": "https://www.instagram.com/reel/DgnZ9-RBaA8/"
+    }
+   }
+  },
+  {
+   "ep": "fg02",
+   "arc": "arc03-fernhill-gas",
+   "status": "ready",
+   "built": "2026-12-06",
+   "duration_s": 20.0,
+   "branch_of": "fg01-no-headlights",
+   "slug": "fg02-a-served-it",
+   "video": "whatif-fc/videos/fg02-a-served-it.mp4",
+   "branch": "A",
+   "choice": {
+    "question": "It wants you in the back seat. What do you do?",
+    "A": "RUN FOR THE ROAD",
+    "B": "HIDE IN THE COOLER",
+    "keywords": {
+     "A": [
+      "RUN FOR THE ROAD",
+      "RUN FOR IT",
+      "RUN",
+      "ROAD",
+      "THE ROAD",
+      "HIGHWAY",
+      "ESCAPE",
+      "GET OUT",
+      "LEAVE"
+     ],
+     "B": [
+      "HIDE IN THE COOLER",
+      "HIDE",
+      "COOLER",
+      "THE COOLER",
+      "WALK-IN",
+      "FREEZER",
+      "STAY INSIDE",
+      "STAY"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "Growth format v2 (20 s), standalone mini-story. Frame 1: a long grey hand slaps flat on the inside of the car's rear window at 0.3 s (knock + sting), big and centred; hook 'DON'T LOOK IN / THE BACK SEAT.' (rule 3), badge 'EP 2 · YOU VOTED: A'. New shots (engine/horror.py): pump_console(p2_ready) PUMP 2 READY, pump_display (SALE $ spinning, GALLONS 0.000, empty holster, hose to the car), receipt (PAID: 1 CLERK, clue), rear_window (hand slap / fog writing RUN / DALE name tag), back_seat_scare (rear door flung open, face lunging out, hands on the sill). Scare 11.5 s 'Your turn. Get in.' + 'A OR B? COMMENT NOW', vote 13.6-18.4 s, receipt rewatch, loop. Cover 11.9 s."
+  },
+  {
+   "ep": "fg02",
+   "arc": "arc03-fernhill-gas",
+   "status": "ready",
+   "built": "2026-12-06",
+   "duration_s": 20.0,
+   "branch_of": "fg01-no-headlights",
+   "slug": "fg02-b-killed-the-lights",
+   "video": "whatif-fc/videos/fg02-b-killed-the-lights.mp4",
+   "branch": "B",
+   "choice": {
+    "question": "It's inside. What do you do?",
+    "A": "LIGHTS BACK ON",
+    "B": "HIDE IN THE COOLER",
+    "keywords": {
+     "A": [
+      "LIGHTS BACK ON",
+      "LIGHTS ON",
+      "TURN THE LIGHTS ON",
+      "TURN ON THE LIGHTS",
+      "LIGHTS",
+      "BREAKER",
+      "THE BREAKER",
+      "FLIP IT",
+      "FLIP THE BREAKER"
+     ],
+     "B": [
+      "HIDE IN THE COOLER",
+      "HIDE",
+      "COOLER",
+      "THE COOLER",
+      "WALK-IN",
+      "FREEZER",
+      "STAY",
+      "STAY PUT"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "Growth format v2 (20 s), standalone mini-story. Frame 1: the canopy lights bang out at 0.3 s (click + sting) and the Visitor stands big and centred on the dark forecourt, walking toward the glass (lights_out); hook 'NEVER KILL / THE LIGHTS.' (rule 2), badge 'EP 2 · YOU VOTED: B'. New shots: breaker_panel (CANOPY lever thrown to OFF by your hand), the empty car with its dome light on a dark forecourt, CAM 02 night-vision of it by pump 1 turning its head, the back of Mae's note (FERN_BACK, clue: the breaker is out back), kiosk_door (shop bell ringing, door drifting open on black), inside_scare (its face beside you in the register's green glow). New sound: bell. Scare 11.5 s 'Dark now. I can come in.', vote 13.6-18.4 s, note rewatch, loop. Cover 11.9 s."
   }
  ],
  "accounts": {
@@ -1904,7 +2021,8 @@
     "likes": 5,
     "comments": 0,
     "shares": 0,
-    "new_followers": 0
+    "new_followers": 0,
+    "views_48h": 264
    },
    "instagram": {
     "views": 67,
@@ -1923,7 +2041,58 @@
     "shares_all": 0.0
    },
    "vote": "A 2 - B 0 (YouTube 2, TikTok 0, Instagram 0)",
-   "takeaway": "Finale (episode 6 of a serial) is the weakest post yet on TikTok and IG: TikTok 263 views (2nd post in a row stuck at ~250, no 700-view test batch), 3 s hold 26% (lowest ever), avg 4.0 s; IG 67 views, skip 60%. YouTube gave the only votes (2, 8 per 1k on an early snapshot). Serial deep-episodes are dying with cold viewers: arc03 must be standalone episodes."
+   "takeaway": "Finale (episode 6 of a serial) is the weakest post yet on TikTok and IG: TikTok 263 views (2nd post in a row stuck at ~250, no 700-view test batch), 3 s hold 26% (lowest ever), avg 4.0 s; IG 67 views, skip 60%. YouTube gave the only votes (2, 8 per 1k on an early snapshot). Serial deep-episodes are dying with cold viewers: arc03 must be standalone episodes.",
+   "youtube_update_2026-12-06": {
+    "views": 934,
+    "likes": 10,
+    "comments": 2,
+    "note": "Buffer metrics updated 2026-12-05 20:20 UTC (~27 h)"
+   }
+  },
+  "ns07-a-ran-with-hale": {
+   "checked": "2026-12-06 17:40 UTC (~24 h; YouTube from Buffer, metrics updated 2026-12-05 20:20 UTC = ~3 h after posting)",
+   "youtube": {
+    "views": 781,
+    "views_note": "Buffer snapshot at ~3 h",
+    "likes": 16,
+    "comments": 0
+   },
+   "tiktok": {
+    "video_id": "7715875393156189479",
+    "views": 232,
+    "avg_watch_s": 4.0,
+    "full_watch_rate": 0.036,
+    "retention": {
+     "1s": 0.72,
+     "2s": 0.43,
+     "3s": 0.3,
+     "5s": 0.19,
+     "8s": 0.15,
+     "11s": 0.1,
+     "19s": 0.04
+    },
+    "likes": 15,
+    "comments": 0,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 151,
+    "avg_watch_s": 7.6,
+    "skip_rate_3s": 0.484,
+    "likes": 1,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 0.0,
+    "tiktok_comments": 0.0,
+    "instagram_comments": 0.0,
+    "shares_all": 0.0
+   },
+   "takeaway": "Ending (no vote). YouTube strong early (781 at ~3 h, ahead of ns06-a's 246 at ~2 h). TikTok third post in a row stuck at ~230-265 views (no 700 test batch) although 3 s hold rose 26% -> 30% and 8 s 9% -> 15%: TikTok distribution looks throttled at account level, not only by the hook. IG recovered a little (67 -> 151 views, skip 60% -> 48%). Zero shares and zero real comments everywhere."
   }
  }
 }

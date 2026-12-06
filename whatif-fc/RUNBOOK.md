@@ -5,7 +5,7 @@ Each scheduled run **posts one episode** to YouTube Shorts and TikTok through **
 therefore never causes a missed post.
 
 Since 2026-11-28 the channel runs **Night Shift Rules** (arc02 Wren Motel done 2026-12-05; arc03 **Fernhill Gas**, slugs
-`fg01-...`, `fg02-a-...`, is active), an animated horror series where **viewers vote A or B in the
+`fg01-...`, `fg02-a-...`, is active; fg01 posted 2026-12-06), an animated horror series where **viewers vote A or B in the
 comments and the most votes decides the next episode** (Samir's request). Read `series/BIBLE.md` and `series/log.json`
 first. Work from `whatif-fc/`.
 

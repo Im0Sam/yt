@@ -88,6 +88,15 @@ low dissonant `drone_hz` (~41–46 Hz). No crowd (`crowd [[0, 0]]`).
   (intercom grille with a red TALK light, PUMP 1 READY / PUMP 2 LOCKED buttons; `buttons=False` for the intercom only),
   `fuel_gauge` (the car's dashboard, needle on F), `face_on_glass` (scare: face + long hands flat on the kiosk glass).
   Sounds: `screech` (tyres), `buzzer` (intercom), `click` (dome light / switch).
+- **Dale:** the last clerk ("P.S. The last clerk served it."). Not shown; only his red FERNHILL GAS name tag
+  "DALE · NIGHT CLERK" (fg02-a: pressed to the inside of the car's back window).
+- fg02 shots (`engine/horror.py`): `pump_console(p2_ready=1)` (PUMP 2 READY in green), `pump_display` (pump 2's face:
+  SALE $ spinning by itself, GALLONS 0.000, empty holster), `receipt` (thermal receipt printing; fg02-a "PAID: 1 CLERK"),
+  `rear_window` (outside the car's rear side window: grey hand slapping from inside, breath fog, a word drawn in the fog,
+  Dale's name tag), `back_seat_scare` (rear door flung open, its face lunging out), `breaker_panel` (CANOPY lever ON/OFF),
+  `lights_out` (canopy dead, the Visitor walking toward the glass in the kiosk's spill), `FERN_BACK` (the back of Mae's
+  note: "If the lights ever go out, it can come inside. The breaker is out back."), `kiosk_door` (glass door, OPEN sign,
+  brass shop bell), `inside_scare` (its face beside you in the register's green glow). Sound: `bell` (shop door bell).
 - Badge for arc03: "NEW STORY · EP n" on ep 1, then "EP n · YOU VOTED: X". TikTok/IG genre phrase: "Scary gas station
   story." YouTube titles: rule first, then "| Night Shift Rules: Fernhill Gas Ep n".
 
@@ -220,6 +229,14 @@ of TikTok viewers reached 25 s. These override earlier rules where they differ:
     a figure inside). Compare its TikTok views (does it get the 700 batch back?), 3 s hold and YouTube views with ns04-b
     (36%, 896) and ns06-a (26%). votes.py now also reads "pick a", "I pick B", "choose A", "go B", "team A".
     Trial Reels still refused (2026-12-05).
+
+28. **Data 2026-12-06 (ns07-a ending, ~24 h; fg01 posted today):** TikTok's third post in a row stuck at ~230-265 views
+    (no 700 test batch) even though the 3 s hold rose 26% -> 30% and 8 s 9% -> 15% (avg 4.0 s): TikTok's reach looks
+    capped at the account level, not only by the hook. YouTube 781 views at a ~3 h snapshot (ns06-a 934 at ~27 h). IG
+    151 views, skip 48% (ns06-a 60%). Zero real comments and zero shares on all three platforms (ending had no vote).
+    fg01 (standalone opener, car rushing at the camera) is the test: compare its TikTok views at 24 h with ~250 vs ~750.
+    If fg01 also stalls at ~250 on TikTok, the next idea to try is posting TikTok at a different hour (Samir to decide)
+    rather than changing the format again. Trial Reels still refused (2026-12-06).
 
 ## Guardrails (hard rules)
 - Original characters and places only. No real people, real hotels/brands/chains, real crimes, real missing persons,

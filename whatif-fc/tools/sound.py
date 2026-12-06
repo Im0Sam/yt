@@ -1,6 +1,6 @@
 """Procedural sound bed from script.json['sound'] + ducked narration -> build/sound.wav (48k stereo).
 Event types: hit, thump, whoosh, whistle, splash, footsteps, heartbeat (ep001), and for horror:
-sting (jump scare), knock (n knocks), creak, static, riser, ring (desk phone), screech, buzzer, click (fg01). Continuous beds: rain, crowd, drone, buzz (fluorescent hum).
+sting (jump scare), knock (n knocks), creak, static, riser, ring (desk phone), screech, buzzer, click (fg01), bell (fg02-b). Continuous beds: rain, crowd, drone, buzz (fluorescent hum).
 Usage: python3 tools/sound.py episodes/epXXX-slug"""
 import json, sys, pathlib
 import numpy as np, soundfile as sf
@@ -176,6 +176,12 @@ for e in snd.get('events', []):
         tt = np.arange(int(e.get('dur', 0.35) * SR)) / SR
         sq = np.sign(np.sin(2 * np.pi * e.get('f', 220) * tt))
         add(bp(sq, 150, 3000) * np.minimum(1, tt * 200) * 0.3, st, g, pan)
+    elif ty == 'bell':   # shop door bell (fg02-b): a few decaying brass strikes
+        for k in range(int(e.get('n', 4))):
+            tt = np.arange(int(0.9 * SR)) / SR
+            fq = 1850 * (1 + 0.01 * k)
+            tone = np.sin(2 * np.pi * fq * tt) + 0.45 * np.sin(2 * np.pi * fq * 2.76 * tt) + 0.25 * np.sin(2 * np.pi * fq * 5.4 * tt)
+            add(tone * np.exp(-tt * 5) * 0.35 * (0.8 ** k), st + k * 0.16, g, pan)
     elif ty == 'click':
         tt = np.arange(int(0.05 * SR)) / SR
         add(bp(rng.standard_normal(len(tt)), 1500, 8000) * np.exp(-tt * 120) * 0.8, st, g, pan)

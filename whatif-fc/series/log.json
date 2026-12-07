@@ -1,5 +1,5 @@
 {
- "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-06 run: posted fg01-no-headlights (YouTube + TikTok via Buffer, Instagram via Windsor; Trial Reel refused again), built both fg02 branches (fg02-a-served-it, fg02-b-killed-the-lights). The 2026-12-07 run counts the fg01 votes (A = unlock pump 2, B = kill the lights; tie-break B), posts the matching fg02 branch, skips the other and builds both fg03 branches.",
+ "post_time_note": "Daily scheduled task (18:35 Europe/Stockholm). 2026-12-07: Samir switched to the Blender 3D series 'Last $100'; lh01-hundred-left was built in a live session and is ready; the 18:35 run posts it. From 2026-12-08 each run: analysis -> count lh01 votes (A/B/C) -> build + render the winning lh02 branch (~1.5 h) -> post.",
  "arcs": [
   {
    "id": "arc01-el-viejo",
@@ -156,7 +156,7 @@
   {
    "id": "arc03-fernhill-gas",
    "title": "Night Shift Rules: Fernhill Gas",
-   "status": "active",
+   "status": "stopped",
    "started": "2026-12-05",
    "premise": "You (POV) work the graveyard shift alone at Fernhill Gas, a 24-hour gas station on an empty highway. The owner, Mae, taped a list of rules to the register. The Visitor followed the night shift here ('See you tonight.'): now it comes in a dark car with its headlights off. Each episode is a complete mini-story a cold viewer can follow (one rule, one scare, one twist) and ends on an A/B vote that decides the next one.",
    "rules_note": [
@@ -182,7 +182,27 @@
    ],
    "canon": [
     "fg01 (posted 2026-12-06): at 3 a.m. a dark sedan with its headlights off slams to a stop at the kiosk glass, a too-tall silhouette with pinpoint eyes at the wheel. Mae's rules are taped to the register (1 headlights off: don't serve it; 2 never turn off the canopy lights; 3 don't look in the back seat; P.S. the last clerk served it). The intercom whispers 'Pump two, please.' You don't unlock PUMP 2 (LOCKED). At pump 2 the dome light clicks on: nobody is driving. The fuel gauge reads FULL. Its face and long grey hands slam onto the kiosk glass: 'Pump two. Or I come in.' Vote: A unlock pump 2 / B kill the lights."
-   ]
+   ],
+   "stopped": "2026-12-07",
+   "stop_note": "Samir (2026-12-07) switched the channel to the Blender 3D look and a new story (Last $100). Fernhill Gas ended after fg01; its fg01 vote was not counted and the fg02 branches were never posted."
+  },
+  {
+   "id": "s1-last-hundred",
+   "title": "Last $100",
+   "status": "active",
+   "started": "2026-12-07",
+   "engine": "blender",
+   "premise": "Eli, a broke first-year at the fictional Halden College, is bullied by Trent and his crowd, and his childhood best friend Jay walks away from him in public because being seen with him is embarrassing. All Eli has left is his mom's last $100 and her note: 'For emergencies only. Promise me you won't do what your dad did.' Each episode ends on a vote (A/B/C) that decides what he does next.",
+   "samir_brief": "A college student boy gets bullied and rejected from his best friend because he's poor and everyone bullies him, then a choice: find work, gamble the last 100 dollars he has, or risk it on trading. Before every episode, analyse how the video performed and keep making it better (2026-12-07).",
+   "plan": "5-7 episodes; votes bend it. Ep 1: bullied, Jay walks away, Mom's last $100 -> A job / B gamble / C trade. Ep 2 plays out the voted path honestly with a new problem and a new choice; consequences stack (money, Jay, Trent's video, Mom finding out); the finale vote decides the ending.",
+   "outline": [
+    {
+     "ep": "lh01",
+     "slug": "lh01-hundred-left",
+     "beat": "Cafeteria: Trent knocks Eli's lunch tray. Hallway: Trent films him ('Nice shoes, charity case.'), split taped shoes. Jay: 'Not here, Eli. People are watching.' Dorm at night, rain: Mom's last $100 and her note. Phone: job / lucky spin / trading app. Eli looks up: 'What would you do?' Vote A find a job / B gamble it / C trade it."
+    }
+   ],
+   "canon": []
   }
  ],
  "episodes": [
@@ -1228,7 +1248,7 @@
   {
    "ep": "fg02",
    "arc": "arc03-fernhill-gas",
-   "status": "ready",
+   "status": "skipped",
    "built": "2026-12-06",
    "duration_s": 20.0,
    "branch_of": "fg01-no-headlights",
@@ -1264,12 +1284,13 @@
     },
     "tie_break": "A"
    },
-   "note": "Growth format v2 (20 s), standalone mini-story. Frame 1: a long grey hand slaps flat on the inside of the car's rear window at 0.3 s (knock + sting), big and centred; hook 'DON'T LOOK IN / THE BACK SEAT.' (rule 3), badge 'EP 2 · YOU VOTED: A'. New shots (engine/horror.py): pump_console(p2_ready) PUMP 2 READY, pump_display (SALE $ spinning, GALLONS 0.000, empty holster, hose to the car), receipt (PAID: 1 CLERK, clue), rear_window (hand slap / fog writing RUN / DALE name tag), back_seat_scare (rear door flung open, face lunging out, hands on the sill). Scare 11.5 s 'Your turn. Get in.' + 'A OR B? COMMENT NOW', vote 13.6-18.4 s, receipt rewatch, loop. Cover 11.9 s."
+   "note": "Growth format v2 (20 s), standalone mini-story. Frame 1: a long grey hand slaps flat on the inside of the car's rear window at 0.3 s (knock + sting), big and centred; hook 'DON'T LOOK IN / THE BACK SEAT.' (rule 3), badge 'EP 2 · YOU VOTED: A'. New shots (engine/horror.py): pump_console(p2_ready) PUMP 2 READY, pump_display (SALE $ spinning, GALLONS 0.000, empty holster, hose to the car), receipt (PAID: 1 CLERK, clue), rear_window (hand slap / fog writing RUN / DALE name tag), back_seat_scare (rear door flung open, face lunging out, hands on the sill). Scare 11.5 s 'Your turn. Get in.' + 'A OR B? COMMENT NOW', vote 13.6-18.4 s, receipt rewatch, loop. Cover 11.9 s.",
+   "skip_note": "Series switched to Last $100 (3D) on 2026-12-07."
   },
   {
    "ep": "fg02",
    "arc": "arc03-fernhill-gas",
-   "status": "ready",
+   "status": "skipped",
    "built": "2026-12-06",
    "duration_s": 20.0,
    "branch_of": "fg01-no-headlights",
@@ -1305,7 +1326,57 @@
     },
     "tie_break": "A"
    },
-   "note": "Growth format v2 (20 s), standalone mini-story. Frame 1: the canopy lights bang out at 0.3 s (click + sting) and the Visitor stands big and centred on the dark forecourt, walking toward the glass (lights_out); hook 'NEVER KILL / THE LIGHTS.' (rule 2), badge 'EP 2 · YOU VOTED: B'. New shots: breaker_panel (CANOPY lever thrown to OFF by your hand), the empty car with its dome light on a dark forecourt, CAM 02 night-vision of it by pump 1 turning its head, the back of Mae's note (FERN_BACK, clue: the breaker is out back), kiosk_door (shop bell ringing, door drifting open on black), inside_scare (its face beside you in the register's green glow). New sound: bell. Scare 11.5 s 'Dark now. I can come in.', vote 13.6-18.4 s, note rewatch, loop. Cover 11.9 s."
+   "note": "Growth format v2 (20 s), standalone mini-story. Frame 1: the canopy lights bang out at 0.3 s (click + sting) and the Visitor stands big and centred on the dark forecourt, walking toward the glass (lights_out); hook 'NEVER KILL / THE LIGHTS.' (rule 2), badge 'EP 2 · YOU VOTED: B'. New shots: breaker_panel (CANOPY lever thrown to OFF by your hand), the empty car with its dome light on a dark forecourt, CAM 02 night-vision of it by pump 1 turning its head, the back of Mae's note (FERN_BACK, clue: the breaker is out back), kiosk_door (shop bell ringing, door drifting open on black), inside_scare (its face beside you in the register's green glow). New sound: bell. Scare 11.5 s 'Dark now. I can come in.', vote 13.6-18.4 s, note rewatch, loop. Cover 11.9 s.",
+   "skip_note": "Series switched to Last $100 (3D) on 2026-12-07."
+  },
+  {
+   "ep": "lh01",
+   "slug": "lh01-hundred-left",
+   "arc": "s1-last-hundred",
+   "status": "ready",
+   "built": "2026-12-07",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "video": "whatif-fc/videos/lh01-hundred-left.mp4",
+   "choice": {
+    "question": "He has $100 left. What does he do?",
+    "A": "FIND A JOB",
+    "B": "GAMBLE IT",
+    "C": "TRADE IT",
+    "keywords": {
+     "A": [
+      "FIND A JOB",
+      "GET A JOB",
+      "JOB",
+      "WORK",
+      "DINER",
+      "DISHWASHER",
+      "WORK HARD"
+     ],
+     "B": [
+      "GAMBLE IT",
+      "GAMBLE",
+      "SPIN",
+      "LUCKY SPIN",
+      "BET",
+      "BET IT",
+      "CASINO",
+      "ALL IN"
+     ],
+     "C": [
+      "TRADE IT",
+      "TRADE",
+      "TRADING",
+      "CHARTS",
+      "STOCKS",
+      "CRYPTO",
+      "INVEST",
+      "INVEST IT"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "First Blender episode (Cycles, 540x960 -> 1080x1920, 259 rendered frames, ~80 min). Frame 1: Trent knocks Eli's lunch tray at 0.25 s and the food flies at the camera; hook '$100 LEFT. / BROKE. BULLIED.', badge 'NEW STORY · EP 1'. Shots: cafeteria, hallway over Trent's shoulder while he films (REC phone with mocking comments), Eli's split taped shoes, Jay looking away ('Not here, Eli. People are watching.'), dorm at night with rain, wallet with the $100 note and Mom's note, POV phone (job / Lucky Spin / trading), Eli looks up into the lens at 11.5 s ('A, B OR C? COMMENT NOW'), three-option vote card 13.6-18.4 s, Mom's note rewatch, loop. Cover 11.8 s."
   }
  ],
  "accounts": {
@@ -2093,6 +2164,32 @@
     "shares_all": 0.0
    },
    "takeaway": "Ending (no vote). YouTube strong early (781 at ~3 h, ahead of ns06-a's 246 at ~2 h). TikTok third post in a row stuck at ~230-265 views (no 700 test batch) although 3 s hold rose 26% -> 30% and 8 s 9% -> 15%: TikTok distribution looks throttled at account level, not only by the hook. IG recovered a little (67 -> 151 views, skip 60% -> 48%). Zero shares and zero real comments everywhere."
+  },
+  "analysis-2026-12-07": {
+   "asked_by": "Samir: 'analyse how our videos have performed' (2026-12-07), then: switch to Blender and a new story, analyse before every episode.",
+   "totals_12_eps": {
+    "views": 22439,
+    "youtube": 11828,
+    "tiktok": 6993,
+    "instagram": 3618,
+    "real_comments": 17,
+    "shares": 3,
+    "tiktok_follows": 2,
+    "votes": 12
+   },
+   "findings": [
+    "Football (ep001-004) beat horror on watch time: TikTok 3 s hold 47% vs 33%, avg watch 9.9 s vs 5.1 s, IG skip 37% vs 52%.",
+    "TikTok views dropped from 640-820 to 233-264 for every post since 2026-12-03 regardless of opener (including the standalone fg01, 3 s hold 19%).",
+    "Shortening 31 s -> 20 s did not change the share watched (~20-30%); viewers leave in the first 2-3 s.",
+    "YouTube is the dependable platform (1,000-1,800 views per Short, nearly all votes); dips on ep004 (245), ns03 (423), ns05 (663).",
+    "Instagram's only big Reel (ep002, 2,093) was posted by hand in the app in the morning; API posts stay at 67-217.",
+    "The A/B vote produced 12 votes across 6 episodes; shares and follows ~0."
+   ],
+   "changes_for_next": [
+    "New 3D look (Blender) and a relatable drama instead of horror: frame 1 is a person in motion (the tray knocked toward the camera) with the hook '$100 LEFT. / BROKE. BULLIED.'.",
+    "Three-option vote framed as a personal question ('What would you do?') to invite comments.",
+    "Track lh01's TikTok 3 s hold against ep003 (61%) and ns-era (26-36%), and YouTube views against the 1,000-1,800 baseline."
+   ]
   }
  }
 }

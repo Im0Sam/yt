@@ -1,4 +1,4 @@
-"""Count the A/B votes for an episode across YouTube, TikTok and Instagram. The most votes in total wins.
+"""Count the A/B (or A/B/C) votes for an episode across YouTube, TikTok and Instagram. The most votes in total wins.
 
 Usage:
   python3 tools/votes.py episodes/<slug> comments.json [--write]
@@ -10,7 +10,7 @@ comments.json is the raw comment rows pulled with Windsor get_data, saved as
 Rows for other videos are ignored: only the episode's own ids from series/log.json -> posts are counted.
 
 Rules (also in RUNBOOK.md step 1):
-- A vote is a top-level comment that starts with A or B as its own word ("A", "a!!", "B 100%", "option A", "(B)"),
+- A vote is a top-level comment that starts with A, B (or C, when the choice has a C) as its own word ("A", "a!!", "B 100%", "option A", "(B)"),
   or that names exactly one option's words (script.json choice.keywords, e.g. "open it" / "don't open").
   Comments naming both options, or neither, don't count. Our own pinned comment never counts.
 - One vote per person per platform: if someone votes twice, their latest comment counts.
@@ -49,14 +49,15 @@ def default_keywords(label):
     return [norm(label)]
 
 
-kw = {k: [norm(x) for x in choice.get('keywords', {}).get(k, default_keywords(choice[k]))] for k in ('A', 'B')}
+OPTS = [k for k in 'ABCD' if k in choice]   # 'A', 'B' and optionally 'C'
+kw = {k: [norm(x) for x in choice.get('keywords', {}).get(k, default_keywords(choice[k]))] for k in OPTS}
 
 
 def parse(text):
     t = norm(text)
     if not t:
         return None
-    m = re.match(r"^(?:OPTION |VOTE |I VOTE |I CHOOSE |MY VOTE |PICK |I PICK |CHOOSE |GO |TEAM )?([AB])(?:\b|$)", t)
+    m = re.match(r"^(?:OPTION |VOTE |I VOTE |I CHOOSE |MY VOTE |PICK |I PICK |CHOOSE |GO |TEAM )?([" + "".join(OPTS) + r"])(?:\b|$)", t)
     if m:
         return m.group(1)
     # longest keyword first so "DON'T OPEN" beats "OPEN"
@@ -77,7 +78,7 @@ TS = {'youtube': 'comment_published_at', 'tiktok': 'comment_create_time', 'insta
 per = {}
 ignored = []
 for plat in ('youtube', 'tiktok', 'instagram'):
-    tally = {'A': 0, 'B': 0}
+    tally = {k: 0 for k in OPTS}
     voters = {}
     plat_rows = [r for r in rows.get(plat, []) if ids[plat] and str(r.get(VID[plat])) == str(ids[plat])]
     plat_rows.sort(key=lambda r: str(r.get(TS[plat]) or ''))
@@ -94,22 +95,28 @@ for plat in ('youtube', 'tiktok', 'instagram'):
         tally[v] += 1
     per[plat] = dict(tally, comments_read=len(plat_rows), counted=bool(ids[plat]))
 
-total = {k: sum(per[p][k] for p in per) for k in ('A', 'B')}
-platforms_won = {k: sum(1 for p in per if per[p][k] > per[p]['AB'.replace(k, '')]) for k in ('A', 'B')}
-if total['A'] != total['B']:
-    result, how = ('A' if total['A'] > total['B'] else 'B'), 'most votes'
-elif platforms_won['A'] != platforms_won['B']:
-    result, how = ('A' if platforms_won['A'] > platforms_won['B'] else 'B'), 'tie on votes, won more platforms'
+total = {k: sum(per[p][k] for p in per) for k in OPTS}
+platforms_won = {k: sum(1 for p in per if all(per[p][k] > per[p][o] for o in OPTS if o != k)) for k in OPTS}
+top = max(total.values())
+lead = [k for k in OPTS if total[k] == top]
+if len(lead) == 1:
+    result, how = lead[0], 'most votes'
 else:
-    result, how = choice.get('tie_break', 'A'), 'full tie, tie_break'
+    best = max(platforms_won[k] for k in lead)
+    lead2 = [k for k in lead if platforms_won[k] == best]
+    if len(lead2) == 1:
+        result, how = lead2[0], 'tie on votes, won more platforms'
+    else:
+        tb = choice.get('tie_break', 'A')
+        result, how = (tb if tb in lead2 else lead2[0]), 'full tie, tie_break'
 
-out = {'A': total['A'], 'B': total['B'], 'result': result, 'decided_by': how, 'per_platform': per,
+out = {**total, 'result': result, 'decided_by': how, 'per_platform': per,
        'counted': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),
-       'options': {'A': choice['A'], 'B': choice['B']}}
+       'options': {k: choice[k] for k in OPTS}}
 print(json.dumps(out, indent=1, ensure_ascii=False))
 if ignored:
-    print('not counted (no clear A/B):', *[f'  [{p}] {t!r}' for p, t in ignored[:30]], sep='\n')
+    print('not counted (no clear vote):', *[f'  [{p}] {t!r}' for p, t in ignored[:30]], sep='\n')
 if '--write' in sys.argv:
     ep['vote'] = out
-    log_path.write_text(json.dumps(log, indent=2, ensure_ascii=False))
+    log_path.write_text(json.dumps(log, indent=1, ensure_ascii=False))
     print('written to log.json')

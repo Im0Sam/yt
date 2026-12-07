@@ -1,0 +1,473 @@
+{
+ "id": "lh01",
+ "slug": "lh01-hundred-left",
+ "arc": "s1-last-hundred",
+ "title_internal": "Last $100, Ep 1 - Hundred Left",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 301,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "NEW STORY · EP 1",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "$100 LEFT.",
+  "line2": "BROKE. BULLIED.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "Broke. Bullied. A hundred left.",
+   "caption": "BROKE. BULLIED. $100 LEFT.",
+   "hl": [
+    "$100"
+   ],
+   "anchor": 0.25,
+   "speed": 1.3
+  },
+  {
+   "text": "Nice shoes, charity case.",
+   "caption": "\"NICE SHOES, CHARITY CASE.\"",
+   "hl": [
+    "CHARITY"
+   ],
+   "anchor": 1.7,
+   "speed": 1.1,
+   "voice": "am_puck",
+   "fill": "#ffb0a0"
+  },
+  {
+   "text": "Not here, Eli. People are watching.",
+   "caption": "\"NOT HERE, ELI. PEOPLE ARE WATCHING.\"",
+   "hl": [
+    "WATCHING.\""
+   ],
+   "anchor": 3.75,
+   "speed": 1.1,
+   "voice": "am_liam",
+   "fill": "#bfe0ff"
+  },
+  {
+   "text": "Even his best friend walked away.",
+   "caption": "EVEN HIS BEST FRIEND WALKED AWAY.",
+   "hl": [
+    "FRIEND"
+   ],
+   "anchor": 6.1,
+   "speed": 1.25
+  },
+  {
+   "text": "Mom's last hundred.",
+   "caption": "MOM'S LAST $100.",
+   "hl": [
+    "$100."
+   ],
+   "anchor": 7.6,
+   "speed": 1.35
+  },
+  {
+   "text": "A job?",
+   "caption": "A JOB?",
+   "hl": [
+    "JOB?"
+   ],
+   "anchor": 8.75,
+   "speed": 1.3
+  },
+  {
+   "text": "A lucky spin?",
+   "caption": "A LUCKY SPIN?",
+   "hl": [
+    "SPIN?"
+   ],
+   "anchor": 9.45,
+   "speed": 1.3
+  },
+  {
+   "text": "Or the charts?",
+   "caption": "OR THE CHARTS?",
+   "hl": [
+    "CHARTS?"
+   ],
+   "anchor": 10.4,
+   "speed": 1.3
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.6,
+   "speed": 1.1
+  },
+  {
+   "text": "Find a job, gamble it, or trade it?",
+   "caption": "FIND A JOB, GAMBLE IT, OR TRADE IT?",
+   "hl": [
+    "JOB,",
+    "GAMBLE",
+    "TRADE"
+   ],
+   "anchor": 13.75,
+   "speed": 1.3
+  },
+  {
+   "text": "Comment A, B or C. The most votes decides episode two.",
+   "caption": "COMMENT A, B OR C. MOST VOTES DECIDES EP 2.",
+   "hl": [
+    "A,",
+    "B",
+    "C."
+   ],
+   "anchor": 15.85,
+   "speed": 1.42
+  },
+  {
+   "text": "Read Mom's note again.",
+   "caption": "READ MOM'S NOTE AGAIN.",
+   "hl": [
+    "NOTE"
+   ],
+   "anchor": 18.6,
+   "speed": 1.35
+  }
+ ],
+ "choice": {
+  "question": "He has $100 left. What does he do?",
+  "A": "FIND A JOB",
+  "B": "GAMBLE IT",
+  "C": "TRADE IT",
+  "keywords": {
+   "A": [
+    "FIND A JOB",
+    "GET A JOB",
+    "JOB",
+    "WORK",
+    "DINER",
+    "DISHWASHER",
+    "WORK HARD"
+   ],
+   "B": [
+    "GAMBLE IT",
+    "GAMBLE",
+    "SPIN",
+    "LUCKY SPIN",
+    "BET",
+    "BET IT",
+    "CASINO",
+    "ALL IN"
+   ],
+   "C": [
+    "TRADE IT",
+    "TRADE",
+    "TRADING",
+    "CHARTS",
+    "STOCKS",
+    "CRYPTO",
+    "INVEST",
+    "INVEST IT"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": 0.0,
+  "crowd": [
+   [
+    0,
+    0.0
+   ],
+   [
+    0.05,
+    0.12
+   ],
+   [
+    1.5,
+    0.18
+   ],
+   [
+    3.6,
+    0.14
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1.5,
+    0.12
+   ],
+   [
+    6.0,
+    0.12
+   ],
+   [
+    6.01,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.12
+   ],
+   [
+    6.0,
+    0.18
+   ],
+   [
+    10.8,
+    0.3
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.35
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.12
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    6.0,
+    49.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.9,
+    "dur": 1.2,
+    "f": 60,
+    "click": 0.8
+   },
+   {
+    "type": "splash",
+    "t": 0.3,
+    "gain": 0.5
+   },
+   {
+    "type": "thump",
+    "t": 0.95,
+    "gain": 0.5,
+    "dur": 0.25,
+    "f": 120
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.35,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 1.6,
+    "gain": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 2.85,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 3.25,
+    "gain": 0.35,
+    "dur": 0.2,
+    "f": 140
+   },
+   {
+    "type": "whoosh",
+    "t": 3.55,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 5.95,
+    "gain": 0.3,
+    "dur": 0.5,
+    "lo": 2000,
+    "hi": 200
+   },
+   {
+    "type": "static",
+    "t": 6.0,
+    "gain": 0.1,
+    "dur": 7.6
+   },
+   {
+    "type": "creak",
+    "t": 6.3,
+    "gain": 0.25,
+    "dur": 0.8
+   },
+   {
+    "type": "click",
+    "t": 8.5,
+    "gain": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 9.33,
+    "gain": 0.25,
+    "dur": 0.15,
+    "lo": 3000,
+    "hi": 800
+   },
+   {
+    "type": "whoosh",
+    "t": 10.28,
+    "gain": 0.25,
+    "dur": 0.15,
+    "lo": 3000,
+    "hi": 800
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.7,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.4
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Had $100 Left. What Would You Do? | Last $100 Ep 1",
+  "description": "Eli is broke, bullied, and his best friend just walked away from him in front of everyone. All he has left is his mom's last $100.\nLast $100, Episode 1. YOU decide what he does next.\nFictional story. Animated, original characters. Not financial advice.\n\nComment A (find a job), B (gamble it) or C (trade it). Most votes decides Episode 2 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#motivation",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#motivation",
+   "#reels"
+  ],
+  "tags": [
+   "last 100 dollars",
+   "animated story",
+   "you decide",
+   "bullied",
+   "college story",
+   "choices",
+   "3d animation",
+   "short story"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Eli is broke, bullied, and his best friend just walked away. All he has left is his mom's last $100.",
+  "cover_offset_ms": 11800,
+  "pinned_comment": "Read Mom's note at 0:18 👀 Then vote: A = FIND A JOB, B = GAMBLE IT, C = TRADE IT. Most votes decides Episode 2. Follow so you don't miss what Eli does."
+ }
+}

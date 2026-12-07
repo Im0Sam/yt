@@ -1,9 +1,65 @@
 # Series bible
 
-**Current lane (from 2026-11-29): animated horror, "Night Shift Rules".** Samir switched the channel from football to
-horror on 2026-11-28: scary, haunted, jump scares, and **every episode ends on a choice the viewers vote on in the
-comments (A or B); the most votes decides the next episode.** No football in this lane.
-El Viejo (football, arc01) ended with ep004 "The Offer"; its notes are archived at the bottom.
+## CURRENT SERIES (from 2026-12-07): "Last $100" — 3D (Blender) animated drama, viewers vote
+Samir, 2026-12-07: switch to the Blender look and a new short story. "A college student gets bullied and rejected by
+his best friend because he's poor; then he has a choice: find work, gamble the last $100 he has, or risk it on trading.
+**Before every episode, analyse how the videos performed and use the results to keep making the video better.**"
+Night Shift Rules (horror, 2D) is archived below: Fernhill Gas stopped after fg01 by Samir's choice; its learnings still apply.
+
+**Format:** 9:16, 20 s, 30 fps, narrated, captions burned in, one vote per episode with **three options (A/B/C)** where the
+story offers three, else A/B. Episode = hook (0-1.5 s) -> 4-6 story shots -> peak moment ~11.5 s with the banner
+"A, B OR C? COMMENT NOW" -> vote card 13.6-18.4 s (`frames3d.vote_card`) -> 1 s clue rewatch -> 0.5 s loop into frame 1.
+**Look:** stylised 3D "toy figure" characters rendered in Blender/Cycles (`engine3d/lib3d.py`: `Char`, sets built from
+primitives, AgX colour, depth of field, motion blur, wet/glossy floors, soft area lights), 540x960 render upscaled to
+1080x1920 with a soft bloom (`engine/frames3d.py`). Bebas Neue captions, white with a **gold** highlight (`#ffcc33`);
+character lines captioned in quotes with their own tint (`fill`). Badge "NEW STORY · EP 1", then "EP n · YOU VOTED: X".
+**Pipeline:** `episodes/<slug>/scene3d.py` (sets, characters, `state(t)`, `SHOTS` with frame step 1 for fast motion and
+2 for calm shots) -> `tools/render3d.py <ep> stills ...` to check -> `tools/render3d.py <ep> frames` (~17-22 s per frame
+on this 2-core machine, resumable) -> `episode.py` draws the frames with `frames3d.draw` under the hook, captions, banner
+and vote card -> `tools/build.py` as usual (narration, 2D compositing over the frames, sound, mux).
+Budget: ~250-280 rendered frames per episode (~80-95 min). Reuse a rendered frame for the vote-card background and render
+the clue as one still.
+**Voices:** narrator `am_michael` (third person, short lines). Trent `am_puck`, Jay `am_liam`. New characters get a voice here.
+
+### Cast (original characters; one-line looks so every episode matches)
+- **Eli** (19, first-year at the fictional Halden College): brown skin, dark curly hair, faded grey hoodie, worn jeans,
+  grey sneakers with a split toe and silver duct tape. Kind, quiet. `Char('eli', skin='brown', hair='curly', top=(0.33, 0.34, 0.36), worn_shoes=True, seed=3)`
+- **Jay**: Eli's best friend since childhood, now in with the popular crowd. Light skin, short brown buzz cut, navy
+  jacket with cream sleeves, khakis, clean white sneakers. Guilty, not cruel.
+- **Trent**: the bully. Tall, pale, blond quiff, dark green jacket, black jeans, white sneakers. Films Eli on his phone.
+  Two hangers-on (red jacket / black jacket).
+- **Mom** (not shown yet): works double shifts back home. Her last $100 is in Eli's wallet with a note:
+  "FOR EMERGENCIES ONLY. PROMISE ME YOU WON'T DO WHAT YOUR DAD DID. LOVE YOU. - MOM" (Dad gambled; never shown).
+- Places: cafeteria (big daylight windows, tiled floor), locker hallway (blue-grey lockers, fluorescent panels), Eli's
+  dorm room at night (rain on the window, desk lamp, bed), Rosa's Diner (fictional) if he takes the job.
+
+### Story plan (votes bend it; 5-7 episodes)
+1. lh01: bullied, Jay walks away, Mom's last $100. Vote A job / B gamble / C trade.
+2. The voted path plays out honestly, with a new problem and a new choice: job -> exhausting night shift at Rosa's Diner,
+   the owner offers extra pay for something shady / Trent shows up as a customer; gamble -> he wins once ($200), then the
+   pull to go again; trade -> his $100 jumps to $160 overnight, then crashes. Each episode ends on its own vote.
+3-5. Consequences stack: money, Jay coming back or not, Trent's video going viral, Mom finding out.
+6-7. Finale vote decides the ending.
+
+### Guardrails for this story (hard rules, on top of the general ones below)
+- Fiction only, original characters, fictional college/diner/apps ("LUCKY SPIN", "NOVA COIN"): no real casinos, betting
+  sites, brokers, exchanges, coins, banks, brands or logos; the $100 note is a fictional design, never a real banknote.
+- Gambling and trading are shown honestly as risky: no "easy money" message, no strategies, odds, tips or links; a win is
+  never shown as a reliable way out, and losses have real consequences. Descriptions carry "Not financial advice."
+- Bullying is shown as wrong (no slurs, no violence beyond a knocked tray or a shove, no self-harm themes); Eli is never
+  humiliated for laughs, the camera stays on his side.
+- PG: no sexual content, drugs, weapons or graphic injury.
+
+### Learnings that carry over (see the data notes below)
+- The first 3 s decide reach: frame 1 is a person/face in motion toward the camera with the hook text; best TikTok 3 s
+  hold so far was 61% (ep003). Cut every <=2 s until 8 s.
+- YouTube is the channel that works (~1-1.8k views per Short, nearly all the votes). Judge each episode on YouTube first.
+- Each episode must stand alone for a cold viewer (data note 26-27): a new viewer understands it with no earlier episode.
+- TikTok's reach has been capped at ~250 views since 2026-12-03 regardless of format; test a manual app upload with a
+  trending sound before blaming the video.
+
+---
+# ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 
 **Format:** YouTube Shorts / TikTok / Instagram Reels, 9:16 1080×1920, 30 fps, 30–38 s, narrated, captions burned in.
 **Look (horror):** stylised 2D drawn in code (skia + `engine/horror.py`): near-black frames lit by a flashlight circle

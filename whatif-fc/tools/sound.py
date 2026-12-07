@@ -115,10 +115,12 @@ def riser(dur=2.0):
     return s * (tt / dur) ** 2 * 0.6
 
 
-# rain bed
+# rain bed ('rain' is a gain, or an envelope [[t, gain], ...])
+_rain = snd.get('rain', 1.0)
+_re = env(_rain, 0.0) if isinstance(_rain, list) else _rain
 for ch in (L, R):
-    ch += bp(rng.standard_normal(N), 600, 9000) * 0.05 * snd.get('rain', 1.0)
-    ch += bp(rng.standard_normal(N), 150, 600) * 0.025 * snd.get('rain', 1.0)
+    ch += bp(rng.standard_normal(N), 600, 9000) * 0.05 * _re
+    ch += bp(rng.standard_normal(N), 150, 600) * 0.025 * _re
 # crowd
 crowd = bp(rng.standard_normal(N), 250, 1800) + 0.5 * bp(rng.standard_normal(N), 120, 400)
 crowd /= np.abs(crowd).max()
@@ -182,6 +184,17 @@ for e in snd.get('events', []):
             fq = 1850 * (1 + 0.01 * k)
             tone = np.sin(2 * np.pi * fq * tt) + 0.45 * np.sin(2 * np.pi * fq * 2.76 * tt) + 0.25 * np.sin(2 * np.pi * fq * 5.4 * tt)
             add(tone * np.exp(-tt * 5) * 0.35 * (0.8 ** k), st + k * 0.16, g, pan)
+    elif ty == 'piano':   # soft arpeggiated piano: chords = [[midi, ...], ...], one chord per 'per' s until 'until'
+        tb, i, per = st, 0, float(e.get('per', 2.4))
+        chords = e['chords']
+        while tb < float(e['until']) - 0.05:
+            for k, m in enumerate(chords[i % len(chords)]):
+                fq = 440 * 2 ** ((m - 69) / 12)
+                tt = np.arange(int(min(3.5, float(e['until']) - tb + 0.6) * SR)) / SR
+                tone = np.sin(2 * np.pi * fq * tt) + 0.35 * np.sin(2 * np.pi * 2 * fq * tt) + 0.12 * np.sin(2 * np.pi * 3 * fq * tt)
+                tone *= np.exp(-tt * 1.6) * np.minimum(1, tt * 300) * (0.75 if k else 1.0)
+                add(lp(tone, 2800) * 0.22, tb + k * float(e.get('arp', 0.3)), g, 0.25 * (-1) ** k)
+            tb += per; i += 1
     elif ty == 'click':
         tt = np.arange(int(0.05 * SR)) / SR
         add(bp(rng.standard_normal(len(tt)), 1500, 8000) * np.exp(-tt * 120) * 0.8, st, g, pan)

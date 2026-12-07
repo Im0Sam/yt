@@ -31,12 +31,15 @@ log = json.loads(log_path.read_text())
 ep = next(e for e in log['episodes'] if e['slug'] == slug)
 posts = ep.get('posts', {})
 
+# the episode's own posts plus any extra cut of it (extra_posts: {slug: posts}), e.g. lh01's 60 s anime version;
+# one vote per person per platform across all of them
+_all = [posts] + list(ep.get('extra_posts', {}).values())
 ids = {
-    'youtube': posts.get('youtube', {}).get('video_id'),
-    'tiktok': posts.get('tiktok', {}).get('video_id'),
-    'instagram': posts.get('instagram', {}).get('media_id'),
+    'youtube': {str(p.get('youtube', {}).get('video_id')) for p in _all if p.get('youtube', {}).get('video_id')},
+    'tiktok': {str(p.get('tiktok', {}).get('video_id')) for p in _all if p.get('tiktok', {}).get('video_id')},
+    'instagram': {str(p.get('instagram', {}).get('media_id')) for p in _all if p.get('instagram', {}).get('media_id')},
 }
-own = {posts.get('instagram', {}).get('pinned_comment_id')} - {None}
+own = {p.get('instagram', {}).get('pinned_comment_id') for p in _all} - {None}
 
 
 def norm(s):
@@ -80,7 +83,7 @@ ignored = []
 for plat in ('youtube', 'tiktok', 'instagram'):
     tally = {k: 0 for k in OPTS}
     voters = {}
-    plat_rows = [r for r in rows.get(plat, []) if ids[plat] and str(r.get(VID[plat])) == str(ids[plat])]
+    plat_rows = [r for r in rows.get(plat, []) if str(r.get(VID[plat])) in ids[plat]]
     plat_rows.sort(key=lambda r: str(r.get(TS[plat]) or ''))
     for r in plat_rows:
         if r.get('comment_id') in own or r.get('comment_parent_id'):

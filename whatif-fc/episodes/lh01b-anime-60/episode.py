@@ -42,12 +42,12 @@ def phone_frame(c, cx, cy, w, h, scale=1.0):
 
 
 # ------------------------------------------------------------------ cafeteria
-def hook(c, t, f):            # 0-2.4 Trent laughing at his phone, then pointing; panel sits low under the hook text
-    cur = 'bully5' if t < 1.1 else 'bully4'
+def hook(c, t, f):            # 0-2.4 cold open on the conflict (data 2026-12-07): Maya, whole face, saying "Not here"
+    cur = 'friend3' if t < 1.45 else 'tickets6'     # then Eli's face as it lands; panel sits low under the hook text
     P.draw(c, EP, cur, 1.05, 0.5, 0.5, blur=18)
     tint(c, '#000000', 0.35)
     im = P.img(EP, cur)
-    st = 0.0 if t < 1.1 else 1.1
+    st = 0.0 if t < 1.45 else 1.45
     s = W / im.width() * (1.0 + 0.06 * math.exp(-(t - st) * 10) + 0.03 * ease(seg(t, 0, 2.4)))
     w, h = im.width() * s, im.height() * s
     y0 = H - h + 40
@@ -271,7 +271,8 @@ def vote(c, t, f):            # 54.5-58.7
     P.draw(c, EP, 'dorm6', 1.12 + 0.02 * lt, 0.47, 0.4, blur=10)
     c.drawRect(skia.Rect(-400, -400, W + 400, H + 400), paint('#000000', 0.45))
     F3.vote_card(c, t, lt, "HE HAS $100 LEFT.\nWHAT DOES HE DO?", [('A', 'FIND A JOB', '#1f6b3a'), ('B', 'GAMBLE IT', '#7a1010'),
-                                                                     ('C', 'TRADE IT', '#1c2a5a')])
+                                                                     ('C', 'TRADE IT', '#1c2a5a')],
+                 footer='FOLLOW SO YOU SEE EP 2', y=430)
     if lt < 1.6:
         ask_now(c, t, 1.0, text='A, B OR C? COMMENT NOW')
     return 0.1 * math.exp(-lt * 10)
@@ -283,8 +284,8 @@ def wrist(c, t, f):           # 58.7-59.6 the clue: she still wears the braided 
     return 0.1 * math.exp(-lt * 12)
 
 
-def loop(c, t, f):            # 59.6-60 back to Trent laughing
-    P.draw(c, EP, 'bully5', 1.12, 0.5, 0.38)
+def loop(c, t, f):            # 59.6-60 back into frame 1 (Maya)
+    P.draw(c, EP, 'friend3', 1.12, 0.5, 0.38)
     glitch(c, t, 0.4 * ease_in(seg(t, 59.75, 60.0)), seed=12)
     return 0.0
 

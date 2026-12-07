@@ -41,6 +41,8 @@ Skip counting if it was posted less than 20 h ago (then post nothing new today; 
    `python3 tools/votes.py episodes/<slug> <that file> --write`. Do not count by hand. It reads A/B/C (whatever options the
    episode's `choice` has) at the start of a comment or the option's words (`choice.keywords`), one vote per person per
    platform, totals all platforms; most votes wins, ties go to the option that won more platforms, then `choice.tie_break`.
+   An episode can have `extra_posts` (another cut of it, e.g. lh01's 60 s anime version `lh01b-anime-60`): votes.py
+   counts their comments too, so pull comments covering those video ids as well.
 3. Look at the "not counted" lines. If real votes used other words, add them to `choice.keywords` and run it again.
 4. If a platform's comments can't be read, count the others and say so in the report.
 

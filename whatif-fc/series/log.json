@@ -1412,6 +1412,36 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('does not meet the trial reel follower requirement', 2026-12-07). Posted as a normal Reel."
     }
+   },
+   "extra_posts": {
+    "lh01b-anime-60": {
+     "note": "60 s anime cut of Ep 1 from Samir's character panels, posted on Samir's request 2026-12-07 after an analysis (analytics.analysis-2026-12-07-anime60). Its comments count toward lh01's vote (tools/votes.py reads extra_posts). Video: whatif-fc/videos/lh01b-anime-60.mp4.",
+     "youtube": {
+      "video_id": "_MqD6CPdz7Q",
+      "url": "https://www.youtube.com/shorts/_MqD6CPdz7Q",
+      "posted": "2026-12-07",
+      "via": "buffer",
+      "buffer_post_id": "6b17040d9c330c6ae01a85ca",
+      "title": "Rejected for Being Poor. What Would You Do? | Last $100 Ep 1 #Shorts"
+     },
+     "tiktok": {
+      "video_id": "7716641028274392353",
+      "url": "https://tiktok.com/@cortex_creator/video/7716641028274392353",
+      "posted": "2026-12-07",
+      "via": "buffer",
+      "buffer_post_id": "6b1704101802dc2c710c1850",
+      "cover_offset_ms": 600
+     },
+     "instagram": {
+      "media_id": "18146259442719452",
+      "posted": "2026-12-07",
+      "via": "windsor",
+      "pinned_comment_id": "18105196766454708",
+      "cover_offset_ms": 600,
+      "trial": false,
+      "trial_note": "Posted as a normal Reel (Trial Reels refused for this account all week)."
+     }
+    }
    }
   }
  ],
@@ -2302,6 +2332,28 @@
     "Explicit follow ask: vote card footer 'FOLLOW SO YOU SEE EP 2' and the narrator says 'Comment A, B or C. Then follow for episode two.' Motivated by ~0 follows per episode.",
     "Searchable anime framing: title leads with the conflict, hashtags #anime #animestory #storytime, captions name 'Anime college story.'; loop now returns to Maya's face (frame 1)."
    ]
+  },
+  "lh01-hundred-left": {
+   "checked": "2026-12-07 19:05 UTC (~1.5 h, early)",
+   "tiktok": {
+    "video_id": "7716617525248675111",
+    "views": 156,
+    "avg_watch_s": 4.24,
+    "full_watch_rate": 0.0377,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 117,
+    "avg_watch_s": 7.0,
+    "skip_rate_3s": 0.371,
+    "likes": 0,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0
+   }
   }
  }
 }

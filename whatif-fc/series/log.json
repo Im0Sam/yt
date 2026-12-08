@@ -208,7 +208,8 @@
     }
    ],
    "canon": [
-    "lh01 (posted 2026-12-07): in the Halden College cafeteria Trent knocks Eli's lunch tray; in the locker hallway Trent films him ('Nice shoes, charity case.'), his grey sneakers split and taped; Jay looks away: 'Not here, Eli. People are watching.' That night in his dorm (rain) Eli opens his wallet: Mom's last $100 and her note 'FOR EMERGENCIES ONLY. PROMISE ME YOU WON'T DO WHAT YOUR DAD DID. LOVE YOU. - MOM'. On his phone: a job listing, LUCKY SPIN ('DOUBLE YOUR $100, TONIGHT ONLY') and a trading app. He looks up: 'What would you do?' Vote: A find a job / B gamble it / C trade it."
+    "lh01 (posted 2026-12-07): in the Halden College cafeteria Trent knocks Eli's lunch tray; in the locker hallway Trent films him ('Nice shoes, charity case.'), his grey sneakers split and taped; Jay looks away: 'Not here, Eli. People are watching.' That night in his dorm (rain) Eli opens his wallet: Mom's last $100 and her note 'FOR EMERGENCIES ONLY. PROMISE ME YOU WON'T DO WHAT YOUR DAD DID. LOVE YOU. - MOM'. On his phone: a job listing, LUCKY SPIN ('DOUBLE YOUR $100, TONIGHT ONLY') and a trading app. He looks up: 'What would you do?' Vote: A find a job / B gamble it / C trade it.",
+    "lh02-c-trade-it (posted 2026-12-08, viewers voted C): Eli traded the $100 on NOVA COIN (fictional app). At dawn it showed $160.40 (+60.4% overnight); he walked the locker hall smiling while Trent's crew watched; Jay stepped back in: 'Hey, Eli... we good?'. At lunch his phone buzzed: $97.20, then $52.10 (-67%). Then Mom texted: 'STILL HAVE THE $100 SAFE? WORKING A DOUBLE TONIGHT. LOVE YOU'. He looked up: 'What would you do?' Vote: A sell it / B hold it / C borrow from Jay."
    ]
   }
  ],
@@ -1490,7 +1491,7 @@
    "ep": "lh02",
    "slug": "lh02-c-trade-it",
    "arc": "s1-last-hundred",
-   "status": "ready",
+   "status": "posted",
    "built": "2026-12-08",
    "duration_s": 20.0,
    "engine": "blender",
@@ -1535,7 +1536,35 @@
    },
    "note": "Viewers voted C (TRADE IT). Blender, 259 rendered frames. Frame 1: dawn in the dorm, Eli hunched over his phone (green glow) jolts up toward the lens at 0.25 s, hook '$100 TO $160. / OVERNIGHT.', badge 'EP 2 · YOU VOTED: C'. Shots: POV NOVA COIN $160.40 +60.4% (desk), Eli walking down the locker hall toward the camera smiling while Trent's crew turn to watch, Jay steps back in ('Hey, Eli... we good?'), lunch: the phone buzzes and his smile drops, POV crash $97.20 -> $52.10 (-67%), Mom's text 'STILL HAVE THE $100 SAFE? WORKING A DOUBLE TONIGHT. LOVE YOU' (clue), Eli looks up into the lens at 11.5 s ('A, B OR C? COMMENT NOW'), vote card A SELL IT / B HOLD IT / C BORROW FROM JAY + 'FOLLOW SO YOU SEE EP 3', Mom's text rewatch, loop. Cover 11.8 s.",
    "analysis_changes": "analytics.analysis-2026-12-08",
-   "vote_count_on_or_after": "2026-12-09"
+   "vote_count_on_or_after": "2026-12-09",
+   "posts": {
+    "youtube": {
+     "video_id": "mBCg5PAl5nw",
+     "url": "https://www.youtube.com/shorts/mBCg5PAl5nw",
+     "posted": "2026-12-08",
+     "via": "buffer",
+     "buffer_post_id": "6b185655ad2fbbd1dcca8401",
+     "title": "He Turned $100 Into $160 Overnight. Then... | Last $100 Ep 2 #Shorts"
+    },
+    "tiktok": {
+     "posted": "2026-12-08",
+     "via": "buffer",
+     "buffer_post_id": "6b18565c92559be2929584a6",
+     "cover_offset_ms": 11800,
+     "video_id": "7717012956470332705",
+     "url": "https://tiktok.com/@cortex_creator/video/7717012956470332705"
+    },
+    "instagram": {
+     "media_id": "18102277442222362",
+     "posted": "2026-12-08",
+     "via": "windsor",
+     "pinned_comment_id": "18137353501742177",
+     "cover_offset_ms": 11800,
+     "permalink": "https://www.instagram.com/reel/Dgsuh1VhCT5/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-08). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {

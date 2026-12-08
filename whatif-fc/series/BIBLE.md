@@ -57,6 +57,16 @@ the clue as one still.
 - Each episode must stand alone for a cold viewer (data note 26-27): a new viewer understands it with no earlier episode.
 - TikTok's reach has been capped at ~250 views since 2026-12-03 regardless of format; test a manual app upload with a
   trending sound before blaming the video.
+- **Data 2026-12-08 (lh01, ~24 h):** drama holds far better than horror: TikTok 3 s hold 35% (fg01 19%), avg watch 10.2 s
+  (51% of 20 s), IG skip 44% (fg01 60%). Reach unchanged (TikTok 255, IG 118; YouTube 12 views at ~8 h per Buffer,
+  unconfirmed). The 60 s anime cut lost everywhere (TikTok 3.35 s avg = 6%): **keep 20 s.** Still 69% -> 35% between 1 s
+  and 3 s, so from lh02 the hook is a **number that changes** ("$100 TO $160. / OVERNIGHT.") with a hard cut to the payoff
+  by 1.5 s, titles lead with the number + an open loop ("... Then..."), options are 2-3 words, vote card footer
+  "FOLLOW SO YOU SEE EP n+1". Votes: lh01 got 1 (TikTok, C).
+- **Phones in 3D (lh02):** `held_phone` + `hold()` in lh02's scene3d.py place a phone in Eli's hand(s) each frame with its
+  glow on his face; `pov_phone` builds the POV phone with swappable screens. NOVA COIN screens + Mom's text are in lh02's
+  textures.py. Brows: in `Char.pose`, positive `brow_tilt` reads ANGRY on screen, negative reads sad/worried.
+- **Mom texts** (lh02): "STILL HAVE THE $100 SAFE? WORKING A DOUBLE TONIGHT. LOVE YOU ♥". She doesn't know he traded it.
 
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)

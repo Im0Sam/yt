@@ -1,0 +1,513 @@
+{
+ "id": "lh02",
+ "slug": "lh02-c-trade-it",
+ "arc": "s1-last-hundred",
+ "title_internal": "Last $100, Ep 2 - C: Trade It",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 302,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 2 · YOU VOTED: C",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "$100 TO $160.",
+  "line2": "OVERNIGHT.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "A hundred became one sixty. Overnight.",
+   "caption": "$100 BECAME $160. OVERNIGHT.",
+   "hl": [
+    "$160."
+   ],
+   "anchor": 0.25,
+   "speed": 1.35
+  },
+  {
+   "text": "For one morning, he felt rich.",
+   "caption": "FOR ONE MORNING, HE FELT RICH.",
+   "hl": [
+    "RICH."
+   ],
+   "anchor": 2.95,
+   "speed": 1.3
+  },
+  {
+   "text": "Hey, Eli. We good?",
+   "caption": "\"HEY, ELI... WE GOOD?\"",
+   "hl": [
+    "GOOD?\""
+   ],
+   "anchor": 4.6,
+   "speed": 1.1,
+   "voice": "am_liam",
+   "fill": "#bfe0ff"
+  },
+  {
+   "text": "Then, at lunch.",
+   "caption": "THEN, AT LUNCH...",
+   "hl": [
+    "LUNCH..."
+   ],
+   "anchor": 6.3,
+   "speed": 1.3
+  },
+  {
+   "text": "It crashed.",
+   "caption": "IT CRASHED.",
+   "hl": [
+    "CRASHED."
+   ],
+   "anchor": 7.55,
+   "speed": 1.2
+  },
+  {
+   "text": "Fifty-two dollars left.",
+   "caption": "$52 LEFT.",
+   "hl": [
+    "$52"
+   ],
+   "anchor": 8.95,
+   "speed": 1.3
+  },
+  {
+   "text": "Then Mom texted.",
+   "caption": "THEN MOM TEXTED.",
+   "hl": [
+    "MOM"
+   ],
+   "anchor": 10.25,
+   "speed": 1.3
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.6,
+   "speed": 1.1
+  },
+  {
+   "text": "Sell it, hold it, or borrow from Jay?",
+   "caption": "SELL IT, HOLD IT, OR BORROW FROM JAY?",
+   "hl": [
+    "SELL",
+    "HOLD",
+    "BORROW"
+   ],
+   "anchor": 13.75,
+   "speed": 1.3
+  },
+  {
+   "text": "Comment A, B or C. Then follow for episode three.",
+   "caption": "COMMENT A, B OR C. FOLLOW FOR EP 3.",
+   "hl": [
+    "A,",
+    "B",
+    "C."
+   ],
+   "anchor": 15.75,
+   "speed": 1.45
+  },
+  {
+   "text": "Read Mom's text again.",
+   "caption": "READ MOM'S TEXT AGAIN.",
+   "hl": [
+    "TEXT"
+   ],
+   "anchor": 18.55,
+   "speed": 1.35
+  }
+ ],
+ "choice": {
+  "question": "He has $52 left. What does he do?",
+  "A": "SELL IT",
+  "B": "HOLD IT",
+  "C": "BORROW FROM JAY",
+  "keywords": {
+   "A": [
+    "SELL IT",
+    "SELL",
+    "SELL NOW",
+    "CASH OUT",
+    "SELL WHAT'S LEFT",
+    "TAKE THE LOSS",
+    "GET OUT"
+   ],
+   "B": [
+    "HOLD IT",
+    "HOLD",
+    "HODL",
+    "HOLD ON",
+    "WAIT",
+    "DIAMOND HANDS",
+    "KEEP IT"
+   ],
+   "C": [
+    "BORROW FROM JAY",
+    "BORROW",
+    "ASK JAY",
+    "JAY",
+    "LOAN",
+    "BUY MORE",
+    "BUY THE DIP"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": 0.0,
+  "crowd": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2.9,
+    0.0
+   ],
+   [
+    2.95,
+    0.1
+   ],
+   [
+    6.2,
+    0.12
+   ],
+   [
+    6.25,
+    0.16
+   ],
+   [
+    11.4,
+    0.08
+   ],
+   [
+    13.6,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2.9,
+    0.0
+   ],
+   [
+    2.95,
+    0.1
+   ],
+   [
+    6.2,
+    0.1
+   ],
+   [
+    6.21,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.08
+   ],
+   [
+    6.2,
+    0.1
+   ],
+   [
+    7.4,
+    0.25
+   ],
+   [
+    10.8,
+    0.3
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.35
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    6.2,
+    55.0
+   ],
+   [
+    7.4,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.25,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.35,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 1.6,
+    "gain": 0.5
+   },
+   {
+    "type": "piano",
+    "t": 1.6,
+    "until": 6.2,
+    "per": 1.6,
+    "arp": 0.12,
+    "chords": [
+     [
+      60,
+      64,
+      67,
+      72
+     ],
+     [
+      65,
+      69,
+      72,
+      77
+     ],
+     [
+      67,
+      71,
+      74,
+      79
+     ]
+    ],
+    "gain": 0.8
+   },
+   {
+    "type": "whoosh",
+    "t": 2.85,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "footsteps",
+    "t": 2.95,
+    "n": 10,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "whoosh",
+    "t": 4.35,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 6.15,
+    "gain": 0.3,
+    "dur": 0.5,
+    "lo": 2000,
+    "hi": 200
+   },
+   {
+    "type": "buzzer",
+    "t": 6.55,
+    "gain": 0.5,
+    "dur": 0.18,
+    "f": 180
+   },
+   {
+    "type": "buzzer",
+    "t": 6.8,
+    "gain": 0.5,
+    "dur": 0.18,
+    "f": 180
+   },
+   {
+    "type": "hit",
+    "t": 7.45,
+    "gain": 0.8,
+    "dur": 1.4,
+    "f": 50,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 8.75,
+    "gain": 0.3,
+    "dur": 0.2,
+    "lo": 3000,
+    "hi": 600
+   },
+   {
+    "type": "thump",
+    "t": 8.85,
+    "gain": 0.4,
+    "dur": 0.3,
+    "f": 70
+   },
+   {
+    "type": "buzzer",
+    "t": 10.2,
+    "gain": 0.5,
+    "dur": 0.18,
+    "f": 200
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.6,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.4
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Turned $100 Into $160 Overnight. Then... | Last $100 Ep 2",
+  "description": "Viewers voted C, so Eli traded his mom's last $100. Overnight it became $160, and even his old best friend Jay came back. Then at lunch it crashed to $52, and Mom texted.\nLast $100, Episode 2. YOU decide what he does next.\nFictional story. Animated, original characters. Fictional app. Not financial advice.\n\nComment A (sell it), B (hold it) or C (borrow from Jay). Most votes decides Episode 3 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#moneylesson",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#moneylesson",
+   "#reels"
+  ],
+  "tags": [
+   "last 100 dollars",
+   "animated story",
+   "you decide",
+   "college story",
+   "choices",
+   "3d animation",
+   "short story",
+   "money lesson"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Eli traded his mom's last $100. Overnight it became $160. Then it crashed to $52, and Mom texted.",
+  "cover_offset_ms": 11800,
+  "pinned_comment": "Read Mom's text at 0:18 👀 Then vote: A = SELL IT, B = HOLD IT, C = BORROW FROM JAY. Most votes decides Episode 3. Follow so you don't miss what Eli does."
+ }
+}

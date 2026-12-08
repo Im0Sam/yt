@@ -200,6 +200,11 @@
      "ep": "lh01",
      "slug": "lh01-hundred-left",
      "beat": "Cafeteria: Trent knocks Eli's lunch tray. Hallway: Trent films him ('Nice shoes, charity case.'), split taped shoes. Jay: 'Not here, Eli. People are watching.' Dorm at night, rain: Mom's last $100 and her note. Phone: job / lucky spin / trading app. Eli looks up: 'What would you do?' Vote A find a job / B gamble it / C trade it."
+    },
+    {
+     "ep": "lh02",
+     "slug": "lh02-c-trade-it",
+     "beat": "Voted C: he trades the $100 on NOVA COIN; overnight it's $160 and he walks the hall smiling; Jay comes back ('Hey, Eli... we good?'); at lunch it crashes to $52; Mom texts 'Still have the $100 safe?'. Vote A sell it / B hold it / C borrow from Jay."
     }
    ],
    "canon": [
@@ -1442,7 +1447,95 @@
       "trial_note": "Posted as a normal Reel (Trial Reels refused for this account all week)."
      }
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "C": 1,
+    "result": "C",
+    "decided_by": "most votes",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "comments_read": 1,
+      "counted": true
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "comments_read": 2,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-08 17:36 UTC",
+    "options": {
+     "A": "FIND A JOB",
+     "B": "GAMBLE IT",
+     "C": "TRADE IT"
+    },
+    "note": "Only 1 vote in total (TikTok 'trade it' on lh01). YouTube comments for lh01/lh01b were not readable in Windsor (its YouTube data had no rows for 2026-12-06/07 posts); Buffer showed 0 YouTube comments at ~8 h. Instagram: only our pinned comments."
    }
+  },
+  {
+   "ep": "lh02",
+   "slug": "lh02-c-trade-it",
+   "arc": "s1-last-hundred",
+   "status": "ready",
+   "built": "2026-12-08",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "lh01-hundred-left",
+   "branch": "C",
+   "video": "whatif-fc/videos/lh02-c-trade-it.mp4",
+   "choice": {
+    "question": "He has $52 left. What does he do?",
+    "A": "SELL IT",
+    "B": "HOLD IT",
+    "C": "BORROW FROM JAY",
+    "keywords": {
+     "A": [
+      "SELL IT",
+      "SELL",
+      "SELL NOW",
+      "CASH OUT",
+      "SELL WHAT'S LEFT",
+      "TAKE THE LOSS",
+      "GET OUT"
+     ],
+     "B": [
+      "HOLD IT",
+      "HOLD",
+      "HODL",
+      "HOLD ON",
+      "WAIT",
+      "DIAMOND HANDS",
+      "KEEP IT"
+     ],
+     "C": [
+      "BORROW FROM JAY",
+      "BORROW",
+      "ASK JAY",
+      "JAY",
+      "LOAN",
+      "BUY MORE",
+      "BUY THE DIP"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "Viewers voted C (TRADE IT). Blender, 259 rendered frames. Frame 1: dawn in the dorm, Eli hunched over his phone (green glow) jolts up toward the lens at 0.25 s, hook '$100 TO $160. / OVERNIGHT.', badge 'EP 2 · YOU VOTED: C'. Shots: POV NOVA COIN $160.40 +60.4% (desk), Eli walking down the locker hall toward the camera smiling while Trent's crew turn to watch, Jay steps back in ('Hey, Eli... we good?'), lunch: the phone buzzes and his smile drops, POV crash $97.20 -> $52.10 (-67%), Mom's text 'STILL HAVE THE $100 SAFE? WORKING A DOUBLE TONIGHT. LOVE YOU' (clue), Eli looks up into the lens at 11.5 s ('A, B OR C? COMMENT NOW'), vote card A SELL IT / B HOLD IT / C BORROW FROM JAY + 'FOLLOW SO YOU SEE EP 3', Mom's text rewatch, loop. Cover 11.8 s.",
+   "analysis_changes": "analytics.analysis-2026-12-08",
+   "vote_count_on_or_after": "2026-12-09"
   }
  ],
  "accounts": {
@@ -2334,26 +2427,93 @@
    ]
   },
   "lh01-hundred-left": {
-   "checked": "2026-12-07 19:05 UTC (~1.5 h, early)",
+   "checked": "2026-12-08 17:40 UTC (~24 h; YouTube from Buffer metrics updated 2026-12-08 01:17 UTC = ~7.7 h; Windsor's YouTube data had no row for lh01 yet)",
+   "youtube": {
+    "views": 12,
+    "views_note": "Buffer snapshot at ~7.7 h",
+    "likes": 0,
+    "comments": 0
+   },
    "tiktok": {
     "video_id": "7716617525248675111",
-    "views": 156,
-    "avg_watch_s": 4.24,
-    "full_watch_rate": 0.0377,
-    "likes": 7,
+    "views": 255,
+    "avg_watch_s": 10.23,
+    "full_watch_rate": 0.03,
+    "retention": {
+     "1s": 0.69,
+     "2s": 0.5,
+     "3s": 0.35,
+     "5s": 0.2,
+     "8s": 0.12,
+     "11s": 0.09,
+     "19s": 0.04
+    },
+    "likes": 13,
+    "comments": 1,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "views": 118,
+    "avg_watch_s": 6.98,
+    "skip_rate_3s": 0.439,
+    "likes": 0,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 0.0,
+    "tiktok_comments": 3.9,
+    "instagram_comments": 0.0,
+    "shares_all": 0.0
+   },
+   "takeaway": "Best hold since the football arc: TikTok 3 s hold 35% (fg01 19%), avg watch 10.2 s = 51% of 20 s (horror 4.0-5.8 s), IG skip 44% (fg01 60%). Reach unchanged (TikTok ~250 cap, IG ~120) and YouTube barely started (12 views at ~8 h). 1 vote (TikTok, 'trade it')."
+  },
+  "lh01b-anime-60": {
+   "checked": "2026-12-08 17:40 UTC (~22.5 h; YouTube from Buffer at ~6 h)",
+   "youtube": {
+    "views": 1,
+    "views_note": "Buffer snapshot at ~6 h",
+    "likes": 0,
+    "comments": 0
+   },
+   "tiktok": {
+    "video_id": "7716641028274392353",
+    "views": 216,
+    "avg_watch_s": 3.35,
+    "full_watch_rate": 0.0045,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "new_followers": 0
    },
    "instagram": {
-    "views": 117,
-    "avg_watch_s": 7.0,
-    "skip_rate_3s": 0.371,
+    "views": 3,
+    "avg_watch_s": 2.81,
+    "skip_rate_3s": 1.0,
     "likes": 0,
     "comments": 1,
     "comments_note": "only our pinned comment",
     "shares": 0
-   }
+   },
+   "takeaway": "The 60 s cut lost to the 20 s cut everywhere: TikTok avg 3.35 s (6% of 60 s) vs 10.2 s, full watches 0.45% vs 3%; Instagram 3 views (second Reel within 90 min of the first). Keep 20 s."
+  },
+  "analysis-2026-12-08": {
+   "findings": [
+    "Human drama holds far better than horror on the same account: lh01 TikTok 3 s hold 35% vs fg01 19% (ns-era 26-36%), avg watch 10.2 s (51% of 20 s) vs 4.0-5.8 s; Instagram skip 44% vs 48-60%.",
+    "Still half the TikTok viewers leave between 1 s (69%) and 3 s (35%): the hook text ('$100 LEFT. / BROKE. BULLIED.') states a situation but promises nothing.",
+    "Reach did not move: TikTok 255 views (same ~250 cap since 2026-12-03), Instagram 118. YouTube showed only 12 views at ~8 h (Buffer) vs fg01 364 at ~4 h; Windsor has no YouTube rows for 12-06/12-07 posts yet, so this is unconfirmed.",
+    "The 60 s anime cut underperformed: TikTok 216 views, 3.35 s avg (6%), Instagram 3 views. 20 s stays the format.",
+    "Votes: 1 in total (TikTok 'trade it') on ~600 views over six posts; 0 shares, 0 follows anywhere."
+   ],
+   "changes_for_next": [
+    "Hook = a number that changes, as a curiosity gap: '$100 TO $160. / OVERNIGHT.' with Eli jolting toward the lens at 0.25 s and a hard cut to the phone payoff at 1.5 s (motivated by TikTok 69% -> 35% between 1 s and 3 s on lh01).",
+    "Title leads with the number and an open loop: 'He Turned $100 Into $160 Overnight. Then... | Last $100 Ep 2' (motivated by YouTube 12 views at ~8 h on lh01's statement title).",
+    "Short two-word options (SELL IT / HOLD IT / BORROW FROM JAY) plus a follow ask on the vote card ('FOLLOW SO YOU SEE EP 3') and in the VO (1 vote and 0 follows on ~600 views)."
+   ],
+   "run_note": "Scheduled run 2026-12-08: vote counted C (1 vote, TikTok); built lh02-c-trade-it in Blender with these changes."
   }
  }
 }

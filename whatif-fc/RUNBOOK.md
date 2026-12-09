@@ -89,13 +89,17 @@ Account and channel ids are in `series/log.json` → `accounts`. Two connectors 
    Samir sometimes posts TikTok by hand. If the episode is already there, record it and skip that platform.
 4. Its video URL is `https://raw.githubusercontent.com/Im0Sam/yt/main/whatif-fc/videos/<slug>.mp4`; `curl -sI` must return
    200 with the same content-length as the local file. Metadata comes from `episodes/<slug>/script.json` → `publish`.
+   - **Buffer media (since 2026-12-09):** `create_post` only takes `assets [{video:{id}}]`. First `upload_asset` with
+     `url` = the raw URL (check `list_assets` until `ready`), then attach the id (same id for YouTube and TikTok). If
+     `upload_asset` says the connector needs more permissions, Samir must reconnect Buffer: mark YouTube `PENDING` and
+     send TikTok by hand (below).
    - **YouTube (Buffer)**: channel `accounts.buffer.channels.youtube`, `text` = publish.description,
-     `assets [{video:{url}}]`, `metadata.youtube {type "short", title: publish.title + " #Shorts" (100 characters or fewer),
+     `assets [{video:{id, metadata:{thumbnailOffset}}}]`, `metadata.youtube {type "short", title: publish.title + " #Shorts" (100 characters or fewer),
      categoryId "1", madeForKids false, privacy "public", isAiGenerated false}`.
    - **TikTok (Buffer)**: channel `accounts.buffer.channels.tiktok`, `text` = "A, B or C? 👇 Most votes decides Episode n+1."
      (or "A or B? 👇 ..." for two options) + publish.genre + publish.hook + "A = ..., B = ..., C = ..." + "Send this to
      the friend who'd pick B 👀" + "Fictional story, original characters. Not financial advice." + publish.hashtags
-     (2200 characters or fewer), `assets [{video:{url, metadata:{thumbnailOffset: publish.cover_offset_ms}}}]`,
+     (2200 characters or fewer), `assets [{video:{id, metadata:{thumbnailOffset: publish.cover_offset_ms}}}]`,
      `metadata.tiktok {title: publish.title}`.
    - **Instagram (Windsor)**: `connector "instagram"`, `action "create_video_post"`, params `video_url`, `caption` (same
      first line, then description + publish.hashtags_instagram, 2200 characters or fewer), `share_to_feed true`,

@@ -67,6 +67,16 @@ the clue as one still.
   glow on his face; `pov_phone` builds the POV phone with swappable screens. NOVA COIN screens + Mom's text are in lh02's
   textures.py. Brows: in `Char.pose`, positive `brow_tilt` reads ANGRY on screen, negative reads sad/worried.
 - **Mom texts** (lh02): "STILL HAVE THE $100 SAFE? WORKING A DOUBLE TONIGHT. LOVE YOU ♥". She doesn't know he traded it.
+- **Data 2026-12-09 (lh02, ~22 h):** the number hook lifted TikTok 1 s 69% -> 78% and 2 s 50% -> 56%, then half left
+  between 2 s and 3 s (56% -> 28%) on the static POV phone screen at 1.5-2.9 s; after 5 s it held better than lh01 (8 s
+  17% vs 12%, full watch 7.8% vs 3%). IG flat (120 views, skip 43%). **YouTube has collapsed since the switch:** lh01 23
+  views at ~32 h, lh02 38 at ~6 h (Buffer), vs 454-1,218 for the last horror Shorts. 0 votes on lh02 (three options),
+  so it went to the tie-break (A, SELL IT). **From lh03: no object/phone-screen shot before 5 s** (the 1.5 s cut is a
+  person moving toward the camera; numbers live in the hook text and captions), **two options (A/B)** with short personal
+  stakes, and YouTube titles lead with the emotional stake + the villain, not the money.
+- **lh03 props:** Trent's post on CLIPZ (fictional video app, `@TRENT.V`, "BROKE BOY LOST HIS MOM'S $100 LOL", views
+  2.1K -> 9.8K -> 31K); top comment `ROSAS_DINER: WE'RE HIRING. ASK FOR ROSA.` (the clue that sets up Rosa's Diner);
+  Mom's incoming call with "3 MISSED CALLS". Eli now has $52.10 (sold), Jay laughed along with Trent's crew.
 
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)

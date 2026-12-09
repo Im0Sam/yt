@@ -1,0 +1,530 @@
+{
+ "id": "lh03",
+ "slug": "lh03-a-sell-it",
+ "arc": "s1-last-hundred",
+ "title_internal": "Last $100, Ep 3 - A: Sell It (tie-break)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 303,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 3 · OPTION A: SELL IT",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HE LOST $48.",
+  "line2": "THEN IT WENT VIRAL.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "He lost forty-eight dollars. Then it went viral.",
+   "caption": "HE LOST $48. THEN IT WENT VIRAL.",
+   "hl": [
+    "$48.",
+    "VIRAL."
+   ],
+   "anchor": 0.25,
+   "speed": 1.4
+  },
+  {
+   "text": "Lost it all, charity case?",
+   "caption": "\"LOST IT ALL, CHARITY CASE?\"",
+   "hl": [
+    "CHARITY"
+   ],
+   "anchor": 2.2,
+   "speed": 1.2,
+   "voice": "am_puck",
+   "fill": "#ffb0a0"
+  },
+  {
+   "text": "And Jay laughed.",
+   "caption": "AND JAY... LAUGHED.",
+   "hl": [
+    "LAUGHED."
+   ],
+   "anchor": 3.55,
+   "speed": 1.2
+  },
+  {
+   "text": "That night, Trent posted it.",
+   "caption": "THAT NIGHT, TRENT POSTED IT.",
+   "hl": [
+    "POSTED"
+   ],
+   "anchor": 4.7,
+   "speed": 1.3
+  },
+  {
+   "text": "Two thousand views. Ten thousand. Thirty-one thousand.",
+   "caption": "2K... 10K... 31K VIEWS.",
+   "hl": [
+    "31K"
+   ],
+   "anchor": 6.3,
+   "speed": 1.45
+  },
+  {
+   "text": "Then his phone rang.",
+   "caption": "THEN HIS PHONE RANG.",
+   "hl": [
+    "RANG."
+   ],
+   "anchor": 8.35,
+   "speed": 1.25
+  },
+  {
+   "text": "It was Mom.",
+   "caption": "IT WAS MOM.",
+   "hl": [
+    "MOM."
+   ],
+   "anchor": 9.9,
+   "speed": 1.1
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.6,
+   "speed": 1.1
+  },
+  {
+   "text": "Tell her the truth, or hide it?",
+   "caption": "TELL HER THE TRUTH, OR HIDE IT?",
+   "hl": [
+    "TELL",
+    "HIDE"
+   ],
+   "anchor": 13.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Comment A or B. Then follow for episode four.",
+   "caption": "COMMENT A OR B. FOLLOW FOR EP 4.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.75,
+   "speed": 1.4
+  },
+  {
+   "text": "Read the top comment.",
+   "caption": "READ THE TOP COMMENT.",
+   "hl": [
+    "TOP"
+   ],
+   "anchor": 18.55,
+   "speed": 1.35
+  }
+ ],
+ "choice": {
+  "question": "Mom is calling. What does he do?",
+  "A": "TELL HER",
+  "B": "HIDE IT",
+  "keywords": {
+   "A": [
+    "TELL HER",
+    "TELL HER THE TRUTH",
+    "TELL MOM",
+    "TELL",
+    "TRUTH",
+    "THE TRUTH",
+    "ANSWER",
+    "ANSWER IT",
+    "PICK UP",
+    "BE HONEST",
+    "HONEST"
+   ],
+   "B": [
+    "HIDE IT",
+    "HIDE",
+    "LIE",
+    "IGNORE",
+    "IGNORE IT",
+    "DECLINE",
+    "DON'T ANSWER",
+    "DONT ANSWER",
+    "KEEP IT SECRET",
+    "SECRET"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    4.55,
+    0.0
+   ],
+   [
+    4.6,
+    0.5
+   ],
+   [
+    13.6,
+    0.45
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.12
+   ],
+   [
+    4.55,
+    0.14
+   ],
+   [
+    4.6,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.1
+   ],
+   [
+    4.55,
+    0.1
+   ],
+   [
+    4.6,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.14
+   ],
+   [
+    3.0,
+    0.2
+   ],
+   [
+    4.6,
+    0.18
+   ],
+   [
+    8.2,
+    0.25
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.35
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    4.6,
+    49.0
+   ],
+   [
+    8.2,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.25,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.35,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "footsteps",
+    "t": 1.5,
+    "n": 5,
+    "step": 0.24,
+    "gain": 0.4
+   },
+   {
+    "type": "thump",
+    "t": 2.6,
+    "gain": 0.35,
+    "dur": 0.25,
+    "f": 80
+   },
+   {
+    "type": "whoosh",
+    "t": 2.95,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 4.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 2000,
+    "hi": 200
+   },
+   {
+    "type": "buzzer",
+    "t": 5.2,
+    "gain": 0.45,
+    "dur": 0.18,
+    "f": 180
+   },
+   {
+    "type": "buzzer",
+    "t": 5.9,
+    "gain": 0.45,
+    "dur": 0.18,
+    "f": 180
+   },
+   {
+    "type": "click",
+    "t": 6.2,
+    "gain": 0.5
+   },
+   {
+    "type": "click",
+    "t": 6.8,
+    "gain": 0.4
+   },
+   {
+    "type": "thump",
+    "t": 6.9,
+    "gain": 0.3,
+    "dur": 0.2,
+    "f": 90
+   },
+   {
+    "type": "click",
+    "t": 7.45,
+    "gain": 0.4
+   },
+   {
+    "type": "thump",
+    "t": 7.55,
+    "gain": 0.35,
+    "dur": 0.2,
+    "f": 80
+   },
+   {
+    "type": "hit",
+    "t": 7.6,
+    "gain": 0.6,
+    "dur": 1.2,
+    "f": 55,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 8.15,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 3000,
+    "hi": 600
+   },
+   {
+    "type": "buzzer",
+    "t": 9.3,
+    "gain": 0.5,
+    "dur": 0.5,
+    "f": 200
+   },
+   {
+    "type": "buzzer",
+    "t": 10.2,
+    "gain": 0.5,
+    "dur": 0.5,
+    "f": 200
+   },
+   {
+    "type": "buzzer",
+    "t": 11.1,
+    "gain": 0.5,
+    "dur": 0.5,
+    "f": 200
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.4,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.4
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "buzzer",
+    "t": 12.0,
+    "gain": 0.35,
+    "dur": 0.5,
+    "f": 200
+   },
+   {
+    "type": "buzzer",
+    "t": 12.9,
+    "gain": 0.35,
+    "dur": 0.5,
+    "f": 200
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Lost Half His Mom's Money. Then the Bully Posted It | Last $100 Ep 3",
+  "description": "Eli sold his crashing coin and lost $48 of his mom's last $100. Then Trent filmed him, his old best friend Jay laughed, and by midnight 31,000 people had seen it. Then Mom called.\nLast $100, Episode 3. YOU decide what he does next.\nFictional story. Animated, original characters. Fictional apps. Not financial advice.\n\nComment A (tell her the truth) or B (hide it). Most votes decides Episode 4 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#bullying",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#bullying",
+   "#reels"
+  ],
+  "tags": [
+   "last 100 dollars",
+   "animated story",
+   "you decide",
+   "college story",
+   "choices",
+   "3d animation",
+   "short story",
+   "bullying story"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Eli lost $48 of his mom's last $100. Trent posted it, Jay laughed, and 31,000 people watched. Then Mom called.",
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Read the top comment at 0:18 👀 Then vote: A = TELL HER, B = HIDE IT. Most votes decides Episode 4. Follow so you don't miss what Eli does."
+ }
+}

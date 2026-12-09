@@ -205,6 +205,11 @@
      "ep": "lh02",
      "slug": "lh02-c-trade-it",
      "beat": "Voted C: he trades the $100 on NOVA COIN; overnight it's $160 and he walks the hall smiling; Jay comes back ('Hey, Eli... we good?'); at lunch it crashes to $52; Mom texts 'Still have the $100 safe?'. Vote A sell it / B hold it / C borrow from Jay."
+    },
+    {
+     "ep": "lh03",
+     "slug": "lh03-a-sell-it",
+     "beat": "Vote tied, tie-break A: he sold at $52.10 (lost $48). Trent films him in the hall ('Lost it all, charity case?'), Jay laughs along, that night Trent's post hits 31K views; top comment: Rosa's Diner is hiring. Mom calls (3 missed calls). Vote A tell her / B hide it."
     }
    ],
    "canon": [
@@ -1564,7 +1569,91 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-08). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "comments_read": 0,
+      "counted": true
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-09 17:36 UTC",
+    "options": {
+     "A": "SELL IT",
+     "B": "HOLD IT",
+     "C": "BORROW FROM JAY"
+    },
+    "note": "No votes on any platform (counted ~22.5 h after posting). Windsor had no YouTube rows for lh02 yet; Buffer showed 0 YouTube comments at ~6 h. Instagram: only our pinned comment. Decided by tie_break A (SELL IT)."
    }
+  },
+  {
+   "ep": "lh03",
+   "slug": "lh03-a-sell-it",
+   "arc": "s1-last-hundred",
+   "status": "ready",
+   "built": "2026-12-09",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "lh02-c-trade-it",
+   "branch": "A",
+   "video": "whatif-fc/videos/lh03-a-sell-it.mp4",
+   "choice": {
+    "question": "Mom is calling. What does he do?",
+    "A": "TELL HER",
+    "B": "HIDE IT",
+    "keywords": {
+     "A": [
+      "TELL HER",
+      "TELL HER THE TRUTH",
+      "TELL MOM",
+      "TELL",
+      "TRUTH",
+      "THE TRUTH",
+      "ANSWER",
+      "ANSWER IT",
+      "PICK UP",
+      "BE HONEST",
+      "HONEST"
+     ],
+     "B": [
+      "HIDE IT",
+      "HIDE",
+      "LIE",
+      "IGNORE",
+      "IGNORE IT",
+      "DECLINE",
+      "DON'T ANSWER",
+      "DONT ANSWER",
+      "KEEP IT SECRET",
+      "SECRET"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "lh02's vote tied 0-0-0, so the tie-break picked A (SELL IT). Blender, 259 rendered frames (~2 h 7 min). Frame 1: locker hallway, Eli slumped over his phone (red glow) snaps his head up into the lens at 0.25 s while the camera rushes in; hook 'HE LOST $48. / THEN IT WENT VIRAL.', badge 'EP 3 · OPTION A: SELL IT'. 1.5 s: over Eli's shoulder, Trent strides down the hall at him filming (REC), crew behind ('Lost it all, charity case?'). 3.0 s: Jay laughing along, then looking away. Dorm at night with rain; POV: Trent's CLIPZ post 'BROKE BOY LOST HIS MOM'S $100 LOL' 2.1K -> 9.8K -> 31K views; Eli's face in the phone light; the phone rings (green glow): INCOMING CALL MOM, 3 MISSED CALLS; Eli looks up into the lens at 11.5 s ('A OR B? COMMENT NOW'), two-option vote card A TELL HER / B HIDE IT + 'FOLLOW SO YOU SEE EP 4', rewatch the top comment ROSAS_DINER: WE'RE HIRING. ASK FOR ROSA. (clue), loop. Cover 12.5 s.",
+   "analysis_changes": "analytics.analysis-2026-12-09"
   }
  ],
  "accounts": {
@@ -2498,7 +2587,30 @@
     "instagram_comments": 0.0,
     "shares_all": 0.0
    },
-   "takeaway": "Best hold since the football arc: TikTok 3 s hold 35% (fg01 19%), avg watch 10.2 s = 51% of 20 s (horror 4.0-5.8 s), IG skip 44% (fg01 60%). Reach unchanged (TikTok ~250 cap, IG ~120) and YouTube barely started (12 views at ~8 h). 1 vote (TikTok, 'trade it')."
+   "takeaway": "Best hold since the football arc: TikTok 3 s hold 35% (fg01 19%), avg watch 10.2 s = 51% of 20 s (horror 4.0-5.8 s), IG skip 44% (fg01 60%). Reach unchanged (TikTok ~250 cap, IG ~120) and YouTube barely started (12 views at ~8 h). 1 vote (TikTok, 'trade it').",
+   "recheck-2026-12-09": {
+    "checked": "2026-12-09 17:45 UTC (~48 h)",
+    "youtube": {
+     "views": 23,
+     "likes": 0,
+     "comments": 0,
+     "note": "Buffer metrics updated 2026-12-09 01:16 UTC (~31.7 h); Windsor YouTube still has no row for it"
+    },
+    "tiktok": {
+     "views": 255,
+     "avg_watch_s": 10.23,
+     "comments": 1,
+     "shares": 0,
+     "new_followers": 0
+    },
+    "instagram": {
+     "views": 118,
+     "skip_rate_3s": 0.439,
+     "avg_watch_s": 6.98,
+     "shares": 0,
+     "saves": 0
+    }
+   }
   },
   "lh01b-anime-60": {
    "checked": "2026-12-08 17:40 UTC (~22.5 h; YouTube from Buffer at ~6 h)",
@@ -2543,6 +2655,69 @@
     "Short two-word options (SELL IT / HOLD IT / BORROW FROM JAY) plus a follow ask on the vote card ('FOLLOW SO YOU SEE EP 3') and in the VO (1 vote and 0 follows on ~600 views)."
    ],
    "run_note": "Scheduled run 2026-12-08: vote counted C (1 vote, TikTok); built lh02-c-trade-it in Blender with these changes."
+  },
+  "lh02-c-trade-it": {
+   "checked": "2026-12-09 17:45 UTC (~22.5 h; YouTube from Buffer metrics updated 2026-12-09 01:16 UTC = ~6 h; Windsor YouTube had no row for it yet)",
+   "youtube": {
+    "views": 38,
+    "views_note": "Buffer snapshot at ~6 h",
+    "likes": 1,
+    "comments": 0
+   },
+   "tiktok": {
+    "video_id": "7717012956470332705",
+    "views": 222,
+    "avg_watch_s": 5.12,
+    "full_watch_rate": 0.078,
+    "retention": {
+     "1s": 0.78,
+     "2s": 0.56,
+     "3s": 0.28,
+     "4s": 0.22,
+     "5s": 0.21,
+     "8s": 0.17,
+     "11s": 0.15,
+     "14s": 0.11,
+     "19s": 0.06,
+     "20s": 0.05
+    },
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "new_followers": 0
+   },
+   "instagram": {
+    "media_id": "18102277442222362",
+    "views": 120,
+    "avg_watch_s": 7.15,
+    "skip_rate_3s": 0.426,
+    "likes": 0,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "per_1k_views": {
+    "youtube_comments": 0.0,
+    "tiktok_comments": 0.0,
+    "instagram_comments": 0.0,
+    "shares_all": 0.0
+   },
+   "takeaway": "The number hook lifted TikTok 1 s 69%->78% and 2 s 50%->56%, then lost half between 2 s and 3 s (56%->28%) exactly on the static POV phone screen (1.5-2.9 s); after 5 s it held better (8 s 17% vs 12%, full watch 7.8% vs 3%). IG flat (skip 43%, 120 views). YouTube very low (38 at ~6 h). 0 votes."
+  },
+  "analysis-2026-12-09": {
+   "findings": [
+    "YouTube, the channel that used to carry the series, has collapsed since the switch to Last $100: lh01 23 views at ~32 h and lh02 38 at ~6 h (Buffer), vs 454-1,218 for the last horror Shorts (fg01, ns06-a, ns07-a per Windsor). Windsor has no YouTube rows for 12-07/12-08 posts yet, so this is Buffer's daily snapshot only.",
+    "TikTok: lh02's number hook beat lh01 in the first 2 s (1 s 78% vs 69%, 2 s 56% vs 50%) but lost half its viewers between 2 s and 3 s (56% -> 28%), on the 1.4 s static POV shot of the phone screen. From 5 s on it held better than lh01 (8 s 17% vs 12%, full watch 7.8% vs 3.0%). Views still capped at ~220-255.",
+    "Instagram flat: 120 views, skip 42.6% (lh01 43.9%), avg 7.2 s.",
+    "Votes: 0 on lh02 (lh01: 1). Three options with a long C ('BORROW FROM JAY') got no comments anywhere; 0 shares and 0 follows on all three platforms. lh02's vote went to the tie-break (A, SELL IT)."
+   ],
+   "changes_for_next": [
+    "No object shot before 5 s: the 1.5-3.0 s shot is a person moving toward the camera (Trent walking in, filming), and the money numbers sit in the hook text and captions instead of on a POV phone screen (TikTok 56% -> 28% between 2 s and 3 s on lh02's phone-screen shot).",
+    "Two options instead of three, short and personal: A TELL HER / B HIDE IT, asked as 'A OR B?' (0 votes on lh02's three options, 1 on lh01's; the horror lane's binary votes got up to 6).",
+    "YouTube title leads with the emotional stake and the villain instead of the money ('He Lost Half His Mom's Money. Then the Bully Posted It | Last $100 Ep 3'), and the cover is Eli's face at the peak (YouTube 23-38 views vs 454-1,218 for the last horror titles)."
+   ],
+   "run_note": "Scheduled run 2026-12-09: lh02 vote 0/0/0 -> tie-break A (SELL IT); building lh03-a-sell-it with these changes."
   }
  }
 }

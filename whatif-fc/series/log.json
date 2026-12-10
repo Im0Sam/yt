@@ -210,6 +210,11 @@
      "ep": "lh03",
      "slug": "lh03-a-sell-it",
      "beat": "Vote tied, tie-break A: he sold at $52.10 (lost $48). Trent films him in the hall ('Lost it all, charity case?'), Jay laughs along, that night Trent's post hits 31K views; top comment: Rosa's Diner is hiring. Mom calls (3 missed calls). Vote A tell her / B hide it."
+    },
+    {
+     "ep": "lh04",
+     "slug": "lh04-a-tell-her",
+     "beat": "Vote tied, tie-break A: he called Mom back and told her (on speaker): 'I'm not angry about the money. I'm scared you'll end up like your dad.' 'I'll fix it.' Next morning Rosa's Diner hires him ('Saw your video. Job's yours.'); his first table is Trent filming. Clue: Jay's tag on the staff board (LINE COOK). Vote A serve him / B walk out."
     }
    ],
    "canon": [
@@ -1658,9 +1663,9 @@
    "vote_count_on_or_after": "2026-12-10",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first).",
+    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else.",
+    "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else. 2026-12-10: no lh03 post on TikTok per Windsor tiktok_organic and Buffer; left as MANUAL (Samir's file from 12-09).",
     "instagram": {
      "media_id": "18139841050669936",
      "posted": "2026-12-09",
@@ -1671,7 +1676,83 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-09). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-10 17:36 UTC",
+    "options": {
+     "A": "TELL HER",
+     "B": "HIDE IT"
+    }
    }
+  },
+  {
+   "ep": "lh04",
+   "slug": "lh04-a-tell-her",
+   "arc": "s1-last-hundred",
+   "status": "building",
+   "built": "2026-12-10",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "lh03-a-sell-it",
+   "branch": "A",
+   "video": "whatif-fc/videos/lh04-a-tell-her.mp4",
+   "choice": {
+    "question": "His first table is Trent. What does he do?",
+    "A": "SERVE HIM",
+    "B": "WALK OUT",
+    "keywords": {
+     "A": [
+      "SERVE HIM",
+      "SERVE",
+      "SERVE IT",
+      "STAY",
+      "TAKE THE JOB",
+      "KEEP THE JOB",
+      "DO THE JOB",
+      "IGNORE HIM",
+      "BE THE BIGGER MAN",
+      "WORK"
+     ],
+     "B": [
+      "WALK OUT",
+      "WALK",
+      "LEAVE",
+      "QUIT",
+      "GO",
+      "WALK AWAY",
+      "GET OUT",
+      "NOPE"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "note": "lh03's vote tied 0-0 (Instagram only), so the tie-break picked A (TELL HER). Blender, 255 rendered frames. Frame 1: Eli on his dorm bed at night (rain) hunched over the phone on speaker; at 0.25 s his head snaps up into the lens while the camera rushes in; hook 'HE LOST MOM'S $48. / SO HE TOLD HER.', badge 'EP 4 · OPTION A: TELL HER'. 1.5 s: 'Mom... I lost it.' Mom on speaker (af_sarah, never shown): 'I'm not angry about the money.' / 'I'm scared you'll end up like your dad.' Eli: 'I'll fix it.' 7.4 s: next morning, Rosa's Diner (new set: checker floor, red counter and stools, menu board, window booth, NOW HIRING sign), Eli walks in (door bell). Rosa (new character) behind the counter: 'Saw your video. Job's yours.' Trent in a window booth with his crew raises his phone: 'Hey waiter! Charity case!' Eli looks into the lens at 11.5 s ('A OR B? COMMENT NOW'), vote card HIS FIRST TABLE IS TRENT: A SERVE HIM / B WALK OUT + 'FOLLOW SO YOU SEE EP 5', rewatch clue: the diner's staff board ROSA - OWNER / JAY - LINE COOK / NEW GUY (Jay works here too). Loop. Cover 12.5 s.",
+   "analysis_changes": "analytics.analysis-2026-12-10",
+   "vote_count_on_or_after": "2026-12-11"
   }
  ],
  "accounts": {
@@ -2628,6 +2709,22 @@
      "shares": 0,
      "saves": 0
     }
+   },
+   "update-2026-12-10": {
+    "youtube": {
+     "video_id": "JjHKYrJB5nw",
+     "views": 17,
+     "engaged_views": 5,
+     "source": "Windsor youtube"
+    },
+    "tiktok": {
+     "views": 255,
+     "avg_watch_s": 10.23
+    },
+    "instagram": {
+     "views": 118,
+     "skip_rate_3s": 0.439
+    }
    }
   },
   "lh01b-anime-60": {
@@ -2721,7 +2818,30 @@
     "instagram_comments": 0.0,
     "shares_all": 0.0
    },
-   "takeaway": "The number hook lifted TikTok 1 s 69%->78% and 2 s 50%->56%, then lost half between 2 s and 3 s (56%->28%) exactly on the static POV phone screen (1.5-2.9 s); after 5 s it held better (8 s 17% vs 12%, full watch 7.8% vs 3%). IG flat (skip 43%, 120 views). YouTube very low (38 at ~6 h). 0 votes."
+   "takeaway": "The number hook lifted TikTok 1 s 69%->78% and 2 s 50%->56%, then lost half between 2 s and 3 s (56%->28%) exactly on the static POV phone screen (1.5-2.9 s); after 5 s it held better (8 s 17% vs 12%, full watch 7.8% vs 3%). IG flat (skip 43%, 120 views). YouTube very low (38 at ~6 h). 0 votes.",
+   "update-2026-12-10": {
+    "checked": "2026-12-10 17:40 UTC (~46 h)",
+    "youtube": {
+     "views": 83,
+     "likes": 1,
+     "comments": 0,
+     "source": "Buffer metrics updated 2026-12-10 03:15 UTC; Windsor YouTube still has no row for it"
+    },
+    "tiktok": {
+     "views": 222,
+     "avg_watch_s": 5.12,
+     "full_watch_rate": 0.078,
+     "comments": 0,
+     "note": "unchanged since 12-09"
+    },
+    "instagram": {
+     "views": 120,
+     "skip_rate_3s": 0.426,
+     "avg_watch_s": 7.15,
+     "comments": 1,
+     "comments_note": "only our pinned comment"
+    }
+   }
   },
   "analysis-2026-12-09": {
    "findings": [
@@ -2736,6 +2856,34 @@
     "YouTube title leads with the emotional stake and the villain instead of the money ('He Lost Half His Mom's Money. Then the Bully Posted It | Last $100 Ep 3'), and the cover is Eli's face at the peak (YouTube 23-38 views vs 454-1,218 for the last horror titles)."
    ],
    "run_note": "Scheduled run 2026-12-09: lh02 vote 0/0/0 -> tie-break A (SELL IT); building lh03-a-sell-it with these changes."
+  },
+  "lh03-a-sell-it": {
+   "checked": "2026-12-10 17:40 UTC (~21.5 h after the Instagram post)",
+   "youtube": "not posted (Buffer upload_asset needs reconnect)",
+   "tiktok": "not posted (sent to Samir by hand on 12-09; no TikTok post found in Windsor tiktok_organic on 12-10)",
+   "instagram": {
+    "media_id": "18139841050669936",
+    "views": 124,
+    "avg_watch_s": 7.96,
+    "skip_rate_3s": 0.306,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "takeaway": "Best Instagram hold of the series: skip 30.6% (lh02 42.6%, lh01 43.9%), avg watch 7.96 s (lh02 7.15 s). The lh03 hook (a face snapping up into a rushing camera, a person walking at the lens by 1.5 s, no phone screen before 5 s) works. Reach unchanged (124). 0 votes."
+  },
+  "analysis-2026-12-10": {
+   "findings": [
+    "Instagram: lh03 held best of the series: skip 30.6% vs 42.6% (lh02) and 43.9% (lh01), avg watch 7.96 s vs 7.15 s. The change applied in lh03 (person moving at the lens in the first 1.5 s, no phone-screen shot before 5 s) is the likely cause.",
+    "Distribution, not the video, is the bottleneck: lh03 only reached Instagram (124 views) because Buffer's upload_asset still needs a reconnect (failed again on 12-10). The series' YouTube numbers stay tiny (lh01 17 views per Windsor, lh02 83 per Buffer at ~46 h) vs 454-1,263 for the horror Shorts.",
+    "Votes: 0 viewer votes on lh02 (3 options) and lh03 (2 options, Instagram only). Only 1 vote in the whole series (lh01, TikTok). lh03 went to its tie-break (A, TELL HER)."
+   ],
+   "changes_for_next": [
+    "No phone-screen POV shot anywhere in lh04: every shot is a face or a person (Mom is heard on speaker, never shown as a screen), extending the lh03 rule that cut Instagram skip from 42.6% to 30.6%.",
+    "A new, bright location revealed at 7.4 s (Rosa's Diner, morning, door bell) right where lh02's TikTok curve flattened at ~20% (6 s 20% -> 8 s 17%), so the second half has a fresh reason to keep watching.",
+    "The vote is about the villain, in two-word verbs: 'HIS FIRST TABLE IS TRENT. WHAT DOES HE DO?' A SERVE HIM / B WALK OUT, with Trent on screen right before the peak (0 votes on lh02/lh03's money and Mom questions)."
+   ]
   }
  }
 }

@@ -34,12 +34,20 @@ posts = ep.get('posts', {})
 # the episode's own posts plus any extra cut of it (extra_posts: {slug: posts}), e.g. lh01's 60 s anime version;
 # one vote per person per platform across all of them
 _all = [posts] + list(ep.get('extra_posts', {}).values())
+
+
+def _plat(p, name):
+    # a platform entry is a dict once posted; "PENDING" / "MANUAL" / "FAILED" strings mean no id yet
+    v = p.get(name)
+    return v if isinstance(v, dict) else {}
+
+
 ids = {
-    'youtube': {str(p.get('youtube', {}).get('video_id')) for p in _all if p.get('youtube', {}).get('video_id')},
-    'tiktok': {str(p.get('tiktok', {}).get('video_id')) for p in _all if p.get('tiktok', {}).get('video_id')},
-    'instagram': {str(p.get('instagram', {}).get('media_id')) for p in _all if p.get('instagram', {}).get('media_id')},
+    'youtube': {str(_plat(p, 'youtube').get('video_id')) for p in _all if _plat(p, 'youtube').get('video_id')},
+    'tiktok': {str(_plat(p, 'tiktok').get('video_id')) for p in _all if _plat(p, 'tiktok').get('video_id')},
+    'instagram': {str(_plat(p, 'instagram').get('media_id')) for p in _all if _plat(p, 'instagram').get('media_id')},
 }
-own = {p.get('instagram', {}).get('pinned_comment_id') for p in _all} - {None}
+own = {_plat(p, 'instagram').get('pinned_comment_id') for p in _all} - {None}
 
 
 def norm(s):

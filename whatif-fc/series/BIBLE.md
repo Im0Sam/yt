@@ -19,7 +19,8 @@ on this 2-core machine, resumable) -> `episode.py` draws the frames with `frames
 and vote card -> `tools/build.py` as usual (narration, 2D compositing over the frames, sound, mux).
 Budget: ~250-280 rendered frames per episode (~80-95 min). Reuse a rendered frame for the vote-card background and render
 the clue as one still.
-**Voices:** narrator `am_michael` (third person, short lines). Trent `am_puck`, Jay `am_liam`. New characters get a voice here.
+**Voices:** narrator `am_michael` (third person, short lines). Trent `am_puck`, Jay `am_liam`, Eli `am_eric` (from lh04), Mom `af_sarah`
+(heard on the phone only), Rosa `af_kore`. New characters get a voice here.
 
 ### Cast (original characters; one-line looks so every episode matches)
 - **Eli** (19, first-year at the fictional Halden College): brown skin, dark curly hair, faded grey hoodie, worn jeans,
@@ -30,6 +31,8 @@ the clue as one still.
   Two hangers-on (red jacket / black jacket).
 - **Mom** (not shown yet): works double shifts back home. Her last $100 is in Eli's wallet with a note:
   "FOR EMERGENCIES ONLY. PROMISE ME YOU WON'T DO WHAT YOUR DAD DID. LOVE YOU. - MOM" (Dad gambled; never shown).
+- **Rosa** (from lh04): owner of Rosa's Diner, fifties, warm but blunt. Tan skin, short salt-and-pepper hair with a small bun,
+  maroon top under a white apron, red name tag. `Char('rosa', skin='tan', hair='short', hair_col=(0.3, 0.28, 0.27), top=(0.4, 0.08, 0.1), top_kind='jacket', height=0.95, width=1.12, seed=7)` + apron/bun/tag (lh04 scene3d.py).
 - Places: cafeteria (big daylight windows, tiled floor), locker hallway (blue-grey lockers, fluorescent panels), Eli's
   dorm room at night (rain on the window, desk lamp, bed), Rosa's Diner (fictional) if he takes the job.
 
@@ -77,6 +80,17 @@ the clue as one still.
 - **lh03 props:** Trent's post on CLIPZ (fictional video app, `@TRENT.V`, "BROKE BOY LOST HIS MOM'S $100 LOL", views
   2.1K -> 9.8K -> 31K); top comment `ROSAS_DINER: WE'RE HIRING. ASK FOR ROSA.` (the clue that sets up Rosa's Diner);
   Mom's incoming call with "3 MISSED CALLS". Eli now has $52.10 (sold), Jay laughed along with Trent's crew.
+
+- **lh04 (Rosa's Diner):** set in lh04's scene3d.py (x = 300): black/white checker floor, red counter with chrome trim and 5 red
+  stools, menu board 'ROSA'S', pie case, coffee machine, window booth (red benches) on the left wall with the bright street
+  behind, front door with a NOW HIRING / ASK FOR ROSA sign, staff board on the right wall: ROSA - OWNER, **JAY - LINE COOK**
+  (clue: Jay works there too), NEW GUY ?. Mom now knows: 'I'm not angry about the money. I'm scared you'll end up like your dad.'
+  Eli works at Rosa's; his first table is Trent's booth (Trent filming again). Lighting that reads well: sun 110, pendants 38.
+- **Data 2026-12-10 (lh03, ~21 h, Instagram only):** skip 30.6% (best of the series; lh02 42.6%, lh01 43.9%), avg watch 7.96 s
+  (lh02 7.15 s): the face-into-the-lens hook with a person moving at the camera by 1.5 s and no phone screen before 5 s works.
+  Keep it, and from lh04 **no POV phone-screen shots at all** (calls on speaker, faces only). lh03 never reached YouTube/TikTok
+  (Buffer upload permission), so reach stays the bottleneck. 0 votes again: vote questions now name the villain
+  ('HIS FIRST TABLE IS TRENT') with two-word verb options.
 
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)

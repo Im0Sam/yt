@@ -14,8 +14,8 @@
   "badge_until": 2.6
  },
  "hook": {
-  "line1": "HE LOST MOM'S $48.",
-  "line2": "SO HE TOLD HER.",
+  "line1": "$48. GONE.",
+  "line2": "SO HE TOLD MOM.",
   "until": 1.45,
   "pulse_at": 0.25
  },

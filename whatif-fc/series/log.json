@@ -1713,7 +1713,7 @@
    "ep": "lh04",
    "slug": "lh04-a-tell-her",
    "arc": "s1-last-hundred",
-   "status": "building",
+   "status": "ready",
    "built": "2026-12-10",
    "duration_s": 20.0,
    "engine": "blender",
@@ -1750,7 +1750,7 @@
     },
     "tie_break": "A"
    },
-   "note": "lh03's vote tied 0-0 (Instagram only), so the tie-break picked A (TELL HER). Blender, 255 rendered frames. Frame 1: Eli on his dorm bed at night (rain) hunched over the phone on speaker; at 0.25 s his head snaps up into the lens while the camera rushes in; hook 'HE LOST MOM'S $48. / SO HE TOLD HER.', badge 'EP 4 · OPTION A: TELL HER'. 1.5 s: 'Mom... I lost it.' Mom on speaker (af_sarah, never shown): 'I'm not angry about the money.' / 'I'm scared you'll end up like your dad.' Eli: 'I'll fix it.' 7.4 s: next morning, Rosa's Diner (new set: checker floor, red counter and stools, menu board, window booth, NOW HIRING sign), Eli walks in (door bell). Rosa (new character) behind the counter: 'Saw your video. Job's yours.' Trent in a window booth with his crew raises his phone: 'Hey waiter! Charity case!' Eli looks into the lens at 11.5 s ('A OR B? COMMENT NOW'), vote card HIS FIRST TABLE IS TRENT: A SERVE HIM / B WALK OUT + 'FOLLOW SO YOU SEE EP 5', rewatch clue: the diner's staff board ROSA - OWNER / JAY - LINE COOK / NEW GUY (Jay works here too). Loop. Cover 12.5 s.",
+   "note": "lh03's vote tied 0-0 (Instagram only), so the tie-break picked A (TELL HER). Blender, 255 rendered frames (~1 h 33 min). Frame 1: Eli on his dorm bed at night (rain) hunched over the phone on speaker; at 0.25 s his head snaps up into the lens while the camera rushes in; hook '$48. GONE. / SO HE TOLD MOM.', badge 'EP 4 · OPTION A: TELL HER'. 1.5 s: 'Mom... I lost it.' Mom on speaker (af_sarah, never shown): 'I'm not angry about the money.' / 'I'm scared you'll end up like your dad.' Eli: 'I'll fix it.' 7.4 s: next morning, Rosa's Diner (new set: checker floor, red counter and stools, menu board, window booth, NOW HIRING sign), Eli walks in (door bell). Rosa (new character) behind the counter: 'Saw your video. Job's yours.' Trent in a window booth with his crew raises his phone: 'Hey waiter! Charity case!' Eli looks into the lens at 11.5 s ('A OR B? COMMENT NOW'), vote card HIS FIRST TABLE IS TRENT: A SERVE HIM / B WALK OUT + 'FOLLOW SO YOU SEE EP 5', rewatch clue: the diner's staff board ROSA - OWNER / JAY - LINE COOK / NEW GUY (Jay works here too). Loop. Cover 12.5 s.",
    "analysis_changes": "analytics.analysis-2026-12-10",
    "vote_count_on_or_after": "2026-12-11"
   }

@@ -221,7 +221,8 @@
     "lh01 (posted 2026-12-07): in the Halden College cafeteria Trent knocks Eli's lunch tray; in the locker hallway Trent films him ('Nice shoes, charity case.'), his grey sneakers split and taped; Jay looks away: 'Not here, Eli. People are watching.' That night in his dorm (rain) Eli opens his wallet: Mom's last $100 and her note 'FOR EMERGENCIES ONLY. PROMISE ME YOU WON'T DO WHAT YOUR DAD DID. LOVE YOU. - MOM'. On his phone: a job listing, LUCKY SPIN ('DOUBLE YOUR $100, TONIGHT ONLY') and a trading app. He looks up: 'What would you do?' Vote: A find a job / B gamble it / C trade it.",
     "lh02-c-trade-it (posted 2026-12-08, viewers voted C): Eli traded the $100 on NOVA COIN (fictional app). At dawn it showed $160.40 (+60.4% overnight); he walked the locker hall smiling while Trent's crew watched; Jay stepped back in: 'Hey, Eli... we good?'. At lunch his phone buzzed: $97.20, then $52.10 (-67%). Then Mom texted: 'STILL HAVE THE $100 SAFE? WORKING A DOUBLE TONIGHT. LOVE YOU'. He looked up: 'What would you do?' Vote: A sell it / B hold it / C borrow from Jay.",
     "lh03-a-sell-it (posted 2026-12-09 on Instagram; YouTube pending, TikTok sent to Samir; lh02's vote tied 0-0-0, tie-break A): Eli sold NOVA COIN at $52.10, losing $48 of Mom's $100. In the locker hallway Trent walked up filming him: 'Lost it all, charity case?'; behind Trent's crew, Jay laughed along, then saw Eli and looked away. That night (rain) Trent's post on CLIPZ, 'BROKE BOY LOST HIS MOM'S $100 LOL', climbed 2.1K -> 9.8K -> 31K views; the top comment: 'ROSAS_DINER: WE'RE HIRING. ASK FOR ROSA.' Then his phone rang: Mom (3 missed calls). He looked up: 'What would you do?' Vote: A tell her / B hide it.",
-    "lh04-a-tell-her (posted 2026-12-10 on Instagram; YouTube pending, TikTok sent to Samir; lh03's vote tied 0-0, tie-break A): that night Eli called Mom back on speaker: 'Mom... I lost it.' Mom (never shown): 'I'm not angry about the money. I'm scared you'll end up like your dad.' Eli: 'I'll fix it.' Next morning he walked into Rosa's Diner (NOW HIRING / ASK FOR ROSA); Rosa, the owner, behind the counter: 'Saw your video. Job's yours.' In a window booth Trent and his two hangers-on raised a phone and filmed: 'Hey waiter! Charity case!' Eli looked up: 'What would you do?' The staff board reads ROSA - OWNER, JAY - LINE COOK, NEW GUY ?. Vote: A serve him / B walk out."
+    "lh04-a-tell-her (posted 2026-12-10 on Instagram; YouTube pending, TikTok sent to Samir; lh03's vote tied 0-0, tie-break A): that night Eli called Mom back on speaker: 'Mom... I lost it.' Mom (never shown): 'I'm not angry about the money. I'm scared you'll end up like your dad.' Eli: 'I'll fix it.' Next morning he walked into Rosa's Diner (NOW HIRING / ASK FOR ROSA); Rosa, the owner, behind the counter: 'Saw your video. Job's yours.' In a window booth Trent and his two hangers-on raised a phone and filmed: 'Hey waiter! Charity case!' Eli looked up: 'What would you do?' The staff board reads ROSA - OWNER, JAY - LINE COOK, NEW GUY ?. Vote: A serve him / B walk out.",
+    "lh05-a-serve-him (posted 2026-12-11 on Instagram; YouTube pending, TikTok sent to Samir; lh04's vote tied 0-0, tie-break A): next shift at Rosa's Diner, Eli (dark waist apron, red name tag) carried pancakes and the coffee pot to Trent's booth. Trent filmed him: 'Smile, waiter. You're viral again.' Eli: 'Enjoy your meal.' Trent knocked his coffee over toward Eli: 'Oops. Clean it up.' Eli said nothing. The kitchen doors banged open and Jay (line cook: white apron, white cook cap) came out with a towel and wiped the table beside Eli. Trent: 'Jay? You work here?' Trent and his crew stormed out; Trent's phone was left on the booth bench, still recording (red REC light; it filmed the spill). Eli picked it up and looked up: 'What would you do?' Vote: A delete it / B give it back."
    ]
   }
  ],
@@ -1809,7 +1810,7 @@
    "ep": "lh05",
    "slug": "lh05-a-serve-him",
    "arc": "s1-last-hundred",
-   "status": "ready",
+   "status": "partial",
    "built": "2026-12-11",
    "duration_s": 20.0,
    "engine": "blender",
@@ -1849,7 +1850,24 @@
     "tie_break": "B"
    },
    "note": "lh04's vote tied 0-0 (Instagram only), so the tie-break picked A (SERVE HIM). Blender, 227 rendered frames (10 samples, ~1 h 45 min). All in Rosa's Diner + a new kitchen doorway with red swing doors and porthole windows. Frame 1: Eli in a waiter's apron walks down the sunny aisle at the camera with a plate of pancakes and the coffee pot; at 0.25 s his head snaps up into the lens while the camera rushes in; hook 'HIS FIRST TABLE: / HIS BULLY.', badge 'EP 5 · OPTION A: SERVE HIM'. 1.5 s over Eli's shoulder: Trent films him from the booth ('Smile, waiter. You're viral again.'). 3.0 s Eli sets the plate down: 'Enjoy your meal.' 4.5 s Trent flicks his mug over, coffee spreads toward Eli ('Oops. Clean it up.'). 6.0 s Eli's face, jaw set, says nothing. 7.4 s the kitchen doors bang open: Jay in a white apron and cook cap strides out with a towel. 8.9 s Jay wipes the table beside Eli; Trent: 'Jay? You work here?' 10.3 s the booth is empty, Trent's phone left on the bench with its REC light blinking. 11.4 s Eli holds Trent's phone and looks into the lens ('A OR B? COMMENT NOW'), vote card 'TRENT FORGOT HIS PHONE. WHAT WOULD YOU DO?' A DELETE IT / B GIVE IT BACK + 'FOLLOW SO YOU SEE EP 6', rewatch the REC light ('It filmed the spill.'), loop. Cover 12.5 s.",
-   "analysis_changes": "analytics.analysis-2026-12-11"
+   "analysis_changes": "analytics.analysis-2026-12-11",
+   "vote_count_on_or_after": "2026-12-12",
+   "posts": {
+    "youtube": "PENDING",
+    "youtube_note": "2026-12-11: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting.",
+    "tiktok": "MANUAL",
+    "tiktok_note": "2026-12-11: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "instagram": {
+     "media_id": "17992898088093264",
+     "posted": "2026-12-11",
+     "via": "windsor",
+     "pinned_comment_id": "18088306895718777",
+     "cover_offset_ms": 12500,
+     "permalink": "https://www.instagram.com/reel/Dg0hlNYBcka/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-11). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {

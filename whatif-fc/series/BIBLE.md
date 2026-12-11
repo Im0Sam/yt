@@ -91,6 +91,17 @@ the clue as one still.
   Keep it, and from lh04 **no POV phone-screen shots at all** (calls on speaker, faces only). lh03 never reached YouTube/TikTok
   (Buffer upload permission), so reach stays the bottleneck. 0 votes again: vote questions now name the villain
   ('HIS FIRST TABLE IS TRENT') with two-word verb options.
+- **Data 2026-12-11 (lh04, ~22 h, Instagram only):** avg watch **14.04 s = 70% of 20 s** (lh03 7.96 s, lh02 7.15 s) and the most views
+  of the series (142): character dialogue (Mom on speaker, Rosa, Trent), faces only, and a fresh bright location at 7.4 s keep
+  viewers to the end. Skip 33.6% (lh03 30.6%): lh04's dark, seated opener held the first 3 s slightly worse than lh03's moving one,
+  so from lh05 frame 1 is bright and moving (Eli walking at the camera). 0 votes for the 4th episode running (Instagram has never
+  given this account a real comment; YouTube/TikTok blocked by Buffer): votes now ask the viewer a moral dilemma ('WHAT WOULD YOU
+  DO?' DELETE IT / GIVE IT BACK).
+- **lh05 (Rosa's Diner kitchen):** new kitchen doorway on the diner's right wall (y 1.5-2.7): red swing doors with porthole windows,
+  KITCHEN plate above, bright steel kitchen behind (lh05 scene3d.py). Jay at work: white apron + white cook cap
+  (`cyl('jayCap', 0.135, 0.12, (0, 0.01, 0.11))` on his head), towel. Eli at work: dark waist apron + red name tag. Trent spilled
+  coffee on purpose, Jay came out and wiped the table beside Eli, Trent stormed out and **left his phone on the booth bench, still
+  recording** (red REC light; it filmed the spill). Jay's voice when he speaks: `am_liam`.
 
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)

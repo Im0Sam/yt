@@ -1666,9 +1666,9 @@
    "vote_count_on_or_after": "2026-12-10",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING.",
+    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else. 2026-12-10: no lh03 post on TikTok per Windsor tiktok_organic and Buffer; left as MANUAL (Samir's file from 12-09).",
+    "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else. 2026-12-10: no lh03 post on TikTok per Windsor tiktok_organic and Buffer; left as MANUAL (Samir's file from 12-09). 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
      "media_id": "18139841050669936",
      "posted": "2026-12-09",
@@ -1758,9 +1758,9 @@
    "vote_count_on_or_after": "2026-12-11",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-10: Buffer upload_asset still returns 'This connector requires additional permissions' (needs Samir to reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting.",
+    "youtube_note": "2026-12-10: Buffer upload_asset still returns 'This connector requires additional permissions' (needs Samir to reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-10: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-10: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
      "media_id": "18150224950599192",
      "posted": "2026-12-10",
@@ -1771,7 +1771,85 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-10). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-11 17:36 UTC",
+    "options": {
+     "A": "SERVE HIM",
+     "B": "WALK OUT"
+    },
+    "note": "No votes: Instagram had only our pinned comment; YouTube and TikTok never got the episode (Buffer upload_asset needs a reconnect; no manual post found). Decided by tie_break A (SERVE HIM)."
    }
+  },
+  {
+   "ep": "lh05",
+   "slug": "lh05-a-serve-him",
+   "arc": "s1-last-hundred",
+   "status": "ready",
+   "built": "2026-12-11",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "lh04-a-tell-her",
+   "branch": "A",
+   "video": "whatif-fc/videos/lh05-a-serve-him.mp4",
+   "choice": {
+    "question": "Trent forgot his phone. What would you do?",
+    "A": "DELETE IT",
+    "B": "GIVE IT BACK",
+    "keywords": {
+     "A": [
+      "DELETE IT",
+      "DELETE",
+      "DELETE THE VIDEO",
+      "ERASE",
+      "ERASE IT",
+      "WIPE IT",
+      "DELETE EVERYTHING",
+      "KEEP IT",
+      "BREAK IT",
+      "SMASH IT"
+     ],
+     "B": [
+      "GIVE IT BACK",
+      "GIVE BACK",
+      "RETURN IT",
+      "RETURN",
+      "GIVE IT TO ROSA",
+      "LEAVE IT",
+      "DON'T TOUCH IT",
+      "DONT TOUCH IT",
+      "BE HONEST",
+      "GIVE"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "note": "lh04's vote tied 0-0 (Instagram only), so the tie-break picked A (SERVE HIM). Blender, 227 rendered frames (10 samples, ~1 h 45 min). All in Rosa's Diner + a new kitchen doorway with red swing doors and porthole windows. Frame 1: Eli in a waiter's apron walks down the sunny aisle at the camera with a plate of pancakes and the coffee pot; at 0.25 s his head snaps up into the lens while the camera rushes in; hook 'HIS FIRST TABLE: / HIS BULLY.', badge 'EP 5 · OPTION A: SERVE HIM'. 1.5 s over Eli's shoulder: Trent films him from the booth ('Smile, waiter. You're viral again.'). 3.0 s Eli sets the plate down: 'Enjoy your meal.' 4.5 s Trent flicks his mug over, coffee spreads toward Eli ('Oops. Clean it up.'). 6.0 s Eli's face, jaw set, says nothing. 7.4 s the kitchen doors bang open: Jay in a white apron and cook cap strides out with a towel. 8.9 s Jay wipes the table beside Eli; Trent: 'Jay? You work here?' 10.3 s the booth is empty, Trent's phone left on the bench with its REC light blinking. 11.4 s Eli holds Trent's phone and looks into the lens ('A OR B? COMMENT NOW'), vote card 'TRENT FORGOT HIS PHONE. WHAT WOULD YOU DO?' A DELETE IT / B GIVE IT BACK + 'FOLLOW SO YOU SEE EP 6', rewatch the REC light ('It filmed the spill.'), loop. Cover 12.5 s.",
+   "analysis_changes": "analytics.analysis-2026-12-11"
   }
  ],
  "accounts": {
@@ -2744,6 +2822,13 @@
      "views": 118,
      "skip_rate_3s": 0.439
     }
+   },
+   "recheck_2026-12-11": {
+    "youtube": {
+     "views": 24,
+     "comments": 0,
+     "source": "Windsor youtube, ~4 days"
+    }
    }
   },
   "lh01b-anime-60": {
@@ -2860,6 +2945,20 @@
      "comments": 1,
      "comments_note": "only our pinned comment"
     }
+   },
+   "recheck_2026-12-11": {
+    "youtube": {
+     "views": 80,
+     "avg_view_s": 18.75,
+     "avg_view_pct": 76.8,
+     "comments": 0,
+     "source": "Windsor youtube, ~3 days"
+    },
+    "tiktok": {
+     "views": 222,
+     "avg_watch_s": 5.12,
+     "comments": 0
+    }
    }
   },
   "analysis-2026-12-09": {
@@ -2890,7 +2989,15 @@
     "shares": 0,
     "saves": 0
    },
-   "takeaway": "Best Instagram hold of the series: skip 30.6% (lh02 42.6%, lh01 43.9%), avg watch 7.96 s (lh02 7.15 s). The lh03 hook (a face snapping up into a rushing camera, a person walking at the lens by 1.5 s, no phone screen before 5 s) works. Reach unchanged (124). 0 votes."
+   "takeaway": "Best Instagram hold of the series: skip 30.6% (lh02 42.6%, lh01 43.9%), avg watch 7.96 s (lh02 7.15 s). The lh03 hook (a face snapping up into a rushing camera, a person walking at the lens by 1.5 s, no phone screen before 5 s) works. Reach unchanged (124). 0 votes.",
+   "recheck_2026-12-11": {
+    "instagram": {
+     "views": 124,
+     "avg_watch_s": 7.96,
+     "skip_rate_3s": 0.306,
+     "comments": 1
+    }
+   }
   },
   "analysis-2026-12-10": {
    "findings": [
@@ -2902,6 +3009,34 @@
     "No phone-screen POV shot anywhere in lh04: every shot is a face or a person (Mom is heard on speaker, never shown as a screen), extending the lh03 rule that cut Instagram skip from 42.6% to 30.6%.",
     "A new, bright location revealed at 7.4 s (Rosa's Diner, morning, door bell) right where lh02's TikTok curve flattened at ~20% (6 s 20% -> 8 s 17%), so the second half has a fresh reason to keep watching.",
     "The vote is about the villain, in two-word verbs: 'HIS FIRST TABLE IS TRENT. WHAT DOES HE DO?' A SERVE HIM / B WALK OUT, with Trent on screen right before the peak (0 votes on lh02/lh03's money and Mom questions)."
+   ]
+  },
+  "lh04-a-tell-her": {
+   "checked": "2026-12-11 17:40 UTC (~22 h after the Instagram post)",
+   "youtube": "not posted (Buffer upload_asset still needs a reconnect; no manual upload found in Windsor youtube)",
+   "tiktok": "not posted (file sent to Samir on 12-10; no lh04 post in Windsor tiktok_organic on 12-11)",
+   "instagram": {
+    "media_id": "18150224950599192",
+    "views": 142,
+    "avg_watch_s": 14.04,
+    "skip_rate_3s": 0.336,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "takeaway": "Best Instagram watch time of the series by far: avg 14.04 s = 70% of 20 s (lh03 7.96 s, lh02 7.15 s, lh01 6.98 s) and the most views (142; lh01-lh03 118-124). Skip 33.6% (lh03 30.6%, lh02 42.6%). 0 votes."
+  },
+  "analysis-2026-12-11": {
+   "findings": [
+    "Instagram lh04: avg watch 14.04 s (70% of the 20 s runtime) vs 7.96 s on lh03 and ~7 s on lh01/lh02, and 142 views (best of the series; 118-124 before). lh04 was the first episode built around character dialogue (Mom on speaker, Rosa, Trent) and a fresh bright location revealed at 7.4 s (Rosa's Diner), with no phone-screen shot at all: viewers who got past 3 s stayed to the end.",
+    "Skip rate rose slightly: 33.6% on lh04 vs 30.6% on lh03. lh04 opened on Eli seated in a dark dorm; lh03 opened in a bright hallway with Eli and the camera both moving. The brighter, moving opener held more of the first 3 s.",
+    "Votes: 0 again (4th episode in a row; only 1 vote in the whole series, lh01 TikTok). lh03 and lh04 only reached Instagram (Buffer upload_asset still needs a reconnect), and Instagram has never given this account a real comment. YouTube, the only platform where the votes used to come from (4.1 comments per 1k views on ns01), has had no new Last $100 episode since lh02 (80 views). Distribution is the bottleneck, not the video."
+   ],
+   "changes_for_next": [
+    "Keep lh04's formula that doubled watch time (14.04 s vs 7.96 s): dialogue between characters, faces only, no phone-screen POV, and a fresh reveal at 7.4 s (this time the kitchen doors bang open on Jay).",
+    "Frame 1 back to a bright, moving opener (skip 33.6% on lh04's dark seated opener vs 30.6% on lh03's moving one): Eli walks down the sunny diner aisle at the camera carrying the plate and the coffee pot while the camera rushes in.",
+    "A moral dilemma vote asked to the viewer ('WHAT WOULD YOU DO?' A DELETE IT / B GIVE IT BACK) instead of a plan for Eli, since 0 votes on lh02-lh04 came from plan-style questions; the pinned comment asks the same 'What would YOU do?'."
    ]
   }
  }

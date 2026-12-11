@@ -1,0 +1,511 @@
+{
+ "id": "lh05",
+ "slug": "lh05-a-serve-him",
+ "arc": "s1-last-hundred",
+ "title_internal": "Last $100, Ep 5 - A: Serve Him (tie-break)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 505,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 5 · OPTION A: SERVE HIM",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "FIRST TABLE:",
+  "line2": "HIS BULLY.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "His first table: his bully.",
+   "caption": "HIS FIRST TABLE: HIS BULLY.",
+   "hl": [
+    "BULLY."
+   ],
+   "anchor": 0.25,
+   "speed": 1.45
+  },
+  {
+   "text": "Smile, waiter. You're viral again.",
+   "caption": "\"SMILE, WAITER. YOU'RE VIRAL AGAIN.\"",
+   "hl": [
+    "VIRAL"
+   ],
+   "anchor": 1.65,
+   "speed": 1.3,
+   "voice": "am_puck",
+   "fill": "#ffb0a0"
+  },
+  {
+   "text": "Enjoy your meal.",
+   "caption": "\"ENJOY YOUR MEAL.\"",
+   "hl": [
+    "ENJOY"
+   ],
+   "anchor": 3.2,
+   "speed": 1.1,
+   "voice": "am_eric",
+   "fill": "#cfe3ff"
+  },
+  {
+   "text": "Oops. Clean it up.",
+   "caption": "\"OOPS. CLEAN IT UP.\"",
+   "hl": [
+    "CLEAN"
+   ],
+   "anchor": 4.6,
+   "speed": 1.2,
+   "voice": "am_puck",
+   "fill": "#ffb0a0"
+  },
+  {
+   "text": "He didn't say a word.",
+   "caption": "HE DIDN'T SAY A WORD.",
+   "hl": [
+    "WORD."
+   ],
+   "anchor": 6.1,
+   "speed": 1.3
+  },
+  {
+   "text": "Then the line cook walked out.",
+   "caption": "THEN THE LINE COOK WALKED OUT.",
+   "hl": [
+    "COOK"
+   ],
+   "anchor": 7.35,
+   "speed": 1.45
+  },
+  {
+   "text": "Jay? You work here?",
+   "caption": "\"JAY? YOU WORK HERE?\"",
+   "hl": [
+    "JAY?"
+   ],
+   "anchor": 8.95,
+   "speed": 1.25,
+   "voice": "am_puck",
+   "fill": "#ffb0a0"
+  },
+  {
+   "text": "Trent stormed out.",
+   "caption": "TRENT STORMED OUT.",
+   "hl": [
+    "STORMED"
+   ],
+   "anchor": 10.3,
+   "speed": 1.4
+  },
+  {
+   "text": "He forgot his phone. It's still recording.",
+   "caption": "HE FORGOT HIS PHONE. STILL RECORDING.",
+   "hl": [
+    "PHONE.",
+    "RECORDING."
+   ],
+   "anchor": 11.6,
+   "speed": 1.35
+  },
+  {
+   "text": "What would you do? Delete the video, or give it back?",
+   "caption": "DELETE THE VIDEO, OR GIVE IT BACK?",
+   "hl": [
+    "DELETE",
+    "GIVE"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Then follow for episode six.",
+   "caption": "COMMENT A OR B. FOLLOW FOR EP 6.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 16.1,
+   "speed": 1.4
+  },
+  {
+   "text": "It filmed the spill.",
+   "caption": "IT FILMED THE SPILL.",
+   "hl": [
+    "SPILL."
+   ],
+   "anchor": 18.5,
+   "speed": 1.35
+  }
+ ],
+ "choice": {
+  "question": "Trent forgot his phone. What would you do?",
+  "A": "DELETE IT",
+  "B": "GIVE IT BACK",
+  "keywords": {
+   "A": [
+    "DELETE IT",
+    "DELETE",
+    "DELETE THE VIDEO",
+    "ERASE",
+    "ERASE IT",
+    "WIPE IT",
+    "DELETE EVERYTHING",
+    "KEEP IT",
+    "BREAK IT",
+    "SMASH IT"
+   ],
+   "B": [
+    "GIVE IT BACK",
+    "GIVE BACK",
+    "RETURN IT",
+    "RETURN",
+    "GIVE IT TO ROSA",
+    "LEAVE IT",
+    "DON'T TOUCH IT",
+    "DONT TOUCH IT",
+    "BE HONEST",
+    "GIVE"
+   ]
+  },
+  "tie_break": "B"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.16
+   ],
+   [
+    11.4,
+    0.16
+   ],
+   [
+    13.6,
+    0.08
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.12
+   ],
+   [
+    4.5,
+    0.16
+   ],
+   [
+    6.0,
+    0.2
+   ],
+   [
+    7.4,
+    0.06
+   ],
+   [
+    10.3,
+    0.18
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.35
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    4.6,
+    55.0
+   ],
+   [
+    6.0,
+    49.0
+   ],
+   [
+    7.4,
+    55.0
+   ],
+   [
+    10.3,
+    49.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 5,
+    "step": 0.28,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 1.8,
+    "gain": 0.35
+   },
+   {
+    "type": "whoosh",
+    "t": 2.95,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 3.62,
+    "gain": 0.25,
+    "dur": 0.15,
+    "f": 160
+   },
+   {
+    "type": "whoosh",
+    "t": 4.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 4.8,
+    "gain": 0.45,
+    "dur": 0.2,
+    "f": 120
+   },
+   {
+    "type": "splash",
+    "t": 4.88,
+    "gain": 0.4,
+    "dur": 0.5
+   },
+   {
+    "type": "heartbeat",
+    "t": 6.0,
+    "until": 7.35,
+    "period": 0.55,
+    "gain": 0.35
+   },
+   {
+    "type": "whoosh",
+    "t": 7.35,
+    "gain": 0.35,
+    "dur": 0.4,
+    "lo": 300,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 7.47,
+    "gain": 0.7,
+    "dur": 0.35,
+    "f": 75
+   },
+   {
+    "type": "footsteps",
+    "t": 7.6,
+    "n": 5,
+    "step": 0.24,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 8.9,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 10.25,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "bell",
+    "t": 10.45,
+    "gain": 0.45,
+    "n": 3
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.6,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.4
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.35,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Served His Bully. Then the Bully Made a Mistake | Last $100 Ep 5",
+  "description": "Eli's first table at Rosa's Diner was Trent, the bully who filmed him. Eli served him anyway. Trent spilled coffee on purpose, then Jay walked out of the kitchen. Trent stormed out and forgot his phone, still recording.\nLast $100, Episode 5. YOU decide what he does next.\nFictional story. Animated, original characters. Not financial advice.\n\nWhat would you do? Comment A (delete the video) or B (give it back). Most votes decides Episode 6 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#bullying",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#bullying",
+   "#reels"
+  ],
+  "tags": [
+   "last 100 dollars",
+   "animated story",
+   "you decide",
+   "college story",
+   "choices",
+   "3d animation",
+   "short story",
+   "bullying story"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Eli's first table at his new diner job was his bully. He served him anyway. Then Trent stormed out and left his phone behind, still recording.",
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Watch the table at 0:04 👀 then look at the REC light at 0:18. What would YOU do? A = DELETE IT, B = GIVE IT BACK. Most votes decides Episode 6."
+ }
+}

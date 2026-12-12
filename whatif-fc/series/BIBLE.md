@@ -102,6 +102,16 @@ the clue as one still.
   (`cyl('jayCap', 0.135, 0.12, (0, 0.01, 0.11))` on his head), towel. Eli at work: dark waist apron + red name tag. Trent spilled
   coffee on purpose, Jay came out and wiped the table beside Eli, Trent stormed out and **left his phone on the booth bench, still
   recording** (red REC light; it filmed the spill). Jay's voice when he speaks: `am_liam`.
+- **Data 2026-12-12 (lh05, ~22 h, Instagram only):** avg watch fell to **6.49 s** (lh04 14.04 s) and skip rose to 38.8% (lh04 33.6%,
+  lh03 30.6%) on similar reach (126 views). lh05 was action with short taunts and a silent beat; lh04 had an emotional stake spoken
+  out loud. From lh06: **a spoken line in every shot (no silent beats), one emotional line per episode, and stake + twist hooks**
+  like lh03's ('HIS BULLY'S PHONE. / HE GAVE IT BACK.'). 0 votes for the 5th episode (Buffer still blocks YouTube/TikTok).
+- **lh06 (finale vote):** Eli gave Trent his phone back ('No. I'm not you.'). New night set outside Rosa's Diner (lh06 scene3d.py,
+  x = 330): wet sidewalk, glowing diner windows, pink neon ROSA'S / DINER · OPEN LATE, CLOSED sign in the door, streetlamp, street
+  across the road. Diner's glass front door now swings (hinge at the doorway's left edge). Jay off work: navy jacket, cream sleeves,
+  no apron. Staff board now: NEW GUY crossed out, **ELI** written in by hand, sticky note 'SORRY - J'. Vote decides the ending
+  (lh07): A FORGIVE HIM / B WALK AWAY. **Trent's hair fix:** the `swoop` cap z-fights with his face (hair-coloured blotches on
+  the face); lh06's scene3d.py tucks the cap's front-lower verts inside the skull right after `Char('trent', ...)`. Copy it.
 
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)

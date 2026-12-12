@@ -215,6 +215,21 @@
      "ep": "lh04",
      "slug": "lh04-a-tell-her",
      "beat": "Vote tied, tie-break A: he called Mom back and told her (on speaker): 'I'm not angry about the money. I'm scared you'll end up like your dad.' 'I'll fix it.' Next morning Rosa's Diner hires him ('Saw your video. Job's yours.'); his first table is Trent filming. Clue: Jay's tag on the staff board (LINE COOK). Vote A serve him / B walk out."
+    },
+    {
+     "ep": "lh05",
+     "slug": "lh05-a-serve-him",
+     "beat": "Vote tied, tie-break A: Eli serves Trent's booth; Trent films him and spills coffee on purpose ('Oops. Clean it up.'); Jay (line cook) walks out of the kitchen and wipes the table beside Eli; Trent storms out and forgets his phone, still recording. Vote A delete it / B give it back."
+    },
+    {
+     "ep": "lh06",
+     "slug": "lh06-b-give-it-back",
+     "beat": "Vote tied, tie-break B: Trent storms back in ('Give me that.'); Eli hands it over ('Here. It's yours.'); Trent: 'You watched it, didn't you?' Eli: 'No. I'm not you.' That night Jay waits outside the diner under the neon: 'I laughed when he filmed you. I'm sorry, Eli.' and holds out his hand. Clue: staff board, NEW GUY crossed out, ELI written in, sticky note SORRY - J. Finale vote A forgive him / B walk away."
+    },
+    {
+     "ep": "lh07",
+     "slug": "lh07-<a|b>-ending",
+     "beat": "THE ENDING (no vote; ending: true): plays out the finale vote honestly. Close the money thread too (Eli's first pay at Rosa's, Mom's $100 being rebuilt honestly, never a win). End card, then a new story the next run."
     }
    ],
    "canon": [
@@ -1667,9 +1682,9 @@
    "vote_count_on_or_after": "2026-12-10",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else. 2026-12-10: no lh03 post on TikTok per Windsor tiktok_organic and Buffer; left as MANUAL (Samir's file from 12-09). 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
+    "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else. 2026-12-10: no lh03 post on TikTok per Windsor tiktok_organic and Buffer; left as MANUAL (Samir's file from 12-09). 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-12: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
      "media_id": "18139841050669936",
      "posted": "2026-12-09",
@@ -1759,9 +1774,9 @@
    "vote_count_on_or_after": "2026-12-11",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-10: Buffer upload_asset still returns 'This connector requires additional permissions' (needs Samir to reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-10: Buffer upload_asset still returns 'This connector requires additional permissions' (needs Samir to reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-10: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
+    "tiktok_note": "2026-12-10: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-12: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
      "media_id": "18150224950599192",
      "posted": "2026-12-10",
@@ -1854,9 +1869,9 @@
    "vote_count_on_or_after": "2026-12-12",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-11: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting.",
+    "youtube_note": "2026-12-11: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-11: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-11: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-12: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
      "media_id": "17992898088093264",
      "posted": "2026-12-11",
@@ -1867,7 +1882,93 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-11). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "B",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-12 17:36 UTC",
+    "options": {
+     "A": "DELETE IT",
+     "B": "GIVE IT BACK"
+    },
+    "note": "No votes: Instagram had only our pinned comment; YouTube and TikTok never got the episode (Buffer upload_asset needs a reconnect; no manual post found). Decided by tie_break B (GIVE IT BACK)."
    }
+  },
+  {
+   "ep": "lh06",
+   "slug": "lh06-b-give-it-back",
+   "arc": "s1-last-hundred",
+   "status": "ready",
+   "built": "2026-12-12",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "lh05-a-serve-him",
+   "branch": "B",
+   "finale_vote": true,
+   "video": "whatif-fc/videos/lh06-b-give-it-back.mp4",
+   "choice": {
+    "question": "Jay says sorry. What would you do?",
+    "A": "FORGIVE HIM",
+    "B": "WALK AWAY",
+    "keywords": {
+     "A": [
+      "FORGIVE HIM",
+      "FORGIVE",
+      "FORGIVE JAY",
+      "FORGIVE HIM",
+      "SECOND CHANCE",
+      "GIVE HIM A CHANCE",
+      "HUG",
+      "HUG HIM",
+      "TAKE HIM BACK",
+      "BEST FRIENDS",
+      "FRIENDS AGAIN",
+      "SHAKE HIS HAND",
+      "ACCEPT"
+     ],
+     "B": [
+      "WALK AWAY",
+      "WALK",
+      "LEAVE",
+      "LEAVE HIM",
+      "NO",
+      "NOPE",
+      "IGNORE HIM",
+      "NEVER",
+      "TOO LATE",
+      "DON'T FORGIVE",
+      "DONT FORGIVE",
+      "GO HOME"
+     ]
+    },
+    "tie_break": "A",
+    "finale": true
+   },
+   "analysis_changes": "analytics.analysis-2026-12-12",
+   "vote_count_on_or_after": "2026-12-13",
+   "note": "lh05's vote tied 0-0 (Instagram only), so the tie-break picked B (GIVE IT BACK). Finale vote. Blender, 229 rendered frames (10 samples, ~75 min). Frame 1: Rosa's Diner glass door swung open, Trent storming in at the camera, pointing; hook 'BULLY'S PHONE. / HE GAVE IT BACK.', badge 'EP 6 · OPTION B: GIVE IT BACK'. 1.5 s over Eli's shoulder: Trent 'Give me that.' 3.0 s side view: Eli holds the phone out ('Here. It's yours.'), Trent snatches it at 3.95 s. 4.5 s Trent in his phone's glow: 'You watched it, didn't you?' 6.0 s Eli: 'No. I'm not you.' 7.4 s new night set outside the diner (pink neon ROSA'S, CLOSED sign): Eli walks out, Jay pushes off the streetlamp. 8.9 s Jay: 'I laughed when he filmed you.' 10.3 s two-shot under the windows, Jay holds out his hand: 'I'm sorry, Eli.' 11.4 s Eli turns into the lens ('A OR B? COMMENT NOW', 'He wants his best friend back.'), vote card 'JAY SAYS SORRY. WHAT WOULD YOU DO?' A FORGIVE HIM / B WALK AWAY + 'YOU DECIDE THE ENDING', rewatch clue: staff board NEW GUY crossed out, ELI written in, sticky note SORRY - J ('Look who wrote his name.'), loop. Cover 12.5 s."
   }
  ],
  "accounts": {
@@ -2977,6 +3078,12 @@
      "avg_watch_s": 5.12,
      "comments": 0
     }
+   },
+   "recheck_2026-12-12": {
+    "youtube_windsor_views": 85,
+    "tiktok_views": 222,
+    "tiktok_avg_watch_s": 5.12,
+    "instagram_views": 120
    }
   },
   "analysis-2026-12-09": {
@@ -3015,6 +3122,14 @@
      "skip_rate_3s": 0.306,
      "comments": 1
     }
+   },
+   "recheck_2026-12-12": {
+    "instagram": {
+     "views": 124,
+     "avg_watch_s": 7.96,
+     "skip_rate_3s": 0.306,
+     "comments": 1
+    }
    }
   },
   "analysis-2026-12-10": {
@@ -3043,7 +3158,15 @@
     "shares": 0,
     "saves": 0
    },
-   "takeaway": "Best Instagram watch time of the series by far: avg 14.04 s = 70% of 20 s (lh03 7.96 s, lh02 7.15 s, lh01 6.98 s) and the most views (142; lh01-lh03 118-124). Skip 33.6% (lh03 30.6%, lh02 42.6%). 0 votes."
+   "takeaway": "Best Instagram watch time of the series by far: avg 14.04 s = 70% of 20 s (lh03 7.96 s, lh02 7.15 s, lh01 6.98 s) and the most views (142; lh01-lh03 118-124). Skip 33.6% (lh03 30.6%, lh02 42.6%). 0 votes.",
+   "recheck_2026-12-12": {
+    "instagram": {
+     "views": 142,
+     "avg_watch_s": 14.04,
+     "skip_rate_3s": 0.336,
+     "comments": 1
+    }
+   }
   },
   "analysis-2026-12-11": {
    "findings": [
@@ -3055,6 +3178,35 @@
     "Keep lh04's formula that doubled watch time (14.04 s vs 7.96 s): dialogue between characters, faces only, no phone-screen POV, and a fresh reveal at 7.4 s (this time the kitchen doors bang open on Jay).",
     "Frame 1 back to a bright, moving opener (skip 33.6% on lh04's dark seated opener vs 30.6% on lh03's moving one): Eli walks down the sunny diner aisle at the camera carrying the plate and the coffee pot while the camera rushes in.",
     "A moral dilemma vote asked to the viewer ('WHAT WOULD YOU DO?' A DELETE IT / B GIVE IT BACK) instead of a plan for Eli, since 0 votes on lh02-lh04 came from plan-style questions; the pinned comment asks the same 'What would YOU do?'."
+   ]
+  },
+  "lh05-a-serve-him": {
+   "checked": "2026-12-12 17:45 UTC (~22 h after the Instagram post)",
+   "youtube": "not posted (Buffer upload_asset still needs a reconnect; no manual upload found in Windsor youtube)",
+   "tiktok": "not posted (file sent to Samir on 12-11; no lh05 post in Windsor tiktok_organic on 12-12)",
+   "instagram": {
+    "media_id": "17992898088093264",
+    "views": 126,
+    "avg_watch_s": 6.49,
+    "skip_rate_3s": 0.388,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0,
+    "likes": 1
+   },
+   "takeaway": "Watch time fell back: avg 6.49 s (lh04 14.04 s, lh03 7.96 s) and skip rose to 38.8% (lh04 33.6%, lh03 30.6%). 126 views. 0 votes (5th episode in a row)."
+  },
+  "analysis-2026-12-12": {
+   "findings": [
+    "Instagram lh05 vs lh04: avg watch 6.49 s vs 14.04 s and skip 38.8% vs 33.6% (lh03 30.6%), on similar reach (126 vs 142 views). lh04's emotional stake (Mom on speaker: 'I'm scared you'll end up like your dad') kept people to the end; lh05 was mostly action with short taunts and a silent 1.4 s beat at 6.0-7.4 s ('He didn't say a word'), and watch time halved.",
+    "The best skip rate of the series is still lh03 (30.6%), whose hook was a stake plus a twist ('HE LOST $48. / THEN IT WENT VIRAL.'). lh05's situational hook ('HIS FIRST TABLE: / HIS BULLY.', Eli carrying a plate) skipped more (38.8%).",
+    "Votes: 0 for the 5th episode running. lh03-lh05 only reached Instagram, which has never given this account a real comment; YouTube (where votes used to come from) still can't be posted: Buffer upload_asset returned the same permission error again on 2026-12-12. lh02, the last Last $100 Short on YouTube, has 85 views (Windsor)."
+   ],
+   "changes_for_next": [
+    "Hook = stake + twist in two lines, like lh03's best-skip hook (30.6%): 'HIS BULLY'S PHONE. / HE GAVE IT BACK.', on Trent storming through the diner door at the camera (a person moving at the lens on frame 1).",
+    "Bring back lh04's emotional dialogue (14.04 s avg watch vs 6.49 s on lh05): a spoken line in every shot, no silent beat; Eli's 'No. I'm not you.' at 6 s and Jay's apology ('I laughed when he filmed you.' / 'I'm sorry, Eli.') in a fresh night location at 7.4 s.",
+    "Finale vote on a universal question anyone can answer cold, a friend's apology: 'JAY SAYS SORRY. WHAT WOULD YOU DO?' A FORGIVE HIM / B WALK AWAY, footer 'YOU DECIDE THE ENDING' (the moral 'what would you do' framing is kept from lh05)."
    ]
   }
  }

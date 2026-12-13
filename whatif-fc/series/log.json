@@ -1985,7 +1985,53 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-12). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-13 17:36 UTC",
+    "options": {
+     "A": "FORGIVE HIM",
+     "B": "WALK AWAY"
+    }
    }
+  },
+  {
+   "ep": "lh07",
+   "slug": "lh07-a-forgive-him",
+   "arc": "s1-last-hundred",
+   "status": "ready",
+   "built": "2026-12-13",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "lh06-b-give-it-back",
+   "branch": "A",
+   "ending": true,
+   "video": "whatif-fc/videos/lh07-a-forgive-him.mp4",
+   "analysis_changes": "analytics.analysis-2026-12-13",
+   "note": "lh06's finale vote tied 0-0 (Instagram only), so the tie-break picked A (FORGIVE HIM). THE ENDING, no vote. Blender, 223 rendered frames (10 samples, ~95 min). Frame 1: night outside Rosa's Diner, over Jay's shoulder: Eli steps in at the camera and looks up into the lens at 0.25 s; hook 'HE LAUGHED. / ELI FORGAVE HIM.', badge 'EP 7 · THE ENDING · OPTION A: FORGIVE'. 1.5 s handshake under the neon ('Took you long enough.'). 3.0 s Jay: 'Let's earn back your mom's hundred.' 4.5 s day, Eli walks down the diner aisle at the camera with two plates ('Two weeks. Double shifts.'). 6.0 s Rosa hands him his PAY envelope ('Payday. You earned every cent.'). 7.4 s window booth: the $100 note (fictional design) drops back into his wallet beside Mom's note. 8.9 s phone on speaker: Mom 'You kept your promise. I'm so proud of you.' 11.4 s Eli smiles into the lens ('YES OR NO? COMMENT NOW', 'He got his best friend back.'). 13.6 s end card THE END + WOULD YOU HAVE FORGIVEN JAY? YES / NO + FOLLOW FOR THE NEXT STORY. 18.4 s staff board: ELI - WAITER, SORRY - J, THANKS - E. Loop. Cover 12.5 s."
   }
  ],
  "accounts": {
@@ -3224,6 +3270,64 @@
     "Hook = stake + twist in two lines, like lh03's best-skip hook (30.6%): 'HIS BULLY'S PHONE. / HE GAVE IT BACK.', on Trent storming through the diner door at the camera (a person moving at the lens on frame 1).",
     "Bring back lh04's emotional dialogue (14.04 s avg watch vs 6.49 s on lh05): a spoken line in every shot, no silent beat; Eli's 'No. I'm not you.' at 6 s and Jay's apology ('I laughed when he filmed you.' / 'I'm sorry, Eli.') in a fresh night location at 7.4 s.",
     "Finale vote on a universal question anyone can answer cold, a friend's apology: 'JAY SAYS SORRY. WHAT WOULD YOU DO?' A FORGIVE HIM / B WALK AWAY, footer 'YOU DECIDE THE ENDING' (the moral 'what would you do' framing is kept from lh05)."
+   ]
+  },
+  "lh06-b-give-it-back": {
+   "checked": "2026-12-13 17:35 UTC (~22.5 h after the Instagram post)",
+   "youtube": "not posted (Buffer upload_asset still needs a reconnect; no manual upload found in Windsor youtube)",
+   "tiktok": "not posted (file sent to Samir on 12-12; no lh06 post in Windsor tiktok_organic on 12-13; latest TikTok is lh02)",
+   "instagram": {
+    "media_id": "17999735592057998",
+    "views": 142,
+    "avg_watch_s": 6.95,
+    "skip_rate_3s": 0.488,
+    "comments": 1,
+    "comments_note": "only our pinned comment",
+    "shares": 0,
+    "saves": 0
+   },
+   "takeaway": "Skip rate jumped to 48.8%, the worst of the series (lh05 38.8%, lh04 33.6%, lh03 30.6%), on the same reach (142 views). Avg watch 6.95 s (lh05 6.49 s, lh04 14.04 s). 0 votes (6th episode in a row)."
+  },
+  "refresh-2026-12-13": {
+   "note": "Instagram numbers re-read 2026-12-13 for the last 14 days",
+   "lh03-a-sell-it": {
+    "views": 124,
+    "avg_watch_s": 7.96,
+    "skip_rate_3s": 0.306
+   },
+   "lh04-a-tell-her": {
+    "views": 142,
+    "avg_watch_s": 14.04,
+    "skip_rate_3s": 0.336
+   },
+   "lh05-a-serve-him": {
+    "views": 126,
+    "avg_watch_s": 6.49,
+    "skip_rate_3s": 0.388
+   },
+   "lh02-c-trade-it": {
+    "instagram_views": 120,
+    "tiktok_views": 222,
+    "tiktok_avg_watch_s": 5.12,
+    "youtube_views": 85
+   },
+   "lh01-hundred-left": {
+    "instagram_views": 118,
+    "tiktok_views": 255,
+    "tiktok_avg_watch_s": 10.23,
+    "youtube_views": 24
+   }
+  },
+  "analysis-2026-12-13": {
+   "findings": [
+    "Instagram lh06 skip rate 48.8% vs lh05 38.8%, lh04 33.6%, lh03 30.6%: the worst first 3 s of the series. lh06 opened on Trent (the villain) bursting through the door, pointing; every hook with Eli's own face snapping up into the lens (lh03, lh04) skipped less.",
+    "Avg watch stayed low: lh06 6.95 s, lh05 6.49 s vs lh04 14.04 s. lh06 did have dialogue in every shot, but the emotional line only came at 10.3 s ('I'm sorry, Eli.'); lh04's emotional stake (Mom on speaker) started at 1.5 s and ran through the middle.",
+    "Reach is flat at 118-142 Instagram views per episode whatever the content, and votes are 0 for the 6th episode running: Instagram has never given this account a real comment, and YouTube/TikTok (where the votes and the 1k+ views used to come from) have been blocked since 2026-12-09 by Buffer's upload permission. lh02, the last Last $100 Short on YouTube, has 85 views."
+   ],
+   "changes_for_next": [
+    "Frame 1 is Eli's face moving toward the lens (he steps in over Jay's shoulder and looks up at 0.25 s), not the villain (lh06 skip 48.8% with Trent's entrance vs 30.6% for lh03's Eli-into-the-lens opener). Hook = stake + twist: 'HE LAUGHED. / ELI FORGAVE HIM.'",
+    "Emotional payoff spoken by a character the viewer cares about, spread through the episode instead of saved for the end (lh04 14.04 s avg watch vs ~6.5-7 s for lh05/lh06): Eli and Jay at 1.6/3.1 s, Rosa at 6.1 s, Mom on speaker at 9.0 s ('You kept your promise. I'm so proud of you.').",
+    "Ending without a vote: one YES/NO question anyone can answer cold ('WOULD YOU HAVE FORGIVEN JAY?') on the end card with YES/NO buttons, plus 'FOLLOW FOR THE NEXT STORY'."
    ]
   }
  }

@@ -112,6 +112,19 @@ the clue as one still.
   no apron. Staff board now: NEW GUY crossed out, **ELI** written in by hand, sticky note 'SORRY - J'. Vote decides the ending
   (lh07): A FORGIVE HIM / B WALK AWAY. **Trent's hair fix:** the `swoop` cap z-fights with his face (hair-coloured blotches on
   the face); lh06's scene3d.py tucks the cap's front-lower verts inside the skull right after `Char('trent', ...)`. Copy it.
+- **Data 2026-12-13 (lh06, ~22.5 h, Instagram only):** skip **48.8%**, the worst of the series (lh05 38.8%, lh04 33.6%, lh03 30.6%), on
+  the usual reach (142 views); avg watch 6.95 s (lh05 6.49 s, lh04 14.04 s). lh06 opened on the villain (Trent bursting through the door);
+  the Eli-face-into-the-lens openers skip least. **Rule: frame 1 is always the hero's face moving at the lens, never the villain.** The
+  emotional line must come early and run through the middle (lh04: Mom from 1.5 s), not be saved for 10 s. 0 votes for the 6th episode.
+- **lh07 (THE ENDING, lh06's vote tied 0-0, tie-break A: FORGIVE HIM):** Eli forgave Jay under the neon ('Took you long enough.'), Jay:
+  'Let's earn back your mom's hundred.' Two weeks of double shifts side by side at Rosa's; Rosa handed Eli his first pay envelope ('Payday.
+  You earned every cent.'); in the window booth Mom's $100 note went back into his wallet next to her note; Mom on speaker: 'You kept your
+  promise. I'm so proud of you.' End card THE END + 'WOULD YOU HAVE FORGIVEN JAY?' YES / NO + 'FOLLOW FOR THE NEXT STORY'. Staff board:
+  ELI's printed tag (WAITER), sticky notes SORRY - J and THANKS - E. Props in lh07's scene3d.py: `add_smile(ch)` adds a smiling mouth
+  (`pose(mouth='smile')`), wallet + fictional $100 note, PAY envelope, phone on speaker lying on a table. The window-booth sits right by
+  the `r_sun` light: drop it to ~18 for booth shots (lh07 keys it via ENERGY) or faces wash out pale. 9:16 profile two-shots across the
+  booth don't fit (heads fall off the frame edges): shoot over a shoulder instead. **Last $100 is finished: the next run writes a new
+  story (see the archive's learnings and the data notes above) and builds its Ep 1.**
 
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)

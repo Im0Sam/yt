@@ -1,0 +1,458 @@
+{
+ "id": "lh07",
+ "slug": "lh07-a-forgive-him",
+ "arc": "s1-last-hundred",
+ "title_internal": "Last $100, Ep 7 - THE ENDING, A: Forgive Him (tie-break)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 707,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 7 · THE ENDING · OPTION A: FORGIVE",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HE LAUGHED.",
+  "line2": "ELI FORGAVE HIM.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "He laughed at him. Eli forgave him.",
+   "caption": "HE LAUGHED AT HIM. ELI FORGAVE HIM.",
+   "hl": [
+    "FORGAVE"
+   ],
+   "anchor": 0.25,
+   "speed": 1.45
+  },
+  {
+   "text": "Took you long enough.",
+   "caption": "\"TOOK YOU LONG ENOUGH.\"",
+   "hl": [
+    "LONG"
+   ],
+   "anchor": 1.62,
+   "speed": 1.15,
+   "voice": "am_eric",
+   "fill": "#cfe3ff"
+  },
+  {
+   "text": "Let's earn back your mom's hundred.",
+   "caption": "\"LET'S EARN BACK YOUR MOM'S HUNDRED.\"",
+   "hl": [
+    "EARN",
+    "BACK"
+   ],
+   "anchor": 3.08,
+   "speed": 1.35,
+   "voice": "am_liam",
+   "fill": "#c8f0c8"
+  },
+  {
+   "text": "Two weeks. Double shifts.",
+   "caption": "TWO WEEKS. DOUBLE SHIFTS.",
+   "hl": [
+    "DOUBLE"
+   ],
+   "anchor": 4.55,
+   "speed": 1.4
+  },
+  {
+   "text": "Payday. You earned every cent.",
+   "caption": "\"PAYDAY. YOU EARNED EVERY CENT.\"",
+   "hl": [
+    "EARNED"
+   ],
+   "anchor": 6.08,
+   "speed": 1.3,
+   "voice": "af_kore",
+   "fill": "#ffd9a0"
+  },
+  {
+   "text": "Mom's hundred. Every dollar, back.",
+   "caption": "MOM'S $100. EVERY DOLLAR, BACK.",
+   "hl": [
+    "BACK."
+   ],
+   "anchor": 7.5,
+   "speed": 1.45
+  },
+  {
+   "text": "You kept your promise. I'm so proud of you.",
+   "caption": "\"YOU KEPT YOUR PROMISE. I'M SO PROUD OF YOU.\"",
+   "hl": [
+    "PROUD"
+   ],
+   "anchor": 9.0,
+   "speed": 1.15,
+   "voice": "af_sarah",
+   "fill": "#ffc8e0"
+  },
+  {
+   "text": "He got his best friend back.",
+   "caption": "HE GOT HIS BEST FRIEND BACK.",
+   "hl": [
+    "BEST",
+    "FRIEND"
+   ],
+   "anchor": 11.6,
+   "speed": 1.3
+  },
+  {
+   "text": "Would you have forgiven Jay? Comment yes or no.",
+   "caption": "WOULD YOU HAVE FORGIVEN JAY? YES OR NO?",
+   "hl": [
+    "YES",
+    "NO?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Follow for the next story.",
+   "caption": "FOLLOW FOR THE NEXT STORY.",
+   "hl": [
+    "NEXT"
+   ],
+   "anchor": 16.4,
+   "speed": 1.35
+  },
+  {
+   "text": "Look who's on the board now.",
+   "caption": "LOOK WHO'S ON THE BOARD NOW.",
+   "hl": [
+    "BOARD"
+   ],
+   "anchor": 18.5,
+   "speed": 1.4
+  }
+ ],
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.0
+   ],
+   [
+    4.5,
+    0.0
+   ],
+   [
+    4.55,
+    0.12
+   ],
+   [
+    7.4,
+    0.12
+   ],
+   [
+    7.45,
+    0.08
+   ],
+   [
+    13.6,
+    0.08
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.04
+   ],
+   [
+    4.5,
+    0.04
+   ],
+   [
+    4.55,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.08
+   ],
+   [
+    1.5,
+    0.1
+   ],
+   [
+    4.5,
+    0.06
+   ],
+   [
+    8.9,
+    0.08
+   ],
+   [
+    10.5,
+    0.12
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.25
+   ],
+   [
+    13.6,
+    0.15
+   ],
+   [
+    18.4,
+    0.12
+   ],
+   [
+    20,
+    0.08
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    8.9,
+    55.0
+   ],
+   [
+    11.5,
+    65.4
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.35,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.25,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.8,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.7
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.18,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 1.75,
+    "gain": 0.3,
+    "dur": 0.2,
+    "f": 90
+   },
+   {
+    "type": "whoosh",
+    "t": 2.95,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 4.45,
+    "gain": 0.35,
+    "dur": 0.45,
+    "lo": 300,
+    "hi": 3000
+   },
+   {
+    "type": "bell",
+    "t": 4.55,
+    "gain": 0.3,
+    "n": 2
+   },
+   {
+    "type": "footsteps",
+    "t": 4.6,
+    "n": 5,
+    "step": 0.28,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 5.95,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 7.05,
+    "gain": 0.35
+   },
+   {
+    "type": "whoosh",
+    "t": 7.35,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 7.6,
+    "gain": 0.2,
+    "dur": 0.5,
+    "lo": 2000,
+    "hi": 5000
+   },
+   {
+    "type": "whoosh",
+    "t": 8.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.4,
+    "until": 11.4,
+    "period": 0.6,
+    "gain": 0.22
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.25,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 0.85,
+    "dur": 1.8,
+    "f": 55,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.4,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "His Best Friend Laughed at Him. He Forgave Him | Last $100 Ending",
+  "description": "Jay laughed when Trent filmed him. Eli forgave him anyway: \"Took you long enough.\" Two weeks of double shifts side by side at Rosa's Diner, and Mom's $100 went back in his wallet, every dollar earned. \"You kept your promise. I'm so proud of you.\"\nLast $100, Episode 7: the ending. A new story starts soon.\nFictional story. Animated, original characters. Not financial advice.\n\nWould you have forgiven Jay? Comment YES or NO 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#friendship",
+   "#choices",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#friendship",
+   "#choices",
+   "#reels"
+  ],
+  "tags": [
+   "last 100 dollars",
+   "animated story",
+   "you decide",
+   "college story",
+   "3d animation",
+   "short story",
+   "best friend",
+   "forgiveness",
+   "ending"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Jay laughed when his bully filmed Eli. Eli forgave him anyway, then they earned back Mom's $100 together, every dollar.",
+  "question": "Would you have forgiven Jay? Comment YES or NO",
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Look at the staff board at 0:18 👀 who wrote THANKS? Would you have forgiven Jay? Comment YES or NO. Follow for the next story."
+ },
+ "ending": true
+}

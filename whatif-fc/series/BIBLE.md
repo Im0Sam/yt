@@ -1,6 +1,38 @@
 # Series bible
 
-## CURRENT SERIES (from 2026-12-07): "Last $100" — 3D (Blender) animated drama, viewers vote
+## CURRENT SERIES (from 2026-12-14): "Finders Keepers" — 3D (Blender) animated drama, viewers vote
+Same channel, look, pipeline, format and guardrails as Last $100 below (it ended 2026-12-13 with lh07). Slugs `fk01-...`,
+`fk02-a-...`. Arc id `s2-finders-keepers` in log.json. Each episode is a standalone **"What would YOU do?"** moral dilemma
+with two options (A/B) and a spoken emotional stake in the first 3-4 s.
+**Premise:** Nia, a broke first-year at the fictional Halden College, is $400 short on rent due Friday. Chloe, the rich
+girl who mocks her every day, drops her wallet in the library: $500 cash. Nobody saw Nia pick it up... except the ceiling
+camera (the clue). Vote A GIVE IT BACK / B KEEP IT.
+**Story plan (votes bend it; 5-7 episodes):** give it back -> Chloe counts it and accuses her of taking some anyway / or
+is shaken that the girl she mocked was honest; keep it -> rent paid, then the library posts the camera footage and Chloe
+starts hunting the thief. Consequences stack: the rent, Chloe's own secret (her family's money trouble: the $500 was her
+rent too), the library job Nia needs, a friend who saw. The finale vote decides the ending; keeping it is never shown as
+paying off without consequences, giving it back is never boring.
+**Cast (original characters):**
+- **Nia** (19, first-year, works evenings shelving at the library): dark brown skin, black curly hair in a high puff, small gold
+  ball earrings, mustard-yellow jacket, black jeans, white sneakers. Quiet, proud, tired. Voice `af_heart` (caption fill `#ffe08a`).
+  `Char('nia', skin=(0.27, 0.15, 0.09), hair='curly', top=(0.8, 0.56, 0.1), top_kind='jacket', pants=(0.03, 0.03, 0.035), shoes=(0.9, 0.9, 0.88), height=0.96, width=0.9, seed=21)`
+  + the puff (34 curl spheres on top) and earrings (fk01 scene3d.py); hair sheen 0.08 so it reads black, not grey.
+- **Chloe Vance**: rich, popular, cruel with a smile. Pale skin, blue eyes, long platinum-blonde hair with a side-swept fringe,
+  gold hoops, pink jacket with a cream scarf, light-blue jeans, white sneakers, a pink wallet with a gold clasp. Voice `af_bella`
+  (caption fill `#ffc0dc`). `Char('chloe', skin='pale', hair='short', hair_col=(0.8, 0.64, 0.34), top=(0.85, 0.42, 0.58), top_kind='jacket', pants=(0.62, 0.68, 0.8), shoes=(0.95, 0.95, 0.93), width=0.92, seed=22)` + long hair/fringe (fk01).
+- Narrator `am_michael`, third person, short lines.
+**Places:** the Halden College library by day (fk01 scene3d.py, x = 400): an aisle between tall bookcases (book-spine
+textures) opening onto a sunlit reading room with three tall windows on the back wall (HALDEN LIBRARY sign above) and two
+on the left, long tables with green banker lamps, a **ceiling camera dome with a red light** over the reading room.
+Lighting that reads well: exposure -0.85, window area lights 160/110, ceiling panels 45, a soft KEY area light that follows the
+active camera (keyed). Props: Chloe's pink wallet (closed / open with five fictional $100 notes and her HALDEN COLLEGE ID),
+Nia's FINAL NOTICE (rent $650, paid $250, owed $400).
+**Lessons from building fk01:** a camera placed where a character later stands renders the inside of their mesh (a pink
+frame): route walkers away from every camera of the shots they pass through; window frame boxes in front of emissive
+window planes hide the sky (put frames behind the plane).
+
+---
+## ARCHIVE (2026-12-07 .. 2026-12-13): "Last $100" — 3D (Blender) animated drama, viewers vote
 Samir, 2026-12-07: switch to the Blender look and a new short story. "A college student gets bullied and rejected by
 his best friend because he's poor; then he has a choice: find work, gamble the last $100 he has, or risk it on trading.
 **Before every episode, analyse how the videos performed and use the results to keep making the video better.**"
@@ -126,6 +158,12 @@ the clue as one still.
   booth don't fit (heads fall off the frame edges): shoot over a shoulder instead. **Last $100 is finished: the next run writes a new
   story (see the archive's learnings and the data notes above) and builds its Ep 1.**
 
+- **Data 2026-12-14 (lh07 ending, ~23 h, Instagram only):** **803 views** (5.5x the series' usual 118-145) and **10 likes** (the
+  most any Last $100 Reel got was 2), but skip 53.4% and avg watch 5.11 s (lh06 6.84 s). The resolved, emotional ending got
+  Instagram to push it further even though its dark night opener lost half the viewers in 3 s. Bright daytime openers with the
+  hero walking at the lens skip least (lh03 30.6%, lh04 33.6%) vs night/villain openers (lh07 53.4%, lh06 50%). **From fk01:**
+  frame 1 in daylight with the hero's face moving at the lens; a standalone moral dilemma ("What would YOU do?") with the
+  stake spoken by the hero by ~3 s; a new story (EP 1) instead of a part 8. YouTube/TikTok still blocked by Buffer (6th day).
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

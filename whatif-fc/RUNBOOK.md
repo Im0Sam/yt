@@ -1,10 +1,10 @@
-# Daily run (What If FC channel → "Last $100", 3D Blender series)
+# Daily run (What If FC channel → "Finders Keepers", 3D Blender series)
 
 Each scheduled run **analyses the last episodes first, counts the vote, builds and renders the episode the votes chose in
 Blender, then posts it** to YouTube Shorts and TikTok through **Buffer** and to Instagram Reels through **Windsor.ai**
-(one video per platform). Since 2026-12-07 the channel runs **Last $100** (slugs `lh01-...`, `lh02-a-...`), a 3D
-animated drama where **viewers vote A, B or C in the comments and the most votes decides the next episode** (Samir's
-request). Read `series/BIBLE.md` (top section) and `series/log.json` first. Work from `whatif-fc/`.
+(one video per platform). Since 2026-12-07 the channel runs 3D animated dramas where **viewers vote A, B or C in the
+comments and the most votes decides the next episode** (Samir's request): Last $100 (`lh..`, ended 2026-12-13), then
+**Finders Keepers** from 2026-12-14 (slugs `fk01-...`, `fk02-a-...`). Read `series/BIBLE.md` (top section) and `series/log.json` first. Work from `whatif-fc/`.
 
 Because a Blender episode takes ~80-95 min to render on this 2-core machine, only the winning branch is built, inside the
 run, after the votes are counted. Keep the session busy while it renders (poll the log every few minutes with `sleep`;

@@ -260,7 +260,9 @@
      "beat": "Library, day. Hook: Nia walks at the camera with a pink wallet ('$500 CASH. HER BULLY'S.'). Earlier: Chloe at Nia's table: 'Is that jacket from the lost and found?' Nia: 'Rent's due Friday. I'm $400 short.' Chloe walks off, her wallet slips out of her pocket. Nia opens it: five $100 notes + Chloe's ID ('Five hundred. Cash.'). Chloe in the aisle: 'My wallet! Where's my wallet?' Nia hides it behind her back. 'Nobody saw.' Clue: the ceiling camera dome with its red light. Vote A give it back / B keep it."
     }
    ],
-   "canon": []
+   "canon": [
+    "fk01 (posted 2026-12-14, Instagram): in the Halden College library Chloe Vance leans over Nia's table: 'Is that jacket from the lost and found?' Nia, alone with a FINAL NOTICE (rent $650, paid $250, owed $400): 'Rent's due Friday. I'm $400 short.' Chloe walks off and her pink wallet slips out of her coat pocket onto the floor. Nia opens it: five $100 notes and Chloe's student ID ('Five hundred. Cash.'). In the aisle Chloe pats her pockets: 'My wallet! Where's my wallet?' Nia hides it behind her back. Narrator: 'Nobody saw.' Clue: a ceiling camera dome with a red light over the reading room. Vote A give it back / B keep it."
+   ]
   }
  ],
  "episodes": [
@@ -2074,7 +2076,7 @@
    "ep": "fk01",
    "slug": "fk01-her-bullys-wallet",
    "arc": "s2-finders-keepers",
-   "status": "ready",
+   "status": "partial",
    "built": "2026-12-14",
    "duration_s": 20.0,
    "engine": "blender",
@@ -2119,7 +2121,23 @@
    },
    "analysis_changes": "analytics.analysis-2026-12-14",
    "vote_count_on_or_after": "2026-12-15",
-   "note": "New story (Finders Keepers, Ep 1). Blender, 233 rendered frames (10 samples), all in the new Halden College library set. Frame 1: sunlit library aisle, Nia walks at the camera holding Chloe's pink wallet and looks up into the lens at 0.25 s; hook 'SHE FOUND $500. / IT'S HER BULLY'S.', badge 'NEW STORY · EP 1'. 1.5 s Chloe at Nia's table ('Is that jacket from the lost and found?'). 3.2 s Nia: 'Rent's due Friday. I'm $400 short.' 5.0 s floor level: the wallet slips out of Chloe's pocket. 6.4 s Nia opens it: five fictional $100 notes + Chloe's ID ('Five hundred. Cash.'). 7.9 s Chloe in the aisle: 'My wallet! Where's my wallet?', Nia behind her. 9.4 s Nia hides it behind her back ('Nobody saw...'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 13.6-18.4 'HER BULLY'S $500. WHAT WOULD YOU DO?' A GIVE IT BACK / B KEEP IT, footer FOLLOW SO YOU SEE EP 2. Clue 18.4: the ceiling camera's red light ('Rewatch. Look up.')."
+   "note": "New story (Finders Keepers, Ep 1). Blender, 233 rendered frames (10 samples), all in the new Halden College library set. Frame 1: sunlit library aisle, Nia walks at the camera holding Chloe's pink wallet and looks up into the lens at 0.25 s; hook 'SHE FOUND $500. / IT'S HER BULLY'S.', badge 'NEW STORY · EP 1'. 1.5 s Chloe at Nia's table ('Is that jacket from the lost and found?'). 3.2 s Nia: 'Rent's due Friday. I'm $400 short.' 5.0 s floor level: the wallet slips out of Chloe's pocket. 6.4 s Nia opens it: five fictional $100 notes + Chloe's ID ('Five hundred. Cash.'). 7.9 s Chloe in the aisle: 'My wallet! Where's my wallet?', Nia behind her. 9.4 s Nia hides it behind her back ('Nobody saw...'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 13.6-18.4 'HER BULLY'S $500. WHAT WOULD YOU DO?' A GIVE IT BACK / B KEEP IT, footer FOLLOW SO YOU SEE EP 2. Clue 18.4: the ceiling camera's red light ('Rewatch. Look up.').",
+   "posts": {
+    "youtube": "PENDING",
+    "youtube_note": "2026-12-14: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting.",
+    "tiktok": "MANUAL",
+    "tiktok_note": "2026-12-14: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "instagram": {
+     "media_id": "17977411236190658",
+     "posted": "2026-12-14",
+     "via": "windsor",
+     "pinned_comment_id": "18152363434577535",
+     "cover_offset_ms": 12500,
+     "permalink": "https://www.instagram.com/reel/Dg8MzTaNvYy/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-14). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {

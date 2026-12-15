@@ -164,6 +164,17 @@ the clue as one still.
   hero walking at the lens skip least (lh03 30.6%, lh04 33.6%) vs night/villain openers (lh07 53.4%, lh06 50%). **From fk01:**
   frame 1 in daylight with the hero's face moving at the lens; a standalone moral dilemma ("What would YOU do?") with the
   stake spoken by the hero by ~3 s; a new story (EP 1) instead of a part 8. YouTube/TikTok still blocked by Buffer (6th day).
+- **fk02 (A: GIVE IT BACK, 2-0 on Instagram):** in the aisle Nia handed Chloe her wallet ('You dropped this. It's all there.'); Chloe
+  counted **four** $100 notes ('Four hundred? There were five.'), pointed: 'You took a hundred. Thief!' Nia: 'I needed it. I still gave
+  it back.' Chloe: 'Tell the library. Bye-bye, job.' and stormed off with the wallet. **Clue:** the fifth fictional $100 note lies on the
+  floor by Chloe's feet (x = LX + 0.42, y = -1.75; it slipped out when she opened the wallet), seen from the ceiling camera (CCTV shot from the dome, 19 mm, REC /
+  CAM 3 · LIBRARY overlay in episode.py). Vote A CHECK THE CAMERA / B PAY HER $100. Staging that works in the 1.5 m aisle: Nia at
+  (LX-0.05, -1.35) facing -Y, Chloe at (LX+0.05, -2.15) facing +Y; for the speaker's face put the camera on the far side of the aisle
+  (x ±0.6-0.7) so the other character falls outside the narrow 9:16 frame instead of filling it with a blurred shoulder.
+- **Data 2026-12-15 (fk01, ~22 h, Instagram only):** 129 views, skip 38.7% (lh07 53.5%, lh06 50%), avg watch 7.40 s, and **2 real votes
+  (both A)** within 3 h: the first viewer votes Instagram ever gave this account. Keep the standalone two-option 'What would YOU do?'
+  dilemma and the daylight hero-walk opener. Samir's own horror Short (2026-12-14) got 1,162 YouTube views and skipped only 20.2% on
+  Instagram: reach is blocked by Buffer (no YouTube/TikTok uploads since 2026-12-08), not by the videos.
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

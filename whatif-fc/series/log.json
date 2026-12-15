@@ -258,6 +258,11 @@
      "ep": "fk01",
      "slug": "fk01-her-bullys-wallet",
      "beat": "Library, day. Hook: Nia walks at the camera with a pink wallet ('$500 CASH. HER BULLY'S.'). Earlier: Chloe at Nia's table: 'Is that jacket from the lost and found?' Nia: 'Rent's due Friday. I'm $400 short.' Chloe walks off, her wallet slips out of her pocket. Nia opens it: five $100 notes + Chloe's ID ('Five hundred. Cash.'). Chloe in the aisle: 'My wallet! Where's my wallet?' Nia hides it behind her back. 'Nobody saw.' Clue: the ceiling camera dome with its red light. Vote A give it back / B keep it."
+    },
+    {
+     "ep": "fk02",
+     "slug": "fk02-a-give-it-back",
+     "beat": "Voted A. Nia returns the wallet; Chloe counts $400 and calls her a thief, threatens her library job; the fifth note lies on the floor (CCTV). Vote A check the camera / B pay her $100."
     }
    ],
    "canon": [
@@ -2124,9 +2129,9 @@
    "note": "New story (Finders Keepers, Ep 1). Blender, 233 rendered frames (10 samples), all in the new Halden College library set. Frame 1: sunlit library aisle, Nia walks at the camera holding Chloe's pink wallet and looks up into the lens at 0.25 s; hook 'SHE FOUND $500. / IT'S HER BULLY'S.', badge 'NEW STORY · EP 1'. 1.5 s Chloe at Nia's table ('Is that jacket from the lost and found?'). 3.2 s Nia: 'Rent's due Friday. I'm $400 short.' 5.0 s floor level: the wallet slips out of Chloe's pocket. 6.4 s Nia opens it: five fictional $100 notes + Chloe's ID ('Five hundred. Cash.'). 7.9 s Chloe in the aisle: 'My wallet! Where's my wallet?', Nia behind her. 9.4 s Nia hides it behind her back ('Nobody saw...'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 13.6-18.4 'HER BULLY'S $500. WHAT WOULD YOU DO?' A GIVE IT BACK / B KEEP IT, footer FOLLOW SO YOU SEE EP 2. Clue 18.4: the ceiling camera's red light ('Rewatch. Look up.').",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-14: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting.",
+    "youtube_note": "2026-12-14: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-15: upload_asset (url and file) still returns the same permission error; still PENDING. Not on YouTube (the only new YouTube Short, FORDd8kZewE on 2026-12-14, is Samir's own horror Short 'If Your Shadow Takes a Bow, Don't Clap').",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-14: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-14: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-15: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
     "instagram": {
      "media_id": "17977411236190658",
      "posted": "2026-12-14",
@@ -2137,7 +2142,89 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-14). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 2,
+    "B": 0,
+    "result": "A",
+    "decided_by": "most votes",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 2,
+      "B": 0,
+      "comments_read": 3,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-15 17:37 UTC",
+    "options": {
+     "A": "GIVE IT BACK",
+     "B": "KEEP IT"
+    },
+    "note": "First real viewer votes of the 3D series: two Instagram comments 'A' (iamthegoattiny, jason9561665). YouTube/TikTok never got the episode (Buffer upload permission). A: GIVE IT BACK -> fk02-a-give-it-back."
    }
+  },
+  {
+   "ep": "fk02",
+   "slug": "fk02-a-give-it-back",
+   "arc": "s2-finders-keepers",
+   "status": "ready",
+   "built": "2026-12-15",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "fk01-her-bullys-wallet",
+   "branch": "A",
+   "video": "whatif-fc/videos/fk02-a-give-it-back.mp4",
+   "choice": {
+    "question": "She called you a thief. What would you do?",
+    "A": "CHECK THE CAMERA",
+    "B": "PAY HER $100",
+    "keywords": {
+     "A": [
+      "CHECK THE CAMERA",
+      "CHECK CAMERA",
+      "CAMERA",
+      "THE CAMERA",
+      "CHECK THE TAPE",
+      "THE TAPE",
+      "TAPE",
+      "FOOTAGE",
+      "CHECK THE FOOTAGE",
+      "CCTV",
+      "PROVE IT",
+      "SHOW THE CAMERA"
+     ],
+     "B": [
+      "PAY HER $100",
+      "PAY HER",
+      "PAY",
+      "PAY 100",
+      "PAY $100",
+      "PAY THE 100",
+      "GIVE HER 100",
+      "GIVE HER $100",
+      "JUST PAY",
+      "PAY IT"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-15",
+   "vote_count_on_or_after": "2026-12-16",
+   "note": "fk01's vote: A 2 / B 0 (Instagram; the first real votes of the series) -> GIVE IT BACK. Blender, 231 rendered frames (10 samples, ~2 h incl. a CCTV re-render), library set from fk01. Frame 1: Nia walks down the sunlit aisle at the camera with Chloe's pink wallet, looks up into the lens at 0.25 s; hook 'GAVE IT BACK. / NOW SHE'S A THIEF?', badge 'EP 2 · YOU VOTED: GIVE IT BACK'. 1.5 s Nia hands it over ('You dropped this. It's all there.'). 3.2 s over Nia's shoulder Chloe counts four notes ('Four hundred? There were five.'). 5.0 s low angle: Chloe points ('You took a hundred. Thief!'). 6.4 s Nia close ('I needed it. I still gave it back.'). 7.9 s Chloe smirks ('Tell the library. Bye-bye, job.'). 9.4 s CCTV view from the ceiling dome (REC, CAM 3 · LIBRARY): Chloe storms off, the fifth $100 note on the floor by Nia's feet ('Her job. Her rent. And one camera saw it all.'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 'SHE CALLED YOU A THIEF. WHAT WOULD YOU DO?' A CHECK THE CAMERA / B PAY HER $100, FOLLOW SO YOU SEE EP 3. Clue 18.4: the note on the floor ('Rewatch. Look down.'). Cover 12.5 s.",
+   "posts": {}
   }
  ],
  "accounts": {
@@ -3496,6 +3583,53 @@
     "Frame 1 in daylight with the hero's face moving at the lens (lh03/lh04 skip 30.6-33.6% vs lh07 53.4% at night): fk01 opens in a sunlit library aisle, Nia walking at the camera with the wallet, looking up at 0.25 s.",
     "A standalone moral dilemma a cold viewer gets in 1 s (her bully's wallet, $500 cash, rent due) with the emotional stake spoken by the hero by 3.2 s ('Rent's due Friday. I'm $400 short.'), because the emotional, resolved lh07 drew 10 likes and 803 views.",
     "A new story with its own EP 1 badge instead of a part 8, and the vote framed as 'WHAT WOULD YOU DO?' with two short options (A GIVE IT BACK / B KEEP IT); title leads with the stake + twist ('She Found Her Bully's Wallet. $500 Cash.')."
+   ]
+  },
+  "fk01-her-bullys-wallet": {
+   "date": "2026-12-15",
+   "hours_since_post": 22.2,
+   "instagram": {
+    "media_id": "17977411236190658",
+    "views": 129,
+    "skip_rate": 0.387,
+    "avg_watch_s": 7.4,
+    "likes": 1,
+    "comments": 3,
+    "real_comments": 2,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission)",
+   "tiktok": "not posted (manual post not found on TikTok)"
+  },
+  "outside-2026-12-14-after-closing": {
+   "date": "2026-12-15",
+   "note": "Not a What If FC episode: a separate horror Short ('If Your Shadow Takes a Bow, Don't Clap' / 'The theater was empty. So who clapped?') that Samir posted himself on 2026-12-14 ~21:15 UTC.",
+   "youtube": {
+    "url": "https://www.youtube.com/shorts/FORDd8kZewE",
+    "views": 1162,
+    "likes": 10,
+    "comments": 0,
+    "source": "Buffer get_post metrics 2026-12-15 14:48 UTC"
+   },
+   "instagram": {
+    "media_id": "18127568516515420",
+    "views": 149,
+    "skip_rate": 0.202,
+    "avg_watch_s": 12.64,
+    "likes": 1
+   }
+  },
+  "analysis-2026-12-15": {
+   "findings": [
+    "fk01 (Instagram, ~22 h): 129 views, skip 38.7%, avg watch 7.40 s (37% of 20 s), 1 like. The daylight hero-walk opener skipped far less than lh07's night opener (53.5%) and lh06's villain opener (50%), though not as well as lh03 (30.6%).",
+    "Votes: 2 real comments on fk01, both 'A' (GIVE IT BACK), within 3 h of posting: the first real viewer votes Instagram has ever given this account (0 on the previous six vote episodes). The standalone 'What would YOU do?' dilemma with two one-word-answer options gets answers.",
+    "Reach is the bottleneck, not the videos: Samir's own horror Short posted on 2026-12-14 got 1,162 YouTube views in ~17 h, while What If FC has not reached YouTube or TikTok since 2026-12-08 because Buffer's upload permission still needs a reconnect (7th day). On Instagram that Short skipped 20.2% with 12.6 s avg watch on similar reach (149 views)."
+   ],
+   "changes_for_next": [
+    "Keep the daylight opener with the hero walking at the lens (fk01 skip 38.7% vs 53.5% for lh07's night opener), but make the hook a twist the cold viewer gets in one line: 'SHE GAVE IT BACK. / NOW SHE'S A THIEF?'.",
+    "Keep the two-option 'What would YOU do?' vote that drew fk01's 2 votes, and make the clue an action viewers can do in the comments: a fifth $100 note visible on the floor in the CCTV shot at 0:10, pinned comment 'Pause at 0:10 and look at the floor'.",
+    "Dialogue in every shot with Nia's emotional line at 6.5 s and a new high CCTV angle at 9.4 s to hold the middle (fk01 avg watch 7.40 s = 37%; lh04's dialogue-through-the-middle reached 70%)."
    ]
   }
  }

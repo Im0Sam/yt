@@ -1,0 +1,487 @@
+{
+ "id": "fk02",
+ "slug": "fk02-a-give-it-back",
+ "arc": "s2-finders-keepers",
+ "title_internal": "Finders Keepers, Ep 2A - Give It Back (viewers voted A)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 802,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 2 · YOU VOTED: GIVE IT BACK",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "GAVE IT BACK.",
+  "line2": "NOW SHE'S A THIEF?",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She gave it back. Now she's the thief.",
+   "caption": "SHE GAVE IT BACK. NOW SHE'S THE THIEF?",
+   "hl": [
+    "BACK.",
+    "THIEF?"
+   ],
+   "anchor": 0.25,
+   "speed": 1.55
+  },
+  {
+   "text": "You dropped this. It's all there.",
+   "caption": "\"YOU DROPPED THIS. IT'S ALL THERE.\"",
+   "hl": [
+    "ALL",
+    "THERE.\""
+   ],
+   "anchor": 1.62,
+   "speed": 1.35,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Four hundred? There were five.",
+   "caption": "\"FOUR HUNDRED? THERE WERE FIVE.\"",
+   "hl": [
+    "FOUR",
+    "FIVE.\""
+   ],
+   "anchor": 3.25,
+   "speed": 1.3,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "You took a hundred. Thief!",
+   "caption": "\"YOU TOOK A HUNDRED. THIEF!\"",
+   "hl": [
+    "THIEF!\""
+   ],
+   "anchor": 5.05,
+   "speed": 1.35,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "I needed it. I still gave it back.",
+   "caption": "\"I NEEDED IT. I STILL GAVE IT BACK.\"",
+   "hl": [
+    "NEEDED",
+    "BACK.\""
+   ],
+   "anchor": 6.5,
+   "speed": 1.35,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Tell the library. Bye bye, job.",
+   "caption": "\"TELL THE LIBRARY. BYE-BYE, JOB.\"",
+   "hl": [
+    "LIBRARY.",
+    "JOB.\""
+   ],
+   "anchor": 8.0,
+   "speed": 1.35,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "Her job. Her rent. And one camera saw it all.",
+   "caption": "HER JOB. HER RENT. AND ONE CAMERA SAW IT ALL.",
+   "hl": [
+    "CAMERA"
+   ],
+   "anchor": 9.5,
+   "speed": 1.45
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Check the camera, or pay her a hundred?",
+   "caption": "CHECK THE CAMERA, OR PAY HER $100?",
+   "hl": [
+    "CAMERA,",
+    "$100?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.4
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode three.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 3.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Look down.",
+   "caption": "REWATCH. LOOK DOWN.",
+   "hl": [
+    "DOWN."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "She called you a thief. What would you do?",
+  "A": "CHECK THE CAMERA",
+  "B": "PAY HER $100",
+  "keywords": {
+   "A": [
+    "CHECK THE CAMERA",
+    "CHECK CAMERA",
+    "CAMERA",
+    "THE CAMERA",
+    "CHECK THE TAPE",
+    "THE TAPE",
+    "TAPE",
+    "FOOTAGE",
+    "CHECK THE FOOTAGE",
+    "CCTV",
+    "PROVE IT",
+    "SHOW THE CAMERA"
+   ],
+   "B": [
+    "PAY HER $100",
+    "PAY HER",
+    "PAY",
+    "PAY 100",
+    "PAY $100",
+    "PAY THE 100",
+    "GIVE HER 100",
+    "GIVE HER $100",
+    "JUST PAY",
+    "PAY IT"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.05
+   ],
+   [
+    13.6,
+    0.05
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.12
+   ],
+   [
+    3.2,
+    0.16
+   ],
+   [
+    5.0,
+    0.12
+   ],
+   [
+    6.4,
+    0.2
+   ],
+   [
+    7.9,
+    0.14
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    3.2,
+    52.0
+   ],
+   [
+    6.4,
+    49.0
+   ],
+   [
+    9.4,
+    52.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 4.95,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 5.95,
+    "gain": 0.55,
+    "dur": 0.6,
+    "f": 90,
+    "click": 0.7
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 6.5,
+    "until": 7.9,
+    "period": 0.55,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "footsteps",
+    "t": 9.8,
+    "n": 6,
+    "step": 0.3,
+    "gain": 0.3
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.0,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Returned Her Bully's $500. Now She's Called a Thief | Finders Keepers Ep 2",
+  "description": "Viewers voted A, so Nia gave Chloe her wallet back: \"It's all there.\" Chloe counted four $100 notes, not five, and called her a thief in front of the whole library. Now Nia's library job is on the line.\nFinders Keepers, Episode 2. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (check the camera) or B (pay her $100). Most votes decides Episode 3 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "finders keepers",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "bully",
+   "found wallet",
+   "honesty"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Viewers voted A, so Nia gave her bully's wallet back. Chloe counted $400, not $500, and called her a thief. Now Nia's library job is on the line.",
+  "question": "She called you a thief. What would YOU do?",
+  "options": {
+   "A": "CHECK THE CAMERA",
+   "B": "PAY HER $100"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Pause at 0:10 and look at the floor 👀 Then vote: A = CHECK THE CAMERA, B = PAY HER $100. Most votes decides Episode 3. Follow so you see it."
+ }
+}

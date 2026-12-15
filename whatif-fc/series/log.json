@@ -266,7 +266,8 @@
     }
    ],
    "canon": [
-    "fk01 (posted 2026-12-14, Instagram): in the Halden College library Chloe Vance leans over Nia's table: 'Is that jacket from the lost and found?' Nia, alone with a FINAL NOTICE (rent $650, paid $250, owed $400): 'Rent's due Friday. I'm $400 short.' Chloe walks off and her pink wallet slips out of her coat pocket onto the floor. Nia opens it: five $100 notes and Chloe's student ID ('Five hundred. Cash.'). In the aisle Chloe pats her pockets: 'My wallet! Where's my wallet?' Nia hides it behind her back. Narrator: 'Nobody saw.' Clue: a ceiling camera dome with a red light over the reading room. Vote A give it back / B keep it."
+    "fk01 (posted 2026-12-14, Instagram): in the Halden College library Chloe Vance leans over Nia's table: 'Is that jacket from the lost and found?' Nia, alone with a FINAL NOTICE (rent $650, paid $250, owed $400): 'Rent's due Friday. I'm $400 short.' Chloe walks off and her pink wallet slips out of her coat pocket onto the floor. Nia opens it: five $100 notes and Chloe's student ID ('Five hundred. Cash.'). In the aisle Chloe pats her pockets: 'My wallet! Where's my wallet?' Nia hides it behind her back. Narrator: 'Nobody saw.' Clue: a ceiling camera dome with a red light over the reading room. Vote A give it back / B keep it.",
+    "fk02 (voted A 2-0, posted 2026-12-15, Instagram): in the library aisle Nia handed Chloe her wallet: 'You dropped this. It's all there.' Chloe counted four $100 notes: 'Four hundred? There were five.' She pointed: 'You took a hundred. Thief!' Nia: 'I needed it. I still gave it back.' Chloe: 'Tell the library. Bye-bye, job.' and stormed off with the wallet. The ceiling camera (CAM 3) saw it all, including the fifth $100 note lying on the floor by Chloe's feet. Vote A check the camera / B pay her $100."
    ]
   }
  ],
@@ -2180,7 +2181,7 @@
    "ep": "fk02",
    "slug": "fk02-a-give-it-back",
    "arc": "s2-finders-keepers",
-   "status": "ready",
+   "status": "partial",
    "built": "2026-12-15",
    "duration_s": 20.0,
    "engine": "blender",
@@ -2224,7 +2225,22 @@
    "analysis_changes": "analytics.analysis-2026-12-15",
    "vote_count_on_or_after": "2026-12-16",
    "note": "fk01's vote: A 2 / B 0 (Instagram; the first real votes of the series) -> GIVE IT BACK. Blender, 231 rendered frames (10 samples, ~2 h incl. a CCTV re-render), library set from fk01. Frame 1: Nia walks down the sunlit aisle at the camera with Chloe's pink wallet, looks up into the lens at 0.25 s; hook 'GAVE IT BACK. / NOW SHE'S A THIEF?', badge 'EP 2 · YOU VOTED: GIVE IT BACK'. 1.5 s Nia hands it over ('You dropped this. It's all there.'). 3.2 s over Nia's shoulder Chloe counts four notes ('Four hundred? There were five.'). 5.0 s low angle: Chloe points ('You took a hundred. Thief!'). 6.4 s Nia close ('I needed it. I still gave it back.'). 7.9 s Chloe smirks ('Tell the library. Bye-bye, job.'). 9.4 s CCTV view from the ceiling dome (REC, CAM 3 · LIBRARY): Chloe storms off, the fifth $100 note on the floor by Nia's feet ('Her job. Her rent. And one camera saw it all.'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 'SHE CALLED YOU A THIEF. WHAT WOULD YOU DO?' A CHECK THE CAMERA / B PAY HER $100, FOLLOW SO YOU SEE EP 3. Clue 18.4: the note on the floor ('Rewatch. Look down.'). Cover 12.5 s.",
-   "posts": {}
+   "posts": {
+    "youtube": "PENDING",
+    "youtube_note": "2026-12-15: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting.",
+    "tiktok": "MANUAL",
+    "tiktok_note": "2026-12-15: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "instagram": {
+     "media_id": "18143134057634576",
+     "posted": "2026-12-15",
+     "via": "windsor",
+     "pinned_comment_id": "17971639773229980",
+     "cover_offset_ms": 12500,
+     "permalink": "https://www.instagram.com/reel/Dg-3CTKKr_D/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-15). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {

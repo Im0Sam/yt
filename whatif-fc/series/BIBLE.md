@@ -175,6 +175,17 @@ the clue as one still.
   (both A)** within 3 h: the first viewer votes Instagram ever gave this account. Keep the standalone two-option 'What would YOU do?'
   dilemma and the daylight hero-walk opener. Samir's own horror Short (2026-12-14) got 1,162 YouTube views and skipped only 20.2% on
   Instagram: reach is blocked by Buffer (no YouTube/TikTok uploads since 2026-12-08), not by the videos.
+- **Data 2026-12-16 (fk02, ~21 h, Instagram only):** 137 views, skip **36.1%** (best of Finders Keepers; fk01 38.1%), avg watch 7.68 s
+  (fk01 7.63 s): viewers leave at ~7-8 s, before fk02's 9.4 s CCTV reveal. **0 votes** on CHECK THE CAMERA / PAY HER $100 (fk01's
+  GIVE IT BACK / KEEP IT drew 3 voters). **From fk03:** vote options are a gut moral choice (revenge / mercy, keep / give), never a
+  procedure; the payoff of the last vote lands by ~5 s and the new twist by ~7 s. Tie-break picked A (CHECK THE CAMERA).
+- **fk03 (A: CHECK THE CAMERA):** new **staff office** set (fk03 scene3d.py, x = 430): grey-blue carpet, desk with a CCTV monitor
+  (`mon_play.png` HALDEN SECURITY · PLAYBACK / `mon_send.png` SHARE CLIP · SEND TO: ALL HALDEN STUDENTS), black office chair (Nia sits
+  facing +Y), rota board (NIA 6-10PM Mon/Wed/Thu) and STAFF ONLY sign by the door, shelves of lost-property boxes, window on the left.
+  The playback (CAM 3, ZOOM 4X) showed the fifth $100 slip out of Chloe's own open wallet. Chloe cracked: 'That was my rent too. Dad lost
+  everything.' / 'Please. Don't show anyone.' **Clue:** Chloe's phone on the desk: DAD 'SORRY SWEETHEART. THE CARD'S CANCELLED. I CAN'T
+  SEND RENT THIS MONTH.' + LANDLORD 'FRIDAY OR YOU'RE OUT.' (both girls' rent is due Friday). Vote A SHOW EVERYONE / B KEEP IT QUIET.
+  Cameras in front of the seated Nia must sit >=0.6 m to the side of the monitor or it fills half the frame.
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

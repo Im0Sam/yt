@@ -1,0 +1,520 @@
+{
+ "id": "fk03",
+ "slug": "fk03-a-check-the-camera",
+ "arc": "s2-finders-keepers",
+ "title_internal": "Finders Keepers, Ep 3A - Check the Camera (fk02 tied 0-0, tie-break A)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 803,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 3 · OPTION A: CHECK THE CAMERA",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "CAMERA SAW IT.",
+  "line2": "NOW SHE'S BEGGING.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She checked the camera. Now her bully is begging.",
+   "caption": "SHE CHECKED THE CAMERA. NOW HER BULLY IS BEGGING.",
+   "hl": [
+    "CAMERA.",
+    "BEGGING."
+   ],
+   "anchor": 0.25,
+   "speed": 1.75
+  },
+  {
+   "text": "Go on, thief. Show me.",
+   "caption": "\"GO ON, THIEF. SHOW ME.\"",
+   "hl": [
+    "THIEF.",
+    "ME.\""
+   ],
+   "anchor": 1.62,
+   "speed": 1.3,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "I didn't take it. Camera three. Watch.",
+   "caption": "\"I DIDN'T TAKE IT. CAMERA 3. WATCH.\"",
+   "hl": [
+    "DIDN'T",
+    "WATCH.\""
+   ],
+   "anchor": 3.25,
+   "speed": 1.35,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Watch her hands. The fifth hundred falls out.",
+   "caption": "WATCH HER HANDS. THE FIFTH $100 FALLS OUT.",
+   "hl": [
+    "HANDS.",
+    "$100"
+   ],
+   "anchor": 5.0,
+   "speed": 1.45
+  },
+  {
+   "text": "That was my rent too. Dad lost everything.",
+   "caption": "\"THAT WAS MY RENT TOO. DAD LOST EVERYTHING.\"",
+   "hl": [
+    "RENT",
+    "EVERYTHING.\""
+   ],
+   "anchor": 7.05,
+   "speed": 1.45,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "Please. Don't show anyone.",
+   "caption": "\"PLEASE. DON'T SHOW ANYONE.\"",
+   "hl": [
+    "PLEASE.",
+    "ANYONE.\""
+   ],
+   "anchor": 8.7,
+   "speed": 1.35,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "One click, and the whole college sees it.",
+   "caption": "ONE CLICK, AND THE WHOLE COLLEGE SEES IT.",
+   "hl": [
+    "CLICK,",
+    "COLLEGE"
+   ],
+   "anchor": 10.05,
+   "speed": 1.55
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Show everyone, or keep it quiet?",
+   "caption": "SHOW EVERYONE, OR KEEP IT QUIET?",
+   "hl": [
+    "EVERYONE,",
+    "QUIET?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode four.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 4.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read her phone.",
+   "caption": "REWATCH. READ HER PHONE.",
+   "hl": [
+    "PHONE."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "Your bully is begging. What would you do?",
+  "A": "SHOW EVERYONE",
+  "B": "KEEP IT QUIET",
+  "keywords": {
+   "A": [
+    "SHOW EVERYONE",
+    "SHOW",
+    "SHOW IT",
+    "SEND",
+    "SEND IT",
+    "SHARE",
+    "SHARE IT",
+    "POST IT",
+    "POST",
+    "EXPOSE HER",
+    "EXPOSE",
+    "KARMA",
+    "SHE DESERVES IT",
+    "PAYBACK",
+    "REVENGE",
+    "EVERYONE",
+    "CLICK SEND",
+    "PRESS SEND"
+   ],
+   "B": [
+    "KEEP IT QUIET",
+    "KEEP QUIET",
+    "QUIET",
+    "DELETE IT",
+    "DELETE",
+    "CANCEL",
+    "DON'T SEND",
+    "DONT SEND",
+    "DON'T SHOW",
+    "DONT SHOW",
+    "LET IT GO",
+    "FORGIVE HER",
+    "FORGIVE",
+    "HELP HER",
+    "BE KIND",
+    "MERCY",
+    "KEEP IT",
+    "SECRET"
+   ]
+  },
+  "tie_break": "B"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.04
+   ],
+   [
+    1.5,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.12
+   ],
+   [
+    3.2,
+    0.14
+   ],
+   [
+    4.9,
+    0.18
+   ],
+   [
+    6.5,
+    0.22
+   ],
+   [
+    7.0,
+    0.16
+   ],
+   [
+    8.6,
+    0.18
+   ],
+   [
+    10.0,
+    0.2
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    3.2,
+    52.0
+   ],
+   [
+    4.9,
+    49.0
+   ],
+   [
+    7.0,
+    46.0
+   ],
+   [
+    10.0,
+    49.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 2.0,
+    "gain": 0.25
+   },
+   {
+    "type": "click",
+    "t": 2.15,
+    "gain": 0.2
+   },
+   {
+    "type": "click",
+    "t": 2.6,
+    "gain": 0.25
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 4.75,
+    "gain": 0.45
+   },
+   {
+    "type": "static",
+    "t": 4.9,
+    "gain": 0.25,
+    "dur": 0.35
+   },
+   {
+    "type": "whoosh",
+    "t": 5.85,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 3000,
+    "hi": 600
+   },
+   {
+    "type": "hit",
+    "t": 6.55,
+    "gain": 0.6,
+    "dur": 0.7,
+    "f": 85,
+    "click": 0.7
+   },
+   {
+    "type": "whoosh",
+    "t": 6.95,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 7.2,
+    "until": 8.6,
+    "period": 0.6,
+    "gain": 0.25
+   },
+   {
+    "type": "whoosh",
+    "t": 8.55,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 9.95,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.1,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "Her Bully Called Her a Thief. The Camera Saw Everything | Finders Keepers Ep 3",
+  "description": "Nia checked the library camera. The playback showed the fifth $100 falling out of Chloe's own wallet. Then Chloe cracked: \"That was my rent too. Dad lost everything. Please. Don't show anyone.\" One click sends the clip to the whole college.\nFinders Keepers, Episode 3. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (show everyone) or B (keep it quiet). Most votes decides Episode 4 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "finders keepers",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "bully",
+   "cctv",
+   "revenge or mercy"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Chloe called Nia a thief. The library camera showed the fifth $100 fell out of Chloe's own wallet. Now Chloe is begging her not to show anyone.",
+  "question": "Your bully is begging. What would YOU do?",
+  "options": {
+   "A": "SHOW EVERYONE",
+   "B": "KEEP IT QUIET"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Pause at 0:18 and read Chloe's phone 👀 Then vote: A = SHOW EVERYONE, B = KEEP IT QUIET. Most votes decides Episode 4. Follow so you see it."
+ }
+}

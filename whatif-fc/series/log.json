@@ -263,6 +263,11 @@
      "ep": "fk02",
      "slug": "fk02-a-give-it-back",
      "beat": "Voted A. Nia returns the wallet; Chloe counts $400 and calls her a thief, threatens her library job; the fifth note lies on the floor (CCTV). Vote A check the camera / B pay her $100."
+    },
+    {
+     "ep": "fk03",
+     "slug": "fk03-a-check-the-camera",
+     "beat": "fk02 tied 0-0, tie-break A. The staff office: Nia plays back CAM 3; the fifth $100 fell out of Chloe's own wallet. Chloe cracks: the $500 was her rent too, her dad lost everything; she begs Nia not to show anyone. SHARE CLIP to all students on screen. Vote A show everyone / B keep it quiet."
     }
    ],
    "canon": [
@@ -1712,7 +1717,7 @@
    "vote_count_on_or_after": "2026-12-10",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-09: Buffer create_post now needs the video uploaded first (upload_asset), and upload_asset returned 'This connector requires additional permissions. The user needs to reconnect it from connector settings'. Not posted. Retry once Samir reconnects Buffer (or skip if he uploads it by hand: check first). 2026-12-10: upload_asset (url and file) still returns the same permission error; still PENDING. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
     "tiktok_note": "2026-12-09: same Buffer upload_asset permission error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it before anything else. 2026-12-10: no lh03 post on TikTok per Windsor tiktok_organic and Buffer; left as MANUAL (Samir's file from 12-09). 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-12: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-13: no post on TikTok per Windsor tiktok_organic and Buffer (latest is lh02); still MANUAL. 2026-12-14: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
@@ -1804,7 +1809,7 @@
    "vote_count_on_or_after": "2026-12-11",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-10: Buffer upload_asset still returns 'This connector requires additional permissions' (needs Samir to reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-10: Buffer upload_asset still returns 'This connector requires additional permissions' (needs Samir to reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-11: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
     "tiktok_note": "2026-12-10: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-11: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-12: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-13: no post on TikTok per Windsor tiktok_organic and Buffer (latest is lh02); still MANUAL. 2026-12-14: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
@@ -1899,7 +1904,7 @@
    "vote_count_on_or_after": "2026-12-12",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-11: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-11: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title/description in case he uploads by hand: check YouTube before posting. 2026-12-12: upload_asset (url) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
     "tiktok_note": "2026-12-11: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-12: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-13: no post on TikTok per Windsor tiktok_organic and Buffer (latest is lh02); still MANUAL. 2026-12-14: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
@@ -2001,7 +2006,7 @@
    "note": "lh05's vote tied 0-0 (Instagram only), so the tie-break picked B (GIVE IT BACK). Finale vote. Blender, 229 rendered frames (10 samples, ~75 min). Frame 1: Rosa's Diner glass door swung open, Trent storming in at the camera, pointing; hook 'BULLY'S PHONE. / HE GAVE IT BACK.', badge 'EP 6 · OPTION B: GIVE IT BACK'. 1.5 s over Eli's shoulder: Trent 'Give me that.' 3.0 s side view: Eli holds the phone out ('Here. It's yours.'), Trent snatches it at 3.95 s. 4.5 s Trent in his phone's glow: 'You watched it, didn't you?' 6.0 s Eli: 'No. I'm not you.' 7.4 s new night set outside the diner (pink neon ROSA'S, CLOSED sign): Eli walks out, Jay pushes off the streetlamp. 8.9 s Jay: 'I laughed when he filmed you.' 10.3 s two-shot under the windows, Jay holds out his hand: 'I'm sorry, Eli.' 11.4 s Eli turns into the lens ('A OR B? COMMENT NOW', 'He wants his best friend back.'), vote card 'JAY SAYS SORRY. WHAT WOULD YOU DO?' A FORGIVE HIM / B WALK AWAY + 'YOU DECIDE THE ENDING', rewatch clue: staff board NEW GUY crossed out, ELI written in, sticky note SORRY - J ('Look who wrote his name.'), loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-12: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-12: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-13: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
     "tiktok_note": "2026-12-12: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-13: no post on TikTok per Windsor tiktok_organic and Buffer (latest is lh02); still MANUAL. 2026-12-14: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
     "instagram": {
@@ -2063,9 +2068,9 @@
    "note": "lh06's finale vote tied 0-0 (Instagram only), so the tie-break picked A (FORGIVE HIM). THE ENDING, no vote. Blender, 223 rendered frames (10 samples, ~95 min). Frame 1: night outside Rosa's Diner, over Jay's shoulder: Eli steps in at the camera and looks up into the lens at 0.25 s; hook 'HE LAUGHED. / ELI FORGAVE HIM.', badge 'EP 7 · THE ENDING · OPTION A: FORGIVE'. 1.5 s handshake under the neon ('Took you long enough.'). 3.0 s Jay: 'Let's earn back your mom's hundred.' 4.5 s day, Eli walks down the diner aisle at the camera with two plates ('Two weeks. Double shifts.'). 6.0 s Rosa hands him his PAY envelope ('Payday. You earned every cent.'). 7.4 s window booth: the $100 note (fictional design) drops back into his wallet beside Mom's note. 8.9 s phone on speaker: Mom 'You kept your promise. I'm so proud of you.' 11.4 s Eli smiles into the lens ('YES OR NO? COMMENT NOW', 'He got his best friend back.'). 13.6 s end card THE END + WOULD YOU HAVE FORGIVEN JAY? YES / NO + FOLLOW FOR THE NEXT STORY. 18.4 s staff board: ELI - WAITER, SORRY - J, THANKS - E. Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-13: Buffer upload_asset (url and file) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube.",
+    "youtube_note": "2026-12-13: Buffer upload_asset (url and file) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-14: upload_asset (url and file) still returns the same permission error; still PENDING. No manual upload in Windsor youtube. 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-13: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. Note: Windsor tiktok_organic now lists a create_video_post action (not used: the task says TikTok goes through Buffer or by hand). 2026-12-14: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL.",
+    "tiktok_note": "2026-12-13: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. Note: Windsor tiktok_organic now lists a create_video_post action (not used: the task says TikTok goes through Buffer or by hand). 2026-12-14: no post on TikTok per Windsor tiktok_organic (latest is lh02); still MANUAL. 2026-12-16: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
     "instagram": {
      "media_id": "18155908639556703",
      "posted": "2026-12-13",
@@ -2130,9 +2135,9 @@
    "note": "New story (Finders Keepers, Ep 1). Blender, 233 rendered frames (10 samples), all in the new Halden College library set. Frame 1: sunlit library aisle, Nia walks at the camera holding Chloe's pink wallet and looks up into the lens at 0.25 s; hook 'SHE FOUND $500. / IT'S HER BULLY'S.', badge 'NEW STORY · EP 1'. 1.5 s Chloe at Nia's table ('Is that jacket from the lost and found?'). 3.2 s Nia: 'Rent's due Friday. I'm $400 short.' 5.0 s floor level: the wallet slips out of Chloe's pocket. 6.4 s Nia opens it: five fictional $100 notes + Chloe's ID ('Five hundred. Cash.'). 7.9 s Chloe in the aisle: 'My wallet! Where's my wallet?', Nia behind her. 9.4 s Nia hides it behind her back ('Nobody saw...'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 13.6-18.4 'HER BULLY'S $500. WHAT WOULD YOU DO?' A GIVE IT BACK / B KEEP IT, footer FOLLOW SO YOU SEE EP 2. Clue 18.4: the ceiling camera's red light ('Rewatch. Look up.').",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-14: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-15: upload_asset (url and file) still returns the same permission error; still PENDING. Not on YouTube (the only new YouTube Short, FORDd8kZewE on 2026-12-14, is Samir's own horror Short 'If Your Shadow Takes a Bow, Don't Clap').",
+    "youtube_note": "2026-12-14: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-15: upload_asset (url and file) still returns the same permission error; still PENDING. Not on YouTube (the only new YouTube Short, FORDd8kZewE on 2026-12-14, is Samir's own horror Short 'If Your Shadow Takes a Bow, Don't Clap'). 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-14: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-15: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
+    "tiktok_note": "2026-12-14: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-15: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL. 2026-12-16: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
     "instagram": {
      "media_id": "17977411236190658",
      "posted": "2026-12-14",
@@ -2227,9 +2232,9 @@
    "note": "fk01's vote: A 2 / B 0 (Instagram; the first real votes of the series) -> GIVE IT BACK. Blender, 231 rendered frames (10 samples, ~2 h incl. a CCTV re-render), library set from fk01. Frame 1: Nia walks down the sunlit aisle at the camera with Chloe's pink wallet, looks up into the lens at 0.25 s; hook 'GAVE IT BACK. / NOW SHE'S A THIEF?', badge 'EP 2 · YOU VOTED: GIVE IT BACK'. 1.5 s Nia hands it over ('You dropped this. It's all there.'). 3.2 s over Nia's shoulder Chloe counts four notes ('Four hundred? There were five.'). 5.0 s low angle: Chloe points ('You took a hundred. Thief!'). 6.4 s Nia close ('I needed it. I still gave it back.'). 7.9 s Chloe smirks ('Tell the library. Bye-bye, job.'). 9.4 s CCTV view from the ceiling dome (REC, CAM 3 · LIBRARY): Chloe storms off, the fifth $100 note on the floor by Nia's feet ('Her job. Her rent. And one camera saw it all.'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 'SHE CALLED YOU A THIEF. WHAT WOULD YOU DO?' A CHECK THE CAMERA / B PAY HER $100, FOLLOW SO YOU SEE EP 3. Clue 18.4: the note on the floor ('Rewatch. Look down.'). Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-15: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting.",
+    "youtube_note": "2026-12-15: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. 2026-12-16: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-15: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-15: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-16: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
     "instagram": {
      "media_id": "18143134057634576",
      "posted": "2026-12-15",
@@ -2240,7 +2245,102 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-15). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-16 17:37 UTC",
+    "options": {
+     "A": "CHECK THE CAMERA",
+     "B": "PAY HER $100"
+    }
    }
+  },
+  {
+   "ep": "fk03",
+   "slug": "fk03-a-check-the-camera",
+   "arc": "s2-finders-keepers",
+   "status": "ready",
+   "built": "2026-12-16",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "fk02-a-give-it-back",
+   "branch": "A",
+   "video": "whatif-fc/videos/fk03-a-check-the-camera.mp4",
+   "choice": {
+    "question": "Your bully is begging. What would you do?",
+    "A": "SHOW EVERYONE",
+    "B": "KEEP IT QUIET",
+    "keywords": {
+     "A": [
+      "SHOW EVERYONE",
+      "SHOW",
+      "SHOW IT",
+      "SEND",
+      "SEND IT",
+      "SHARE",
+      "SHARE IT",
+      "POST IT",
+      "POST",
+      "EXPOSE HER",
+      "EXPOSE",
+      "KARMA",
+      "SHE DESERVES IT",
+      "PAYBACK",
+      "REVENGE",
+      "EVERYONE",
+      "CLICK SEND",
+      "PRESS SEND"
+     ],
+     "B": [
+      "KEEP IT QUIET",
+      "KEEP QUIET",
+      "QUIET",
+      "DELETE IT",
+      "DELETE",
+      "CANCEL",
+      "DON'T SEND",
+      "DONT SEND",
+      "DON'T SHOW",
+      "DONT SHOW",
+      "LET IT GO",
+      "FORGIVE HER",
+      "FORGIVE",
+      "HELP HER",
+      "BE KIND",
+      "MERCY",
+      "KEEP IT",
+      "SECRET"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-16",
+   "vote_count_on_or_after": "2026-12-17",
+   "note": "fk02's vote tied 0-0 (Instagram only; YouTube/TikTok not posted), so the tie-break picked A (CHECK THE CAMERA). Blender, 238 rendered frames (10 samples, ~1 h 50 min + 25 min re-render of the hook and beg shots after a camera Euler flip smeared them; boundary frames rendered as stills). New staff office set. Frame 1: sunlit reading room, Nia strides at the camera with Chloe following behind her, looks up into the lens at 0.25 s; hook 'CAMERA SAW IT. / NOW SHE'S BEGGING.', badge 'EP 3 · OPTION A: CHECK THE CAMERA'. 1.5 s staff office: Nia at the CCTV monitor, Chloe behind her ('Go on, thief. Show me.'). 3.2 s Nia: 'I didn't take it. Camera 3. Watch.' 4.9 s PLAYBACK CAM 3 from the dome, 5.9 s ZOOM 4X: the fifth $100 slips out of Chloe's own open wallet and flutters to the floor ('Watch her hands. The fifth $100 falls out.'). 7.0 s Chloe cracks: 'That was my rent too. Dad lost everything.' 8.6 s from Nia's seat: 'Please. Don't show anyone.' 10.0 s the monitor: SHARE CLIP · SEND TO: ALL HALDEN STUDENTS ('One click, and the whole college sees it.'). 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW'. Vote card 'YOUR BULLY IS BEGGING. WHAT WOULD YOU DO?' A SHOW EVERYONE / B KEEP IT QUIET, FOLLOW SO YOU SEE EP 4. Clue 18.4: Chloe's phone (DAD: SORRY SWEETHEART. THE CARD'S CANCELLED. I CAN'T SEND RENT THIS MONTH. / LANDLORD: FRIDAY OR YOU'RE OUT.) ('Rewatch. Read her phone.'). Cover 12.5 s.",
+   "posts": {}
   }
  ],
  "accounts": {
@@ -3616,7 +3716,16 @@
     "saved": 0
    },
    "youtube": "not posted (Buffer upload_asset permission)",
-   "tiktok": "not posted (manual post not found on TikTok)"
+   "tiktok": "not posted (manual post not found on TikTok)",
+   "update-2026-12-16": {
+    "hours_since_post": 46.2,
+    "views": 133,
+    "skip_rate": 0.381,
+    "avg_watch_s": 7.63,
+    "likes": 1,
+    "comments": 14,
+    "note": "After the count: 11 comments 'B' from one account (ledjendiorr) within 15 s on 2026-12-15 17:59 UTC; one vote per person, so fk01 would stand at A 2 / B 1. Result A unchanged."
+   }
   },
   "outside-2026-12-14-after-closing": {
    "date": "2026-12-15",
@@ -3646,6 +3755,36 @@
     "Keep the daylight opener with the hero walking at the lens (fk01 skip 38.7% vs 53.5% for lh07's night opener), but make the hook a twist the cold viewer gets in one line: 'SHE GAVE IT BACK. / NOW SHE'S A THIEF?'.",
     "Keep the two-option 'What would YOU do?' vote that drew fk01's 2 votes, and make the clue an action viewers can do in the comments: a fifth $100 note visible on the floor in the CCTV shot at 0:10, pinned comment 'Pause at 0:10 and look at the floor'.",
     "Dialogue in every shot with Nia's emotional line at 6.5 s and a new high CCTV angle at 9.4 s to hold the middle (fk01 avg watch 7.40 s = 37%; lh04's dialogue-through-the-middle reached 70%)."
+   ]
+  },
+  "fk02-a-give-it-back": {
+   "date": "2026-12-16",
+   "hours_since_post": 21.4,
+   "instagram": {
+    "media_id": "18143134057634576",
+    "views": 137,
+    "skip_rate": 0.361,
+    "avg_watch_s": 7.68,
+    "likes": 1,
+    "comments": 1,
+    "real_comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission)",
+   "tiktok": "not posted (manual post not found on TikTok)",
+   "source": "Windsor instagram cache (plan has no on-request refresh)"
+  },
+  "analysis-2026-12-16": {
+   "findings": [
+    "fk02 (Instagram, ~21 h): 137 views, skip 36.1%, avg watch 7.68 s (38% of 20 s), 1 like. Skip improved on fk01 (38.1%) with the same daylight hero-walk opener and a twist hook; avg watch is flat (fk01 7.63 s): viewers still leave around 7-8 s, before fk02's CCTV reveal at 9.4 s.",
+    "Votes: fk02 got 0 votes in ~21 h (only the pinned comment), vs fk01's 2 A votes in 3 h plus a late B voter (11 'B' comments from one account). fk02's options were a procedure (CHECK THE CAMERA / PAY HER $100); fk01's were a gut moral choice (GIVE IT BACK / KEEP IT). 0-0 -> tie-break A (CHECK THE CAMERA).",
+    "Reach is still blocked: Buffer upload_asset still needs a reconnect (10th day without YouTube/TikTok uploads; last YouTube Short of the series lh02 has 85 views). Instagram reach is flat at 129-137 per Reel."
+   ],
+   "changes_for_next": [
+    "The vote is a gut revenge-or-mercy choice instead of a procedure (fk02's CHECK THE CAMERA / PAY HER $100 drew 0 votes vs fk01's GIVE IT BACK / KEEP IT 3 voters): A SHOW EVERYONE / B KEEP IT QUIET, asked as 'YOUR BULLY IS BEGGING. WHAT WOULD YOU DO?'.",
+    "Reveals before the drop-off point (avg watch 7.63-7.68 s on fk01/fk02): the payoff of last vote (the CCTV playback showing the fifth $100 fall out of Chloe's own wallet) at 4.9-7.0 s, and the new twist (Chloe's secret: 'That was my rent too. Dad lost everything.') at 7.0 s, instead of a reveal at 9.4 s.",
+    "Keep the daylight hero-walk frame 1 (fk02 skip 36.1%, the best of Finders Keepers) but from a new angle in the reading room with Chloe following behind Nia, so the conflict is in frame 1; a new set (staff office) at 1.5 s."
    ]
   }
  }

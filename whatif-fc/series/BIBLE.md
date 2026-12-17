@@ -20,6 +20,9 @@ paying off without consequences, giving it back is never boring.
 - **Chloe Vance**: rich, popular, cruel with a smile. Pale skin, blue eyes, long platinum-blonde hair with a side-swept fringe,
   gold hoops, pink jacket with a cream scarf, light-blue jeans, white sneakers, a pink wallet with a gold clasp. Voice `af_bella`
   (caption fill `#ffc0dc`). `Char('chloe', skin='pale', hair='short', hair_col=(0.8, 0.64, 0.34), top=(0.85, 0.42, 0.58), top_kind='jacket', pants=(0.62, 0.68, 0.8), shoes=(0.95, 0.95, 0.93), width=0.92, seed=22)` + long hair/fringe (fk01).
+- **Ms. Pell** (from fk04), head librarian, Nia's boss: sixties, grey hair in a bun, navy cardigan, grey trousers, black shoes,
+  a red lanyard with her HALDEN staff card, carries a clipboard (INCIDENT REPORT). Stern, fair. Voice `bf_emma` (caption fill `#b8d4ff`).
+  `Char('pell', skin=(0.68, 0.47, 0.36), hair='short', hair_col=(0.17, 0.165, 0.16), top=(0.1, 0.13, 0.27), top_kind='jacket', pants=(0.32, 0.32, 0.34), shoes=(0.05, 0.05, 0.05), height=0.97, width=1.05, seed=31)` + bun/lanyard/card (fk04 scene3d.py).
 - Narrator `am_michael`, third person, short lines.
 **Places:** the Halden College library by day (fk01 scene3d.py, x = 400): an aisle between tall bookcases (book-spine
 textures) opening onto a sunlit reading room with three tall windows on the back wall (HALDEN LIBRARY sign above) and two
@@ -186,6 +189,18 @@ the clue as one still.
   everything.' / 'Please. Don't show anyone.' **Clue:** Chloe's phone on the desk: DAD 'SORRY SWEETHEART. THE CARD'S CANCELLED. I CAN'T
   SEND RENT THIS MONTH.' + LANDLORD 'FRIDAY OR YOU'RE OUT.' (both girls' rent is due Friday). Vote A SHOW EVERYONE / B KEEP IT QUIET.
   Cameras in front of the seated Nia must sit >=0.6 m to the side of the monitor or it fills half the frame.
+- **Data 2026-12-17 (fk03, ~21 h, Instagram only):** skip **51.3%** (fk02 36.1%, fk01 38.1%), avg watch 5.72 s (fk02 7.68 s), 123 views,
+  0 votes (2nd episode running). fk03's frame 1 had Chloe walking behind Nia and a hook that needs earlier episodes ('CAMERA SAW IT.'):
+  same failure as lh06. Samir's own standalone 'After Closing' horror Reels (2026-12-17) skip 23-34% and hold 12-13.6 s, Ep 01 375 views.
+  **Rule (again): frame 1 = the hero ALONE moving at the lens, and the hook is a complete premise a cold viewer gets in one line**
+  ('SHE KEPT HER SECRET. / THEN SHE GOT FIRED.'). Vote options stay gut choices (SAVE YOUR JOB / KEEP YOUR PROMISE).
+- **fk04 (B: KEEP IT QUIET, fk03 tied 0-0, tie-break B):** Nia cancelled the send ('No. I'm not sending it.'); Chloe: 'Why would you do that
+  for me?' Nia: 'Because I know what Friday feels like.' **Ms. Pell** (head librarian, new) walked in with Chloe's INCIDENT REPORT (THEFT $100,
+  STAFF: NIA, BY: CHLOE VANCE): 'Nia. Chloe reported you for theft.' / 'Hand in your keys. You're done here.' Chloe looked down and said nothing.
+  **Clue:** the monitor: CLIP NOT SENT · SAVED TO THIS COMPUTER: CAM3_14-14_PROOF.MP4. Vote A SAVE YOUR JOB / B KEEP YOUR PROMISE.
+  Office additions (fk04 scene3d.py): the front wall now has a doorway with a door on a hinge empty (`HINGE`, swings into the room) and the
+  library corridor behind it (bookcase, warm light); Nia's office chair swivels (`ch_o` keyed with her root). Grey hair renders very light
+  under the office key: it reads as a cap; darker `hair_col` barely changes it (AgX).
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

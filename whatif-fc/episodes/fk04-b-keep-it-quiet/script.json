@@ -1,0 +1,517 @@
+{
+ "id": "fk04",
+ "slug": "fk04-b-keep-it-quiet",
+ "arc": "s2-finders-keepers",
+ "title_internal": "Finders Keepers, Ep 4B - Keep It Quiet (fk03 tied 0-0, tie-break B)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 804,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 4 · OPTION B: KEEP IT QUIET",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "KEPT QUIET.",
+  "line2": "GOT FIRED.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She kept the secret. Then she got fired.",
+   "caption": "SHE KEPT THE SECRET. THEN SHE GOT FIRED.",
+   "hl": [
+    "SECRET.",
+    "FIRED."
+   ],
+   "anchor": 0.25,
+   "speed": 1.8
+  },
+  {
+   "text": "No. I'm not sending it.",
+   "caption": "\"NO. I'M NOT SENDING IT.\"",
+   "hl": [
+    "NOT",
+    "IT.\""
+   ],
+   "anchor": 1.62,
+   "speed": 1.3,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Why would you do that for me?",
+   "caption": "\"WHY WOULD YOU DO THAT FOR ME?\"",
+   "hl": [
+    "WHY",
+    "ME?\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.35,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "Because I know what Friday feels like.",
+   "caption": "\"BECAUSE I KNOW WHAT FRIDAY FEELS LIKE.\"",
+   "hl": [
+    "FRIDAY"
+   ],
+   "anchor": 4.95,
+   "speed": 1.4,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Nia. Chloe reported you for theft.",
+   "caption": "\"NIA. CHLOE REPORTED YOU FOR THEFT.\"",
+   "hl": [
+    "REPORTED",
+    "THEFT.\""
+   ],
+   "anchor": 6.5,
+   "speed": 1.4,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "Hand in your keys. You're done here.",
+   "caption": "\"HAND IN YOUR KEYS. YOU'RE DONE HERE.\"",
+   "hl": [
+    "KEYS.",
+    "DONE"
+   ],
+   "anchor": 8.0,
+   "speed": 1.4,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "Chloe says nothing. The clip could save her job.",
+   "caption": "CHLOE SAYS NOTHING. THE CLIP COULD SAVE HER JOB.",
+   "hl": [
+    "NOTHING.",
+    "JOB."
+   ],
+   "anchor": 9.5,
+   "speed": 1.55
+  },
+  {
+   "text": "But she promised. What would you do?",
+   "caption": "BUT SHE PROMISED. WHAT WOULD YOU DO?",
+   "hl": [
+    "PROMISED.",
+    "YOU"
+   ],
+   "anchor": 11.6,
+   "speed": 1.35
+  },
+  {
+   "text": "Save your job, or keep your promise?",
+   "caption": "SAVE YOUR JOB, OR KEEP YOUR PROMISE?",
+   "hl": [
+    "JOB,",
+    "PROMISE?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode five.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 5.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. The clip is still there.",
+   "caption": "REWATCH. THE CLIP IS STILL THERE.",
+   "hl": [
+    "CLIP"
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "She let you take the blame. What would you do?",
+  "A": "SAVE YOUR JOB",
+  "B": "KEEP YOUR PROMISE",
+  "keywords": {
+   "A": [
+    "SAVE YOUR JOB",
+    "SAVE JOB",
+    "SAVE IT",
+    "SAVE",
+    "SHOW THE CLIP",
+    "SHOW CLIP",
+    "SHOW IT",
+    "SHOW HER",
+    "SHOW PELL",
+    "SHOW THE BOSS",
+    "PLAY THE CLIP",
+    "PROVE IT",
+    "TELL THE TRUTH",
+    "TRUTH",
+    "DEFEND YOURSELF",
+    "SELF RESPECT",
+    "KARMA",
+    "SHE DESERVES IT",
+    "EXPOSE HER"
+   ],
+   "B": [
+    "KEEP YOUR PROMISE",
+    "KEEP PROMISE",
+    "KEEP THE PROMISE",
+    "PROMISE",
+    "KEEP YOUR WORD",
+    "STAY QUIET",
+    "QUIET",
+    "KEEP QUIET",
+    "SAY NOTHING",
+    "LET IT GO",
+    "WALK AWAY",
+    "BE KIND",
+    "MERCY",
+    "LOYAL",
+    "KEEP IT QUIET",
+    "PROTECT HER"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.04
+   ],
+   [
+    1.5,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.12
+   ],
+   [
+    3.2,
+    0.13
+   ],
+   [
+    4.9,
+    0.15
+   ],
+   [
+    6.4,
+    0.22
+   ],
+   [
+    7.9,
+    0.2
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    3.2,
+    52.0
+   ],
+   [
+    4.9,
+    49.0
+   ],
+   [
+    6.4,
+    46.0
+   ],
+   [
+    9.4,
+    49.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 2.9,
+    "gain": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 3.4,
+    "until": 4.8,
+    "period": 0.7,
+    "gain": 0.18
+   },
+   {
+    "type": "whoosh",
+    "t": 4.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 6.42,
+    "gain": 0.6,
+    "dur": 0.35,
+    "f": 70
+   },
+   {
+    "type": "hit",
+    "t": 6.45,
+    "gain": 0.6,
+    "dur": 0.8,
+    "f": 80,
+    "click": 0.6
+   },
+   {
+    "type": "footsteps",
+    "t": 6.5,
+    "n": 4,
+    "step": 0.24,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 8.0,
+    "until": 9.4,
+    "period": 0.55,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.6,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Kept Her Bully's Secret. Then She Got Fired | Finders Keepers Ep 4",
+  "description": "Nia had the clip that proves she never stole a cent, and she didn't send it: \"I know what Friday feels like.\" Then the head librarian walked in. Chloe had reported her for theft. \"Hand in your keys.\" Chloe could clear her with one word. She said nothing.\nFinders Keepers, Episode 4. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (save your job) or B (keep your promise). Most votes decides Episode 5 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "finders keepers",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "bully",
+   "fired",
+   "keep your promise"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Nia kept her bully's secret and didn't send the clip. Then the head librarian fired her: Chloe had reported her for theft, and now Chloe says nothing.",
+  "question": "She let you take the blame. What would YOU do?",
+  "options": {
+   "A": "SAVE YOUR JOB",
+   "B": "KEEP YOUR PROMISE"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Pause at 0:18 👀 the proof is still on the computer. Then vote: A = SAVE YOUR JOB, B = KEEP YOUR PROMISE. Most votes decides Episode 5. Follow so you see it."
+ }
+}

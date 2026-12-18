@@ -1,0 +1,516 @@
+{
+ "id": "fk05",
+ "slug": "fk05-a-save-your-job",
+ "arc": "s2-finders-keepers",
+ "title_internal": "Finders Keepers, Ep 5A - Save Your Job (fk04 tied 0-0, tie-break A). FINAL VOTE.",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 805,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 5 · FINAL VOTE",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "FRAMED.",
+  "line2": "NOW SHE DECIDES.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She was framed. Now she decides.",
+   "caption": "SHE WAS FRAMED. NOW SHE DECIDES.",
+   "hl": [
+    "FRAMED.",
+    "DECIDES."
+   ],
+   "anchor": 0.25,
+   "speed": 1.8
+  },
+  {
+   "text": "Wait. Watch the camera first.",
+   "caption": "\"WAIT. WATCH THE CAMERA FIRST.\"",
+   "hl": [
+    "CAMERA"
+   ],
+   "anchor": 1.62,
+   "speed": 1.35,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "It fell out of her own wallet.",
+   "caption": "\"IT FELL OUT OF HER OWN WALLET.\"",
+   "hl": [
+    "OWN",
+    "WALLET.\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.4,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "You never took a cent. Keep your keys.",
+   "caption": "\"YOU NEVER TOOK A CENT. KEEP YOUR KEYS.\"",
+   "hl": [
+    "NEVER",
+    "KEYS.\""
+   ],
+   "anchor": 4.95,
+   "speed": 1.45,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "Miss Vance. A false report means expulsion.",
+   "caption": "\"MISS VANCE. A FALSE REPORT MEANS EXPULSION.\"",
+   "hl": [
+    "FALSE",
+    "EXPULSION.\""
+   ],
+   "anchor": 6.5,
+   "speed": 1.6,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "Please. I'll lose everything.",
+   "caption": "\"PLEASE. I'LL LOSE EVERYTHING.\"",
+   "hl": [
+    "PLEASE.",
+    "EVERYTHING.\""
+   ],
+   "anchor": 8.0,
+   "speed": 1.35,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "Your call, Nia. Do I report her?",
+   "caption": "\"YOUR CALL, NIA. DO I REPORT HER?\"",
+   "hl": [
+    "CALL,",
+    "REPORT"
+   ],
+   "anchor": 9.5,
+   "speed": 1.4,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "She lied about you. What would you do?",
+   "caption": "SHE LIED ABOUT YOU. WHAT WOULD YOU DO?",
+   "hl": [
+    "LIED",
+    "YOU"
+   ],
+   "anchor": 11.6,
+   "speed": 1.35
+  },
+  {
+   "text": "Report her, or let her go?",
+   "caption": "REPORT HER, OR LET HER GO?",
+   "hl": [
+    "REPORT",
+    "GO?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides the ending.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES THE ENDING.",
+   "hl": [
+    "A",
+    "B.",
+    "ENDING."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Her rent's due Friday too.",
+   "caption": "REWATCH. HER RENT'S DUE FRIDAY TOO.",
+   "hl": [
+    "FRIDAY"
+   ],
+   "anchor": 18.45,
+   "speed": 1.5
+  }
+ ],
+ "choice": {
+  "question": "She lied about you. What would you do?",
+  "A": "REPORT HER",
+  "B": "LET HER GO",
+  "keywords": {
+   "A": [
+    "REPORT HER",
+    "REPORT",
+    "REPORT IT",
+    "EXPEL HER",
+    "EXPEL",
+    "EXPULSION",
+    "KICK HER OUT",
+    "KARMA",
+    "SHE DESERVES IT",
+    "DESERVES IT",
+    "PAYBACK",
+    "REVENGE",
+    "TELL THE DEAN",
+    "NO MERCY",
+    "CONSEQUENCES",
+    "JUSTICE"
+   ],
+   "B": [
+    "LET HER GO",
+    "LET GO",
+    "LET IT GO",
+    "FORGIVE HER",
+    "FORGIVE",
+    "MERCY",
+    "SECOND CHANCE",
+    "GIVE HER A CHANCE",
+    "DON'T REPORT",
+    "DONT REPORT",
+    "DON'T REPORT HER",
+    "DONT REPORT HER",
+    "BE KIND",
+    "HELP HER",
+    "PROTECT HER",
+    "SPARE HER"
+   ]
+  },
+  "tie_break": "B"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.04
+   ],
+   [
+    1.5,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.12
+   ],
+   [
+    3.2,
+    0.13
+   ],
+   [
+    4.9,
+    0.15
+   ],
+   [
+    6.4,
+    0.22
+   ],
+   [
+    7.9,
+    0.2
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    3.2,
+    52.0
+   ],
+   [
+    4.9,
+    49.0
+   ],
+   [
+    6.4,
+    46.0
+   ],
+   [
+    9.4,
+    49.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 3.4,
+    "until": 4.8,
+    "period": 0.7,
+    "gain": 0.18
+   },
+   {
+    "type": "whoosh",
+    "t": 4.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 6.42,
+    "gain": 0.6,
+    "dur": 0.35,
+    "f": 70
+   },
+   {
+    "type": "hit",
+    "t": 6.45,
+    "gain": 0.6,
+    "dur": 0.8,
+    "f": 80,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 8.0,
+    "until": 9.4,
+    "period": 0.55,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.6,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 2.9,
+    "gain": 0.5
+   },
+   {
+    "type": "riser",
+    "t": 3.3,
+    "gain": 0.15,
+    "dur": 1.2
+   }
+  ]
+ },
+ "publish": {
+  "title": "Her Bully Framed Her. Now She Decides Her Fate | Finders Keepers Ep 5",
+  "description": "Nia saved her job: the library camera shows the missing $100 fell out of Chloe's own wallet. \"You never took a cent. Keep your keys.\" Then the head librarian turned on Chloe: a false report means expulsion. And she left the call to Nia.\nFinders Keepers, Episode 5. FINAL VOTE: YOU decide the ending.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (report her) or B (let her go). Most votes decides the ending 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "finders keepers",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "bully",
+   "framed",
+   "final vote"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Her bully reported her for theft. The library camera proved she never took a cent, and now the bully faces expulsion. The head librarian leaves the call to Nia.",
+  "question": "She lied about you. What would YOU do?",
+  "options": {
+   "A": "REPORT HER",
+   "B": "LET HER GO"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Pause at 0:18 👀 read Chloe's phone. Then vote: A = REPORT HER, B = LET HER GO. FINAL VOTE: most votes decides the ending. Follow so you see it."
+ }
+}

@@ -201,6 +201,18 @@ the clue as one still.
   Office additions (fk04 scene3d.py): the front wall now has a doorway with a door on a hinge empty (`HINGE`, swings into the room) and the
   library corridor behind it (bookcase, warm light); Nia's office chair swivels (`ch_o` keyed with her root). Grey hair renders very light
   under the office key: it reads as a cap; darker `hair_col` barely changes it (AgX).
+- **Data 2026-12-18 (fk04, ~22 h, Instagram only):** avg watch **8.39 s** (best of Finders Keepers; fk03 5.64 s, fk02 7.68 s), skip 45.5%
+  (fk03 52.1%, fk01/fk02 36-38%), 131 views, **0 votes for the 3rd episode running**. The cold-viewer premise hook + hero alone + twist at
+  6.4 s works for watch time; part-N episodes stay flat at 123-137 views. **From fk05:** the story is wrapped up fast (fk05 = FINAL VOTE,
+  fk06 = the ending, then a new story), and frame 1 carries a story prop in the hero's hand (fk01/fk02 opened with the wallet in hand and
+  skipped 36-38%; empty-handed fk03/fk04 45-52%).
+- **fk05 (A: SAVE YOUR JOB, fk04 tied 0-0, tie-break A; FINAL VOTE):** in the office (door open), Nia played Ms. Pell the CAM 3 clip ('Wait.
+  Watch the camera first.'). Pell: 'It fell out of her own wallet.' / 'You never took a cent. Keep your keys.' (Nia smiles). Pell turned on
+  Chloe: 'Miss Vance. A false report means expulsion.' Chloe: 'Please. I'll lose everything.' Pell to Nia: 'Your call, Nia. Do I report her?'
+  **Clue:** Chloe's phone on the desk (LANDLORD 'FRIDAY OR YOU'RE OUT.'). Vote A REPORT HER / B LET HER GO (tie-break B). Nia's STAFF keys
+  (yellow tag, `KEYS` in fk05 scene3d.py) in the hook read only as a pale tag at 540x960. Pell's clipboard held at the chest hides her face in
+  wide shots: in fk05 it lies on the desk. Reaction close-ups of a seated character facing a standing one: camera at 0.85 m along her gaze
+  and 0.6 m to the side, or the standing character fills the frame.
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

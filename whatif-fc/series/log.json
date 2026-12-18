@@ -284,7 +284,8 @@
     "fk01 (posted 2026-12-14, Instagram): in the Halden College library Chloe Vance leans over Nia's table: 'Is that jacket from the lost and found?' Nia, alone with a FINAL NOTICE (rent $650, paid $250, owed $400): 'Rent's due Friday. I'm $400 short.' Chloe walks off and her pink wallet slips out of her coat pocket onto the floor. Nia opens it: five $100 notes and Chloe's student ID ('Five hundred. Cash.'). In the aisle Chloe pats her pockets: 'My wallet! Where's my wallet?' Nia hides it behind her back. Narrator: 'Nobody saw.' Clue: a ceiling camera dome with a red light over the reading room. Vote A give it back / B keep it.",
     "fk02 (voted A 2-0, posted 2026-12-15, Instagram): in the library aisle Nia handed Chloe her wallet: 'You dropped this. It's all there.' Chloe counted four $100 notes: 'Four hundred? There were five.' She pointed: 'You took a hundred. Thief!' Nia: 'I needed it. I still gave it back.' Chloe: 'Tell the library. Bye-bye, job.' and stormed off with the wallet. The ceiling camera (CAM 3) saw it all, including the fifth $100 note lying on the floor by Chloe's feet. Vote A check the camera / B pay her $100.",
     "fk03 (fk02 tied 0-0, tie-break A: CHECK THE CAMERA; posted 2026-12-16, Instagram): Chloe followed Nia across the reading room into the library's staff office. At the CCTV monitor Chloe sneered: 'Go on, thief. Show me.' Nia: 'I didn't take it. Camera 3. Watch.' The CAM 3 playback (14:14, zoomed 4x) showed the fifth $100 note slip out of Chloe's own open wallet and flutter to the floor. Chloe cracked: 'That was my rent too. Dad lost everything.' Then: 'Please. Don't show anyone.' On the monitor: SHARE CLIP, SEND TO: ALL HALDEN STUDENTS. Clue: Chloe's phone on the desk: DAD 'Sorry sweetheart. The card's cancelled. I can't send rent this month.' and LANDLORD 'Friday or you're out.' Vote A show everyone / B keep it quiet.",
-    "fk04 (fk03 tied 0-0, tie-break B: KEEP IT QUIET; posted 2026-12-17, Instagram): in the staff office Nia cancelled the SHARE CLIP send: 'No. I'm not sending it.' (the screen: CLIP NOT SENT, saved to the computer as CAM3_14-14_PROOF.MP4). Chloe: 'Why would you do that for me?' Nia: 'Because I know what Friday feels like.' The door opened and Ms. Pell, the head librarian, walked in with an INCIDENT REPORT (theft $100, staff: Nia, by: Chloe Vance): 'Nia. Chloe reported you for theft.' / 'Hand in your keys. You're done here.' Chloe looked down and said nothing. Vote A save your job / B keep your promise."
+    "fk04 (fk03 tied 0-0, tie-break B: KEEP IT QUIET; posted 2026-12-17, Instagram): in the staff office Nia cancelled the SHARE CLIP send: 'No. I'm not sending it.' (the screen: CLIP NOT SENT, saved to the computer as CAM3_14-14_PROOF.MP4). Chloe: 'Why would you do that for me?' Nia: 'Because I know what Friday feels like.' The door opened and Ms. Pell, the head librarian, walked in with an INCIDENT REPORT (theft $100, staff: Nia, by: Chloe Vance): 'Nia. Chloe reported you for theft.' / 'Hand in your keys. You're done here.' Chloe looked down and said nothing. Vote A save your job / B keep your promise.",
+    "fk05 (fk04 tied 0-0, tie-break A: SAVE YOUR JOB; FINAL VOTE; posted 2026-12-18, Instagram): in the staff office, with the door open, Nia stopped Ms. Pell: 'Wait. Watch the camera first.' and played the CAM 3 clip. Pell: 'It fell out of her own wallet.' / 'You never took a cent. Keep your keys.' Nia smiled. Pell turned on Chloe: 'Miss Vance. A false report means expulsion.' Chloe: 'Please. I'll lose everything.' Pell to Nia: 'Your call, Nia. Do I report her?' Clue: Chloe's phone on the desk, DAD 'Sorry sweetheart. The card's cancelled.' and LANDLORD 'Friday or you're out.' Vote A report her / B let her go; the ending is fk06."
    ]
   }
  ],
@@ -2513,7 +2514,7 @@
    "ep": "fk05",
    "slug": "fk05-a-save-your-job",
    "arc": "s2-finders-keepers",
-   "status": "ready",
+   "status": "partial",
    "built": "2026-12-18",
    "duration_s": 20.0,
    "engine": "blender",
@@ -2569,7 +2570,22 @@
    "analysis_changes": "analytics.analysis-2026-12-18",
    "vote_count_on_or_after": "2026-12-19",
    "note": "fk04's vote tied 0-0 (Instagram only; YouTube/TikTok not posted), so the tie-break picked A (SAVE YOUR JOB). FINAL VOTE (fk06 is the ending). Blender, 232 rendered frames (10 samples, ~85 min). Frame 1: Nia ALONE strides down the sunlit aisle at the camera holding her STAFF keys, looks up into the lens at 0.25 s; hook 'FRAMED. / NOW SHE DECIDES.', badge 'EP 5 · FINAL VOTE'. 1.5 s Nia in the office: 'Wait. Watch the camera first.' (click 2.9 s; CAM 3 playback). 3.2 s Pell lit by the monitor: 'It fell out of her own wallet.' 4.9 s Nia swivels to her and smiles (Pell: 'You never took a cent. Keep your keys.'). 6.4 s wide from the doorway: Pell turns on Chloe: 'Miss Vance. A false report means expulsion.' 7.9 s Chloe close: 'Please. I'll lose everything.' 9.4 s Pell: 'Your call, Nia. Do I report her?' 11.4 s peak: Nia looks into the lens, 'A OR B? COMMENT NOW' ('She lied about you. What would you do?'). Vote card 'SHE LIED ABOUT YOU. WHAT WOULD YOU DO?' A REPORT HER / B LET HER GO, FINAL VOTE · FOLLOW FOR THE ENDING. Clue 18.4: Chloe's phone, LANDLORD 'FRIDAY OR YOU'RE OUT.' ('Rewatch. Her rent's due Friday too.'). Cover 12.5 s.",
-   "posts": {}
+   "posts": {
+    "youtube": "PENDING",
+    "youtube_note": "2026-12-18: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting.",
+    "tiktok": "MANUAL",
+    "tiktok_note": "2026-12-18: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "instagram": {
+     "media_id": "17911357935603806",
+     "posted": "2026-12-18",
+     "via": "windsor",
+     "pinned_comment_id": "18142181098648879",
+     "cover_offset_ms": 12500,
+     "permalink": "https://www.instagram.com/reel/DhGgF1ZRNuX/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-18). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {

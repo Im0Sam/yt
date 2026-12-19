@@ -2585,7 +2585,54 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-18). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "B",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-19 17:36 UTC",
+    "options": {
+     "A": "REPORT HER",
+     "B": "LET HER GO"
+    }
    }
+  },
+  {
+   "ep": "fk06",
+   "slug": "fk06-b-let-her-go",
+   "arc": "s2-finders-keepers",
+   "status": "ready",
+   "built": "2026-12-19",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "fk05-a-save-your-job",
+   "branch": "B",
+   "ending": true,
+   "video": "whatif-fc/videos/fk06-b-let-her-go.mp4",
+   "analysis_changes": "analytics.analysis-2026-12-19",
+   "note": "fk05's finale vote tied 0-0 (Instagram only; YouTube/TikTok not posted), so the tie-break picked B (LET HER GO). THE ENDING, no vote. Blender, 230 rendered frames (10 samples, ~78 min). Frame 1: Nia ALONE strides down the sunlit aisle at the camera holding the INCIDENT REPORT clipboard, looks up into the lens at 0.25 s; hook 'HER BULLY LIED. / SHE LET HER GO.', badge 'EP 6 · THE ENDING · OPTION B: LET HER GO'. 1.5 s office, Nia to Pell: 'Don't report her. Let her go.' 3.2 s Pell tears the report in two ('Your call. Then this never happened.'). 4.9 s Chloe: 'Why? I lied about you.' 6.4 s Nia: 'Because your rent's due Friday too.' 7.9 s Pell: 'Then you'll both earn it. Shifts start tonight.' 9.4 s the aisle: Nia and Chloe (red staff lanyard) walk at the camera with armfuls of books; Chloe: 'Your jacket's actually nice.' Nia: 'Lost and found.' 11.4 s Nia smiles into the lens ('YES OR NO? COMMENT NOW', 'Her bully became her friend.'). 13.6 s end card THE END + WOULD YOU HAVE LET HER GO? YES / NO + FOLLOW FOR THE NEXT STORY. 18.4 s the office rota with CHLOE written in by hand + THANK YOU. - C. Loop. Cover 12.5 s.",
+   "posts": {}
   }
  ],
  "accounts": {
@@ -4182,6 +4229,97 @@
     "fk05 is the FINAL VOTE (the ending is fk06), said in the badge ('EP 5 · FINAL VOTE'), captions and vote card ('FINAL VOTE · FOLLOW FOR THE ENDING'): part-N episodes sit at 123-137 views with 0 votes for 3 episodes, while lh07's ending reached 805.",
     "Keep fk04's structure that lifted avg watch to 8.39 s: a complete premise a cold viewer gets in one line ('SHE WAS FRAMED. / NOW SHE DECIDES.'), Nia alone in frame 1, the vote's payoff by 4.9 s (the clip clears her) and the twist at 6.4 s (a false report means expulsion for Chloe).",
     "Frame 1 carries a story prop again: Nia strides at the lens holding her STAFF keys (fk01/fk02 opened with the wallet in hand and skipped 36-38%; empty-handed fk03/fk04 skipped 45-52%)."
+   ]
+  },
+  "fk05-a-save-your-job": {
+   "date": "2026-12-19",
+   "hours_since_post": 22.2,
+   "instagram": {
+    "media_id": "17911357935603806",
+    "views": 122,
+    "skip_rate": 0.431,
+    "avg_watch_s": 7.15,
+    "likes": 0,
+    "comments": 1,
+    "real_comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission; no manual upload found in Windsor youtube)",
+   "tiktok": "not posted (no manual post found in Windsor tiktok_organic)",
+   "source": "Windsor instagram"
+  },
+  "refresh-2026-12-19": {
+   "note": "Instagram lifetime snapshots of earlier episodes, 2026-12-19 17:36 UTC",
+   "fk01": {
+    "views": 133,
+    "skip_rate": 0.381,
+    "avg_watch_s": 7.63,
+    "comments": 14,
+    "note": "12 of the 14 comments are one user (ledjendiorr) commenting 'B' 12 times at 2026-12-15 17:59 UTC, after fk01's vote was counted (A 2-0); votes.py counts one vote per person, so fk01 would have been A 1 / B 1 + tie-break A: same result."
+   },
+   "fk02": {
+    "views": 137,
+    "skip_rate": 0.361,
+    "avg_watch_s": 7.68
+   },
+   "fk03": {
+    "views": 125,
+    "skip_rate": 0.521,
+    "avg_watch_s": 5.64,
+    "saved": 1
+   },
+   "fk04": {
+    "views": 131,
+    "skip_rate": 0.455,
+    "avg_watch_s": 8.39
+   },
+   "lh07_ending": {
+    "views": 805,
+    "skip_rate": 0.535,
+    "avg_watch_s": 5.11,
+    "likes": 10
+   },
+   "samir_after_closing_instagram": {
+    "ep01": {
+     "views": 377,
+     "skip_rate": 0.337,
+     "avg_watch_s": 12.86
+    },
+    "ep04": {
+     "views": 279,
+     "skip_rate": 0.229,
+     "avg_watch_s": 14.3
+    },
+    "ep05": {
+     "views": 192,
+     "skip_rate": 0.229
+    },
+    "ep03": {
+     "views": 127,
+     "skip_rate": 0.564
+    }
+   },
+   "samir_youtube_shorts_lifetime": {
+    "lr08IVJXhb0 After Closing Ep 01": 1290,
+    "grVzXVt_yVI Ep 04": 1090,
+    "v_l1rpz8inU Ep 05": 578,
+    "6P3HBPcVQSk Ep 03": 87,
+    "FORDd8kZewE shadow bow": 1221,
+    "source": "Windsor youtube"
+   }
+  },
+  "analysis-2026-12-19": {
+   "findings": [
+    "fk05 (FINAL VOTE, Instagram, ~22 h): 122 views, skip 43.1% (fk04 45.5%, fk03 52.1%), avg watch 7.15 s (fk04 8.39 s), 0 likes, 0 shares, 0 votes (4th episode running). The 'FINAL VOTE' framing did not lift reach or votes; part-N episodes stay flat at 122-137 views.",
+    "Frame-1 prop rule held directionally: fk05 opened with Nia carrying her STAFF keys and skipped 43.1% vs 45.5-52% for the empty-handed fk03/fk04, but still worse than fk01/fk02 (36-38%) whose prop (the big pink wallet) read clearly; the small keys read only as a pale tag.",
+    "Endings travel: lh07's resolved ending reached 805 views and 10 likes (6x a normal episode) despite a 53.5% skip on its dark night opener.",
+    "Reach is blocked, not the content: Buffer upload_asset still returns 'This connector requires additional permissions' (12th day, no YouTube/TikTok upload since 2026-12-08). Samir's own After Closing Shorts on the same YouTube channel got 1,290 / 1,090 / 578 views; no fk episode was posted by hand on YouTube or TikTok."
+   ],
+   "changes_for_next": [
+    "fk06 is THE ENDING (resolved, warm, YES/NO question, 'FOLLOW FOR THE NEXT STORY'): lh07's ending got 805 views vs 122-137 for part-N episodes.",
+    "Fix lh07's weak opener: daylight, Nia ALONE striding at the lens with a big, readable story prop (the INCIDENT REPORT clipboard, ~23x31 cm) instead of small keys (fk05 skip 43.1%; wallet openers 36-38%; lh07 night opener 53.5%).",
+    "fk05 lost viewers around 7 s (avg 7.15 s): fk06 puts the twist (Pell offers both girls shifts) at 7.9 s, a brand-new location (the two of them walking the aisle together) at 9.4 s, and a spoken line in every shot."
    ]
   }
  }

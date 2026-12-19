@@ -1,0 +1,476 @@
+{
+ "id": "fk06",
+ "slug": "fk06-b-let-her-go",
+ "arc": "s2-finders-keepers",
+ "title_internal": "Finders Keepers, Ep 6 - THE ENDING, B: Let Her Go (fk05 tied 0-0, tie-break B)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 806,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 6 · THE ENDING · OPTION B: LET HER GO",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HER BULLY LIED.",
+  "line2": "SHE LET HER GO.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "Her bully lied. She let her go.",
+   "caption": "HER BULLY LIED. SHE LET HER GO.",
+   "hl": [
+    "LIED",
+    "GO."
+   ],
+   "anchor": 0.25,
+   "speed": 1.8
+  },
+  {
+   "text": "Don't report her. Let her go.",
+   "caption": "\"DON'T REPORT HER. LET HER GO.\"",
+   "hl": [
+    "LET",
+    "GO.\""
+   ],
+   "anchor": 1.62,
+   "speed": 1.35,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Your call. Then this never happened.",
+   "caption": "\"YOUR CALL. THEN THIS NEVER HAPPENED.\"",
+   "hl": [
+    "NEVER"
+   ],
+   "anchor": 3.3,
+   "speed": 1.4,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "Why? I lied about you.",
+   "caption": "\"WHY? I LIED ABOUT YOU.\"",
+   "hl": [
+    "WHY?",
+    "LIED"
+   ],
+   "anchor": 4.98,
+   "speed": 1.3,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "Because your rent's due Friday too.",
+   "caption": "\"BECAUSE YOUR RENT'S DUE FRIDAY TOO.\"",
+   "hl": [
+    "FRIDAY"
+   ],
+   "anchor": 6.48,
+   "speed": 1.4,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Then you'll both earn it. Shifts start tonight.",
+   "caption": "\"THEN YOU'LL BOTH EARN IT. SHIFTS START TONIGHT.\"",
+   "hl": [
+    "BOTH",
+    "TONIGHT.\""
+   ],
+   "anchor": 7.98,
+   "speed": 1.5,
+   "voice": "bf_emma",
+   "fill": "#b8d4ff"
+  },
+  {
+   "text": "Your jacket's actually nice.",
+   "caption": "\"YOUR JACKET'S ACTUALLY NICE.\"",
+   "hl": [
+    "NICE.\""
+   ],
+   "anchor": 9.5,
+   "speed": 1.35,
+   "voice": "af_bella",
+   "fill": "#ffc0dc"
+  },
+  {
+   "text": "Lost and found.",
+   "caption": "\"LOST AND FOUND.\"",
+   "hl": [
+    "FOUND.\""
+   ],
+   "anchor": 10.62,
+   "speed": 1.3,
+   "voice": "af_heart",
+   "fill": "#ffe08a"
+  },
+  {
+   "text": "Her bully became her friend.",
+   "caption": "HER BULLY BECAME HER FRIEND.",
+   "hl": [
+    "FRIEND."
+   ],
+   "anchor": 11.6,
+   "speed": 1.35
+  },
+  {
+   "text": "Would you have let her go?",
+   "caption": "WOULD YOU HAVE LET HER GO?",
+   "hl": [
+    "LET",
+    "GO?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment yes or no. Follow for the next story.",
+   "caption": "COMMENT YES OR NO. FOLLOW FOR THE NEXT STORY.",
+   "hl": [
+    "YES",
+    "NO.",
+    "FOLLOW"
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Look who's on the rota now.",
+   "caption": "REWATCH. LOOK WHO'S ON THE ROTA NOW.",
+   "hl": [
+    "ROTA"
+   ],
+   "anchor": 18.45,
+   "speed": 1.5
+  }
+ ],
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.04
+   ],
+   [
+    1.5,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.08
+   ],
+   [
+    1.5,
+    0.1
+   ],
+   [
+    3.2,
+    0.12
+   ],
+   [
+    4.9,
+    0.1
+   ],
+   [
+    6.4,
+    0.08
+   ],
+   [
+    7.9,
+    0.06
+   ],
+   [
+    9.4,
+    0.05
+   ],
+   [
+    11.45,
+    0.04
+   ],
+   [
+    11.5,
+    0.22
+   ],
+   [
+    13.6,
+    0.14
+   ],
+   [
+    18.4,
+    0.1
+   ],
+   [
+    20,
+    0.08
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    4.9,
+    55.0
+   ],
+   [
+    7.9,
+    61.7
+   ],
+   [
+    11.5,
+    65.4
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "static",
+    "t": 3.85,
+    "gain": 0.35,
+    "dur": 0.3
+   },
+   {
+    "type": "thump",
+    "t": 4.15,
+    "gain": 0.35,
+    "dur": 0.25,
+    "f": 80
+   },
+   {
+    "type": "whoosh",
+    "t": 4.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 5.0,
+    "until": 6.3,
+    "period": 0.6,
+    "gain": 0.2
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "piano",
+    "t": 8.0,
+    "until": 13.6,
+    "per": 1.4,
+    "gain": 0.22,
+    "chords": [
+     [
+      60,
+      64,
+      67,
+      72
+     ],
+     [
+      57,
+      60,
+      64,
+      69
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ]
+    ]
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.3,
+    "dur": 0.35,
+    "lo": 300,
+    "hi": 3000
+   },
+   {
+    "type": "footsteps",
+    "t": 9.45,
+    "n": 6,
+    "step": 0.31,
+    "gain": 0.25
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 0.7,
+    "dur": 1.6,
+    "f": 55,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "Her Bully Lied About Her. She Let Her Go | Finders Keepers Ending",
+  "description": "Chloe reported Nia for a theft she never did, and the library camera proved it. Nia could have had her expelled. She let her go instead: \"Because your rent's due Friday too.\" The head librarian tore up the report and gave them both shifts. The girl who mocked her jacket ended up shelving books beside her.\nFinders Keepers, Episode 6: the ending. A new story starts soon.\nFictional story. Animated, original characters.\n\nWould you have let her go? Comment YES or NO 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#kindness",
+   "#choices",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#kindness",
+   "#choices",
+   "#reels"
+  ],
+  "tags": [
+   "finders keepers",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "bully",
+   "kindness",
+   "ending"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Her bully lied and almost cost her her job. The camera proved Nia innocent, and she could have had Chloe expelled. She let her go instead, and the girl who mocked her ended up working beside her.",
+  "question": "Would you have let her go? Comment YES or NO",
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Look at the rota at 0:18 👀 whose name is written in now? Would you have let her go? Comment YES or NO. Follow for the next story."
+ },
+ "ending": true
+}

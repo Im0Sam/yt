@@ -213,6 +213,21 @@ the clue as one still.
   (yellow tag, `KEYS` in fk05 scene3d.py) in the hook read only as a pale tag at 540x960. Pell's clipboard held at the chest hides her face in
   wide shots: in fk05 it lies on the desk. Reaction close-ups of a seated character facing a standing one: camera at 0.85 m along her gaze
   and 0.6 m to the side, or the standing character fills the frame.
+- **Data 2026-12-19 (fk05 FINAL VOTE, ~22 h, Instagram only):** 122 views, skip 43.1% (fk04 45.5%), avg watch 7.15 s (fk04 8.39 s), 0 likes,
+  **0 votes for the 4th episode running** (tie-break B: LET HER GO). 'FINAL VOTE' framing did not move reach; part-N episodes sit at 122-137
+  views while lh07's ending reached 805. The keys prop helped a little (43.1% vs 45.5-52% empty-handed) but small props read poorly at
+  540x960: **a frame-1 prop must be big (wallet, clipboard), not keys.** Late B votes: one Instagram user commented 'B' 12 times on fk01
+  after its count (votes.py counts one per person). Samir's own After Closing Shorts on the same YouTube channel: 1,290 / 1,090 / 578 views,
+  so the 12-day Buffer upload block (since 2026-12-08) is what caps reach.
+- **fk06 (THE ENDING, fk05 tied 0-0, tie-break B: LET HER GO):** Nia to Pell: 'Don't report her. Let her go.' Pell tore up the INCIDENT REPORT
+  ('Your call. Then this never happened.'). Chloe: 'Why? I lied about you.' Nia: 'Because your rent's due Friday too.' Pell: 'Then you'll
+  both earn it. Shifts start tonight.' Nia and Chloe (now wearing a red staff lanyard) walked the aisle with armfuls of books; Chloe: 'Your
+  jacket's actually nice.' Nia: 'Lost and found.' (callback to fk01's taunt). End card WOULD YOU HAVE LET HER GO? YES / NO. Clue: the office
+  rota with CHLOE written in by hand in blue (TUE, WED with NIA, FRI) and a pink sticky note THANK YOU. - C. Props in fk06 scene3d.py:
+  `REP_L/REP_R` (report halves held in front of Pell), `ROTA2`, Chloe's `LAN` lanyard, `BOOKS` armfuls, `add_smile(pell)`. Staging: a camera
+  in front of a standing Pell looks over the seated Nia's head, so props held at Pell's chest hide behind it: raise them and put the
+  camera >=0.6 m to the side. **Finders Keepers is finished: the next run writes a new story (keep: daylight hero-walk opener with a
+  BIG prop, standalone 'What would YOU do?' dilemma, spoken stake by 3 s, endings within ~6 episodes) and builds its Ep 1.**
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

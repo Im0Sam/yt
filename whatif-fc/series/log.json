@@ -290,6 +290,24 @@
    ],
    "ended": "2026-12-19",
    "end_note": "Story finished with fk06-b-let-her-go. The next run writes a new story per BIBLE.md and builds its Ep 1."
+  },
+  {
+   "id": "s3-answer-key",
+   "title": "Answer Key",
+   "status": "active",
+   "started": "2026-12-20",
+   "engine": "blender",
+   "premise": "Zara, a scholarship first-year at the fictional Halden College, loses her scholarship if she fails tomorrow's Bio 101 final. The professor's assistant, Owen, rushes through the library and his red ANSWER KEY folder slides off his stack at her feet. Her friend Jules: 'Take a photo. Nobody will know.' Clue: a second red ANSWER KEY folder is already sticking out of Jules's bag on her table. Each episode ends on a 'What would YOU do?' vote (A/B).",
+   "why": "Finders Keepers ended 2026-12-19 (fk06 ending: 133 views, avg watch 9.98 s, best of the arc; 0 votes for 5 episodes). New standalone dilemma with a big readable prop in frame 1, fk06's beat timing, and a rewatch clue from 0:02.",
+   "plan": "4-6 episodes; votes bend it; finale vote by ep 4-5, then the ending. Give it back: Owen is grateful, then the exam's answers leak anyway and Zara is the one who touched the folder (Jules's copy). Take a photo: she aces it, then the professor announces a leak and checks who had the folder; Jules's copy surfaces. Consequences: the scholarship, the friendship with Jules (why he already had a copy), Owen's job, honesty vs. survival. Cheating is never shown as paying off without consequences; giving it back is never boring.",
+   "outline": [
+    {
+     "ep": "ak01",
+     "slug": "ak01-the-answer-key",
+     "beat": "Library, day. Hook: Zara walks at the camera with a red ANSWER KEY folder ('THE EXAM ANSWERS. / NIGHT BEFORE THE FINAL.'). At her table with a SCHOLARSHIP WARNING letter: 'If I fail tomorrow, I lose my scholarship.' Owen rushes past with a stack of exam papers; the folder slides off. Zara opens it: 'Every answer. All fifty.' Jules: 'Take a photo. Nobody will know.' Owen in the aisle: 'Has anyone seen a red folder?' Clue: Jules's bag on her table with a second ANSWER KEY folder. Vote A give it back / B take a photo."
+    }
+   ],
+   "canon": []
   }
  ],
  "episodes": [
@@ -2637,9 +2655,9 @@
    "note": "fk05's finale vote tied 0-0 (Instagram only; YouTube/TikTok not posted), so the tie-break picked B (LET HER GO). THE ENDING, no vote. Blender, 230 rendered frames (10 samples, ~78 min). Frame 1: Nia ALONE strides down the sunlit aisle at the camera holding the INCIDENT REPORT clipboard, looks up into the lens at 0.25 s; hook 'HER BULLY LIED. / SHE LET HER GO.', badge 'EP 6 · THE ENDING · OPTION B: LET HER GO'. 1.5 s office, Nia to Pell: 'Don't report her. Let her go.' 3.2 s Pell tears the report in two ('Your call. Then this never happened.'). 4.9 s Chloe: 'Why? I lied about you.' 6.4 s Nia: 'Because your rent's due Friday too.' 7.9 s Pell: 'Then you'll both earn it. Shifts start tonight.' 9.4 s the aisle: Nia and Chloe (red staff lanyard) walk at the camera with armfuls of books; Chloe: 'Your jacket's actually nice.' Nia: 'Lost and found.' 11.4 s Nia smiles into the lens ('YES OR NO? COMMENT NOW', 'Her bully became her friend.'). 13.6 s end card THE END + WOULD YOU HAVE LET HER GO? YES / NO + FOLLOW FOR THE NEXT STORY. 18.4 s the office rota with CHLOE written in by hand + THANK YOU. - C. Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-19: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted. Not on YouTube per Windsor youtube / Buffer list_posts.",
+    "youtube_note": "2026-12-19: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-20: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube / Buffer list_posts.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-19: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-19: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-20: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
     "instagram": {
      "media_id": "18039803672667369",
      "posted": "2026-12-19",
@@ -2651,6 +2669,65 @@
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-19). Posted as a normal Reel."
     }
    }
+  },
+  {
+   "ep": "ak01",
+   "slug": "ak01-the-answer-key",
+   "arc": "s3-answer-key",
+   "status": "ready",
+   "built": "2026-12-20",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "video": "whatif-fc/videos/ak01-the-answer-key.mp4",
+   "choice": {
+    "question": "The exam answers. What would you do?",
+    "A": "GIVE IT BACK",
+    "B": "TAKE A PHOTO",
+    "keywords": {
+     "A": [
+      "GIVE IT BACK",
+      "GIVE BACK",
+      "GIVE IT",
+      "GIVE",
+      "RETURN IT",
+      "RETURN",
+      "HAND IT BACK",
+      "HAND IT IN",
+      "GIVE IT TO HIM",
+      "BE HONEST",
+      "HONEST",
+      "DON'T CHEAT",
+      "DONT CHEAT",
+      "NO CHEATING",
+      "STUDY",
+      "EARN IT",
+      "TELL HIM"
+     ],
+     "B": [
+      "TAKE A PHOTO",
+      "TAKE THE PHOTO",
+      "TAKE PHOTO",
+      "PHOTO",
+      "TAKE A PIC",
+      "PIC",
+      "PICTURE",
+      "SNAP IT",
+      "SNAP",
+      "CHEAT",
+      "COPY IT",
+      "COPY",
+      "KEEP IT",
+      "KEEP",
+      "SAVE THE SCHOLARSHIP",
+      "NOBODY WILL KNOW",
+      "DO IT"
+     ]
+    },
+    "tie_break": "B"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-20",
+   "vote_count_on_or_after": "2026-12-21",
+   "note": "New story (Finders Keepers ended with fk06). Blender, 233 rendered frames (10 samples, ~84 min). Library set reused from fk01. Frame 1: Zara ALONE walks down the sunlit aisle at the camera holding the big red ANSWER KEY folder, looks up into the lens at 0.25 s; hook 'ANSWER KEY. / EXAM TOMORROW.', badge 'NEW STORY · EP 1'. 1.5 s across the table, Zara with the SCHOLARSHIP WARNING letter: 'If I fail tomorrow, I lose my scholarship.' (Jules's bag beside her, a second ANSWER KEY folder sticking out). 3.2 s floor level: Owen rushes past with a stack of exam papers; the red folder slides off and lands at 3.87 s ('Then the professor's assistant dropped this.'). 5.0 s Zara opens it: 'Every answer. All fifty.' 6.4 s over her shoulder, Jules: 'Take a photo. Nobody will know.' 7.9 s the aisle, Owen: 'Has anyone seen a red folder?' 9.4 s Zara torn, folder behind her back ('One photo... and her scholarship is safe.'). 11.4 s Zara looks into the lens ('A OR B? COMMENT NOW', 'What would you do?'). 13.6 s vote card THE EXAM ANSWERS. WHAT WOULD YOU DO? A GIVE IT BACK / B TAKE A PHOTO + FOLLOW SO YOU SEE EP 2. 18.4 s clue: Jules's bag (JULES tag) with the second ANSWER KEY folder ('Rewatch. Check the bag.'). Loop. Cover 12.5 s."
   }
  ],
  "accounts": {
@@ -4338,6 +4415,61 @@
     "fk06 is THE ENDING (resolved, warm, YES/NO question, 'FOLLOW FOR THE NEXT STORY'): lh07's ending got 805 views vs 122-137 for part-N episodes.",
     "Fix lh07's weak opener: daylight, Nia ALONE striding at the lens with a big, readable story prop (the INCIDENT REPORT clipboard, ~23x31 cm) instead of small keys (fk05 skip 43.1%; wallet openers 36-38%; lh07 night opener 53.5%).",
     "fk05 lost viewers around 7 s (avg 7.15 s): fk06 puts the twist (Pell offers both girls shifts) at 7.9 s, a brand-new location (the two of them walking the aisle together) at 9.4 s, and a spoken line in every shot."
+   ]
+  },
+  "fk06-b-let-her-go": {
+   "date": "2026-12-20",
+   "hours_since_post": 23.5,
+   "instagram": {
+    "media_id": "18039803672667369",
+    "views": 133,
+    "skip_rate": 0.426,
+    "avg_watch_s": 9.98,
+    "likes": 0,
+    "comments": 1,
+    "real_comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission; no manual upload in Windsor youtube)",
+   "tiktok": "not posted (no manual post in Windsor tiktok_organic; latest TikTok is lh02, 2026-12-08)",
+   "source": "Windsor instagram"
+  },
+  "refresh-2026-12-20": {
+   "note": "lifetime snapshots, 2026-12-20 ~17:40 UTC",
+   "instagram": {
+    "fk05": {
+     "views": 122,
+     "skip_rate": 0.431,
+     "avg_watch_s": 7.15
+    },
+    "fk04": {
+     "views": 131
+    },
+    "lh07_ending": {
+     "views": 805
+    }
+   },
+   "samir_youtube_shorts_lifetime": {
+    "lr08IVJXhb0 After Closing Ep 01": 1383,
+    "grVzXVt_yVI Ep 04": 1100,
+    "v_l1rpz8inU Ep 05": 948,
+    "6P3HBPcVQSk Ep 03": 310,
+    "FORDd8kZewE shadow bow": 1228,
+    "source": "Windsor youtube"
+   }
+  },
+  "analysis-2026-12-20": {
+   "findings": [
+    "fk06 (THE ENDING, Instagram, ~23.5 h): 133 views, skip 42.6% (fk05 43.1%), avg watch 9.98 s = 50% of 20 s, the best of Finders Keepers (fk04 8.39 s, fk05 7.15 s), 0 likes, 0 shares, 0 YES/NO comments. Unlike lh07 (805 views) the ending did not travel: an ending alone does not buy reach.",
+    "fk06's structure held viewers longest: spoken line in every shot, twist at 7.9 s (Pell offers both girls shifts), brand-new location at 9.4 s.",
+    "Samir's standalone After Closing Shorts keep growing on the same YouTube channel (Ep 01 1,290 -> 1,383, Ep 05 578 -> 948) while no fk episode has reached YouTube: Buffer upload_asset still returns 'This connector requires additional permissions' (13th day; no YouTube/TikTok upload since 2026-12-08).",
+    "Finders Keepers is finished; the run writes a new story (Answer Key) and builds its Ep 1."
+   ],
+   "changes_for_next": [
+    "New story, standalone Ep 1: the hook is a complete premise a cold viewer gets in one line ('THE EXAM ANSWERS. / NIGHT BEFORE THE FINAL.') and frame 1 is the hero alone walking at the lens in daylight with a BIG readable prop (red ANSWER KEY folder, ~23x31 cm, big type): wallet openers skipped 36-38% vs 43-52% for small or no props.",
+    "Keep fk06's retention beats (avg watch 9.98 s): spoken stake by 3.2 s ('If I fail tomorrow, I lose my scholarship.'), tempter's line at 6.5 s, the owner looking for the folder at 7.9 s, a spoken line in every shot.",
+    "A rewatch clue visible from 0:02 (a second ANSWER KEY folder in Jules's bag, JULES tag) and named in the pinned comment, like Samir's 'watch seat 7' After Closing captions."
    ]
   }
  }

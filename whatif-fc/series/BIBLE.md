@@ -1,6 +1,34 @@
 # Series bible
 
-## CURRENT SERIES (from 2026-12-14): "Finders Keepers" — 3D (Blender) animated drama, viewers vote
+## CURRENT SERIES (from 2026-12-20): "Answer Key" — 3D (Blender) animated drama, viewers vote
+Same channel, look, pipeline, format and guardrails as Last $100 / Finders Keepers below. Slugs `ak01-...`, `ak02-a-...`. Arc id
+`s3-answer-key` in log.json. Each episode is a standalone **"What would YOU do?"** dilemma with two options (A/B), the stake spoken by
+the hero by ~3 s, a big readable prop in the hero's hand in frame 1 (daylight, hero alone walking at the lens), a spoken line in every
+shot, and a rewatch clue that is on screen early and named in the pinned comment. Wrap up within ~5 episodes (finale vote, then ending).
+**Premise:** Zara, a scholarship first-year at the fictional Halden College, loses her scholarship if she fails tomorrow's Bio 101 final.
+Owen, the professor's assistant, rushes through the library and the red ANSWER KEY folder slides off his stack at her feet. Her friend
+Jules: "Take a photo. Nobody will know." **Clue:** a second red ANSWER KEY folder already sticks out of Jules's bag on her table (JULES tag).
+**Story plan (votes bend it):** give it back -> Owen is grateful, but the answers leak anyway and Zara touched the folder (Jules's copy) /
+take a photo -> she aces it, then the professor announces a leak and checks who had the folder. Consequences stack: the scholarship,
+why Jules already had a copy, Owen's job. Cheating never pays off without consequences; giving it back is never boring.
+**Cast (original characters):**
+- **Zara** (19, scholarship first-year): tan-brown skin, near-black hair with a side-swept fringe, long side locks and a high ponytail
+  (red hair tie), small gold studs, teal hoodie, light-grey jeans, red sneakers. Anxious, principled, cornered. Voice `af_nova` (caption fill `#9ff0e6`).
+  `Char('zara', skin=(0.48, 0.28, 0.17), hair='short', hair_col=(0.025, 0.02, 0.018), top=(0.08, 0.42, 0.45), top_kind='hoodie', pants=(0.55, 0.56, 0.6), shoes=(0.75, 0.1, 0.1), height=0.97, width=0.9, seed=41)` + fringe/side locks/ponytail/studs (ak01 scene3d.py; hair sheen 0.08).
+- **Jules** (Zara's friend): light skin, short sandy-brown curls (`buzz`, renders light), green-grey eyes, olive jacket, black jeans, white
+  sneakers; smirks. Voice `am_adam` (caption fill `#c8f0a0`). `Char('jules', skin='light', hair='buzz', hair_col=(0.22, 0.13, 0.07), top=(0.3, 0.35, 0.18), top_kind='jacket', pants=(0.05, 0.05, 0.06), shoes=(0.92, 0.92, 0.9), height=1.03, seed=42)`.
+- **Owen** (the professor's assistant, PROF. MARSH's TA): pale, ginger short hair, burgundy sweater with a white collar, khakis, brown
+  shoes, always carrying a stack of exam papers. Voice `bm_daniel` (caption fill `#ffc4a8`). `Char('owen', skin='pale', hair='short', hair_col=(0.55, 0.22, 0.08), top=(0.45, 0.1, 0.15), top_kind='sweater', pants=(0.6, 0.52, 0.38), shoes=(0.25, 0.15, 0.08), height=1.04, width=0.98, seed=43)` + collar.
+- Narrator `am_michael`, third person, short lines.
+**Places/props (ak01 scene3d.py/textures.py):** the Halden library by day (fk01's set, x = 400). Red folder 23x31 cm with a label
+(ANSWER KEY band on top, FINAL EXAM, BIO 101 · PROF. MARSH, DO NOT OPEN); open folder with the answer sheet (50 questions); Owen's stack;
+Zara's SCHOLARSHIP OFFICE · WARNING letter (FAIL THE BIO 101 FINAL = SCHOLARSHIP CANCELLED); Jules's charcoal bag with the second folder.
+**Staging that works:** hook prop held in the right hand at `hr + (-0.085, -0.03, 0)` with the arm swung across (`arm_r` y -0.35) so the hand
+grips its edge and the folder sits below the face; over-the-shoulder shots from >=0.44 m to the side, with the near character's prop held at
+the waist, keep the foreground clear; the across-the-table shot at 30 mm with the camera 0.3 m to the side fits Zara and the bag together.
+
+---
+## ARCHIVE (2026-12-14 .. 2026-12-19): "Finders Keepers" — 3D (Blender) animated drama, viewers vote
 Same channel, look, pipeline, format and guardrails as Last $100 below (it ended 2026-12-13 with lh07). Slugs `fk01-...`,
 `fk02-a-...`. Arc id `s2-finders-keepers` in log.json. Each episode is a standalone **"What would YOU do?"** moral dilemma
 with two options (A/B) and a spoken emotional stake in the first 3-4 s.
@@ -228,6 +256,9 @@ the clue as one still.
   in front of a standing Pell looks over the seated Nia's head, so props held at Pell's chest hide behind it: raise them and put the
   camera >=0.6 m to the side. **Finders Keepers is finished: the next run writes a new story (keep: daylight hero-walk opener with a
   BIG prop, standalone 'What would YOU do?' dilemma, spoken stake by 3 s, endings within ~6 episodes) and builds its Ep 1.**
+- **Data 2026-12-20 (fk06 ending, ~23.5 h, Instagram only):** 133 views, skip 42.6%, avg watch **9.98 s** (best of Finders Keepers; fk05
+  7.15 s), 0 likes/shares/YES-NO comments. Unlike lh07 (805 views) the ending did not travel, so endings alone don't buy reach. fk06's
+  beats (a line in every shot, twist at 7.9 s, new location at 9.4 s) held best: Answer Key keeps them. Buffer upload block: 13th day.
 ---
 # ARCHIVE: Night Shift Rules (horror lane, 2026-11-29 .. 2026-12-06)
 

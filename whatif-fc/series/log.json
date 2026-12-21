@@ -313,7 +313,8 @@
     }
    ],
    "canon": [
-    "ak01 (posted 2026-12-20, Instagram): in the Halden College library Zara, alone at her table with a SCHOLARSHIP OFFICE WARNING letter (FAIL THE BIO 101 FINAL = SCHOLARSHIP CANCELLED): 'If I fail tomorrow, I lose my scholarship.' Jules's bag sits on her table with a red ANSWER KEY folder already sticking out of it (JULES tag). Owen, the professor's assistant, rushes past with a stack of exam papers and the red ANSWER KEY folder (FINAL EXAM, BIO 101 · PROF. MARSH, DO NOT OPEN) slides off onto the floor. Zara picks it up and opens it: 'Every answer. All fifty.' Jules leans in: 'Take a photo. Nobody will know.' In the aisle Owen asks: 'Has anyone seen a red folder?' Zara hides it behind her back. Narrator: 'One photo... and her scholarship is safe.' Vote A give it back / B take a photo (tie-break B)."
+    "ak01 (posted 2026-12-20, Instagram): in the Halden College library Zara, alone at her table with a SCHOLARSHIP OFFICE WARNING letter (FAIL THE BIO 101 FINAL = SCHOLARSHIP CANCELLED): 'If I fail tomorrow, I lose my scholarship.' Jules's bag sits on her table with a red ANSWER KEY folder already sticking out of it (JULES tag). Owen, the professor's assistant, rushes past with a stack of exam papers and the red ANSWER KEY folder (FINAL EXAM, BIO 101 · PROF. MARSH, DO NOT OPEN) slides off onto the floor. Zara picks it up and opens it: 'Every answer. All fifty.' Jules leans in: 'Take a photo. Nobody will know.' In the aisle Owen asks: 'Has anyone seen a red folder?' Zara hides it behind her back. Narrator: 'One photo... and her scholarship is safe.' Vote A give it back / B take a photo (tie-break B).",
+    "ak02 (posted 2026-12-21, Instagram): in the library Zara photographed the open ANSWER KEY folder ('One photo. Just this once.'), Jules's bag with the second folder beside her. In Lecture Hall 2 Prof. Marsh gave her a 100% exam: 'Perfect score. Your scholarship is safe.' Then, with the red folder in his hand: 'But someone leaked my answers.' He fired Owen in front of the class: 'You lost my folder, Owen. You're fired.' Owen: 'Please. I have a little girl at home.' Jules to Zara: 'Say nothing. He takes the blame.' Owen walked out with his things in a box. The results screen showed ZARA 50/50 and JULES 50/50 (next best MAYA 39). Vote A confess / B stay quiet (tie-break A)."
    ]
   }
  ],
@@ -2737,9 +2738,9 @@
    "note": "New story (Finders Keepers ended with fk06). Blender, 233 rendered frames (10 samples, ~84 min). Library set reused from fk01. Frame 1: Zara ALONE walks down the sunlit aisle at the camera holding the big red ANSWER KEY folder, looks up into the lens at 0.25 s; hook 'ANSWER KEY. / EXAM TOMORROW.', badge 'NEW STORY · EP 1'. 1.5 s across the table, Zara with the SCHOLARSHIP WARNING letter: 'If I fail tomorrow, I lose my scholarship.' (Jules's bag beside her, a second ANSWER KEY folder sticking out). 3.2 s floor level: Owen rushes past with a stack of exam papers; the red folder slides off and lands at 3.87 s ('Then the professor's assistant dropped this.'). 5.0 s Zara opens it: 'Every answer. All fifty.' 6.4 s over her shoulder, Jules: 'Take a photo. Nobody will know.' 7.9 s the aisle, Owen: 'Has anyone seen a red folder?' 9.4 s Zara torn, folder behind her back ('One photo... and her scholarship is safe.'). 11.4 s Zara looks into the lens ('A OR B? COMMENT NOW', 'What would you do?'). 13.6 s vote card THE EXAM ANSWERS. WHAT WOULD YOU DO? A GIVE IT BACK / B TAKE A PHOTO + FOLLOW SO YOU SEE EP 2. 18.4 s clue: Jules's bag (JULES tag) with the second ANSWER KEY folder ('Rewatch. Check the bag.'). Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-20: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. Not on YouTube per Windsor youtube / Buffer list_posts.",
+    "youtube_note": "2026-12-20: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-21: upload_asset still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube / Buffer list_posts.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-20: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-20: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-21: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
     "instagram": {
      "media_id": "18152712784604053",
      "posted": "2026-12-20",
@@ -2787,7 +2788,7 @@
    "ep": "ak02",
    "slug": "ak02-b-take-a-photo",
    "arc": "s3-answer-key",
-   "status": "ready",
+   "status": "partial",
    "built": "2026-12-21",
    "duration_s": 20.0,
    "engine": "blender",
@@ -2839,7 +2840,24 @@
     "tie_break": "A"
    },
    "analysis_changes": "analytics.analysis-2026-12-21",
-   "note": "ak01 tied 0-0 (Instagram only), tie-break B (TAKE A PHOTO). Blender, 228 rendered frames (10 samples, ~95 min). New set Lecture Hall 2, new character Prof. Marsh. Frame 1: Zara ALONE walks up the aisle at the camera with her 100% exam; hook 'SHE CHEATED. / SOMEONE ELSE PAID.', badge 'EP 2 · OPTION B: TAKE A PHOTO'. 1.5 s library: she photographs the open folder, flash at 2.3 s ('One photo. Just this once.'). 3.0 s Marsh: 'Perfect score. Your scholarship is safe.' 4.7 s Marsh before the results screen with the red folder: 'But someone leaked my answers.' 6.3 s 'You lost my folder, Owen. You're fired.' 7.9 s Owen: 'Please. I have a little girl at home.' 9.4 s Jules: 'Say nothing. He takes the blame.' 11.4 s Zara looks into the lens, Owen walks out behind her with his box. 13.6 s vote card OWEN GOT FIRED FOR IT. WHAT WOULD YOU DO? A CONFESS / B STAY QUIET. 18.4 s clue: results screen, JULES also 50/50. Loop. Cover 12.5 s."
+   "note": "ak01 tied 0-0 (Instagram only), tie-break B (TAKE A PHOTO). Blender, 228 rendered frames (10 samples, ~95 min). New set Lecture Hall 2, new character Prof. Marsh. Frame 1: Zara ALONE walks up the aisle at the camera with her 100% exam; hook 'SHE CHEATED. / SOMEONE ELSE PAID.', badge 'EP 2 · OPTION B: TAKE A PHOTO'. 1.5 s library: she photographs the open folder, flash at 2.3 s ('One photo. Just this once.'). 3.0 s Marsh: 'Perfect score. Your scholarship is safe.' 4.7 s Marsh before the results screen with the red folder: 'But someone leaked my answers.' 6.3 s 'You lost my folder, Owen. You're fired.' 7.9 s Owen: 'Please. I have a little girl at home.' 9.4 s Jules: 'Say nothing. He takes the blame.' 11.4 s Zara looks into the lens, Owen walks out behind her with his box. 13.6 s vote card OWEN GOT FIRED FOR IT. WHAT WOULD YOU DO? A CONFESS / B STAY QUIET. 18.4 s clue: results screen, JULES also 50/50. Loop. Cover 12.5 s.",
+   "vote_count_on_or_after": "2026-12-22",
+   "posts": {
+    "youtube": "PENDING",
+    "youtube_note": "2026-12-21: Buffer upload_asset (url) still returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting.",
+    "tiktok": "MANUAL",
+    "tiktok_note": "2026-12-21: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "instagram": {
+     "media_id": "18122586683113700",
+     "posted": "2026-12-21",
+     "via": "windsor",
+     "pinned_comment_id": "18021822656991904",
+     "cover_offset_ms": 12500,
+     "permalink": "https://www.instagram.com/reel/DhOQENHIsOv/",
+     "trial": false,
+     "trial_note": "Trial Reel refused again (too few followers, 2026-12-21). Posted as a normal Reel."
+    }
+   }
   }
  ],
  "accounts": {

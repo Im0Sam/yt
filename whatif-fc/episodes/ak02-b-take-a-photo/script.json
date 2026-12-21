@@ -1,0 +1,509 @@
+{
+ "id": "ak02",
+ "slug": "ak02-b-take-a-photo",
+ "arc": "s3-answer-key",
+ "title_internal": "Answer Key, Ep 2 - Take a photo (someone else paid)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 902,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 2 · OPTION B: TAKE A PHOTO",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "SHE CHEATED.",
+  "line2": "SOMEONE ELSE PAID.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She cheated. Someone else paid.",
+   "caption": "",
+   "hl": [],
+   "anchor": 0.2,
+   "speed": 1.5
+  },
+  {
+   "text": "One photo. Just this once.",
+   "caption": "\"ONE PHOTO. JUST THIS ONCE.\"",
+   "hl": [
+    "PHOTO.",
+    "ONCE.\""
+   ],
+   "anchor": 1.6,
+   "speed": 1.4,
+   "voice": "af_nova",
+   "fill": "#9ff0e6"
+  },
+  {
+   "text": "Perfect score. Your scholarship is safe.",
+   "caption": "\"PERFECT SCORE. YOUR SCHOLARSHIP IS SAFE.\"",
+   "hl": [
+    "PERFECT",
+    "SAFE.\""
+   ],
+   "anchor": 3.05,
+   "speed": 1.65,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "But someone leaked my answers.",
+   "caption": "\"BUT SOMEONE LEAKED MY ANSWERS.\"",
+   "hl": [
+    "LEAKED"
+   ],
+   "anchor": 4.8,
+   "speed": 1.45,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "You lost my folder, Owen. You're fired.",
+   "caption": "\"YOU LOST MY FOLDER, OWEN. YOU'RE FIRED.\"",
+   "hl": [
+    "OWEN.",
+    "FIRED.\""
+   ],
+   "anchor": 6.38,
+   "speed": 1.7,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Please. I have a little girl at home.",
+   "caption": "\"PLEASE. I HAVE A LITTLE GIRL AT HOME.\"",
+   "hl": [
+    "LITTLE",
+    "GIRL"
+   ],
+   "anchor": 7.97,
+   "speed": 1.5,
+   "voice": "bm_daniel",
+   "fill": "#ffc4a8"
+  },
+  {
+   "text": "Say nothing. He takes the blame.",
+   "caption": "\"SAY NOTHING. HE TAKES THE BLAME.\"",
+   "hl": [
+    "NOTHING.",
+    "BLAME.\""
+   ],
+   "anchor": 9.5,
+   "speed": 1.25,
+   "voice": "am_adam",
+   "fill": "#c8f0a0"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Confess, or stay quiet?",
+   "caption": "CONFESS, OR STAY QUIET?",
+   "hl": [
+    "CONFESS,",
+    "QUIET?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode three.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 3.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read the screen.",
+   "caption": "REWATCH. READ THE SCREEN.",
+   "hl": [
+    "SCREEN."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "He got fired for what you did. What would you do?",
+  "A": "CONFESS",
+  "B": "STAY QUIET",
+  "keywords": {
+   "A": [
+    "CONFESS",
+    "TELL THE TRUTH",
+    "TELL HIM",
+    "TELL THE PROFESSOR",
+    "TELL THEM",
+    "TELL",
+    "TRUTH",
+    "ADMIT IT",
+    "ADMIT",
+    "OWN UP",
+    "COME CLEAN",
+    "BE HONEST",
+    "HONEST",
+    "SAVE OWEN",
+    "HELP OWEN",
+    "SAVE HIM",
+    "SPEAK UP"
+   ],
+   "B": [
+    "STAY QUIET",
+    "KEEP QUIET",
+    "QUIET",
+    "SAY NOTHING",
+    "NOTHING",
+    "STAY SILENT",
+    "SILENT",
+    "SHUT UP",
+    "KEEP THE SCHOLARSHIP",
+    "LET HIM",
+    "DON'T TELL",
+    "DONT TELL",
+    "DON'T CONFESS",
+    "DONT CONFESS",
+    "HIDE IT"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.05
+   ],
+   [
+    13.6,
+    0.05
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.16
+   ],
+   [
+    3.0,
+    0.08
+   ],
+   [
+    4.7,
+    0.18
+   ],
+   [
+    6.3,
+    0.22
+   ],
+   [
+    7.9,
+    0.12
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    5.0,
+    49.0
+   ],
+   [
+    7.9,
+    52.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "click",
+    "t": 2.3,
+    "gain": 0.7
+   },
+   {
+    "type": "whoosh",
+    "t": 2.3,
+    "gain": 0.3,
+    "dur": 0.3,
+    "lo": 1500,
+    "hi": 6000
+   },
+   {
+    "type": "whoosh",
+    "t": 2.95,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 4.65,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 5.0,
+    "gain": 0.45,
+    "dur": 0.2,
+    "f": 110
+   },
+   {
+    "type": "whoosh",
+    "t": 6.25,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 6.5,
+    "gain": 0.7,
+    "dur": 1.0,
+    "f": 62,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.9,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "footsteps",
+    "t": 11.9,
+    "n": 4,
+    "step": 0.34,
+    "gain": 0.2
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Cheated on the Final. Someone Else Got Fired | Answer Key Ep 2",
+  "description": "Zara photographed the answer key and got a perfect score. Her scholarship is safe. Then Prof. Marsh fires Owen, his assistant, for losing the folder. Owen has a little girl at home, and only Zara and Jules know the truth.\nAnswer Key, Episode 2. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nHe got fired for what you did. What would YOU do? Comment A (confess) or B (stay quiet). Most votes decides Episode 3 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "answer key",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "exam",
+   "cheating"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Zara cheated once and got a perfect score. Then the professor fired Owen for it, and he has a little girl at home.",
+  "question": "He got fired for what you did. What would YOU do?",
+  "options": {
+   "A": "CONFESS",
+   "B": "STAY QUIET"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Pause at 0:05 and read the results screen 👀 who else got 50/50? A = CONFESS, B = STAY QUIET. Most votes decides Episode 3. Follow so you see it."
+ }
+}

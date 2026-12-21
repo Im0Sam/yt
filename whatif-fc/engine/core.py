@@ -38,6 +38,8 @@ class Episode:
             st, en = times[i]
             nxt = times[i + 1][0] - 0.03 if i + 1 < len(lines) else self.duration
             end = min(nxt, en + 0.7) if i + 1 < len(lines) else self.duration
+            if not l['caption']:      # empty caption: the line is spoken only (e.g. the hook text already says it)
+                continue
             cues.append((max(0.0, st - 0.03), end, l['caption'], set(l.get('hl', [])), l.get('fill')))
         return cues
 

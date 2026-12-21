@@ -19,6 +19,9 @@ why Jules already had a copy, Owen's job. Cheating never pays off without conseq
   sneakers; smirks. Voice `am_adam` (caption fill `#c8f0a0`). `Char('jules', skin='light', hair='buzz', hair_col=(0.22, 0.13, 0.07), top=(0.3, 0.35, 0.18), top_kind='jacket', pants=(0.05, 0.05, 0.06), shoes=(0.92, 0.92, 0.9), height=1.03, seed=42)`.
 - **Owen** (the professor's assistant, PROF. MARSH's TA): pale, ginger short hair, burgundy sweater with a white collar, khakis, brown
   shoes, always carrying a stack of exam papers. Voice `bm_daniel` (caption fill `#ffc4a8`). `Char('owen', skin='pale', hair='short', hair_col=(0.55, 0.22, 0.08), top=(0.45, 0.1, 0.15), top_kind='sweater', pants=(0.6, 0.52, 0.38), shoes=(0.25, 0.15, 0.08), height=1.04, width=0.98, seed=43)` + collar.
+- **Prof. Marsh** (from ak02): sixties, brown skin, bald, white jaw beard and moustache, round brass glasses, brown tweed jacket over a white
+  shirt, mustard bow tie, grey trousers. Proud, quick to judge. Voice `bm_george` (caption fill `#d8c8ff`). `Char('marsh', skin=(0.3, 0.17, 0.1), hair='none', ...)`
+  + beard/glasses/bow tie (ak02 scene3d.py).
 - Narrator `am_michael`, third person, short lines.
 **Places/props (ak01 scene3d.py/textures.py):** the Halden library by day (fk01's set, x = 400). Red folder 23x31 cm with a label
 (ANSWER KEY band on top, FINAL EXAM, BIO 101 · PROF. MARSH, DO NOT OPEN); open folder with the answer sheet (50 questions); Owen's stack;
@@ -26,6 +29,19 @@ Zara's SCHOLARSHIP OFFICE · WARNING letter (FAIL THE BIO 101 FINAL = SCHOLARSHI
 **Staging that works:** hook prop held in the right hand at `hr + (-0.085, -0.03, 0)` with the arm swung across (`arm_r` y -0.35) so the hand
 grips its edge and the folder sits below the face; over-the-shoulder shots from >=0.44 m to the side, with the near character's prop held at
 the waist, keep the foreground clear; the across-the-table shot at 30 mm with the camera 0.3 m to the side fits Zara and the bag together.
+- **Data 2026-12-21 (ak01, ~22 h, Instagram only):** 133 views, skip 41.2% (fk06 42.2%), avg watch 7.47 s (fk06 9.94 s), 0 votes (5th voted
+  episode running). Viewers left at ~7.5 s, just before a shot with nobody at stake (Owen looking for the folder). **From ak02:** a person pays a
+  visible price between 6 and 9.5 s, the hook is the whole premise in two lines (cause + consequence), and the vote is about a person, not
+  an object. YouTube/TikTok still blocked by Buffer (14th day).
+- **ak02 (B: TAKE A PHOTO, ak01 tied 0-0, tie-break B):** Zara photographed the open folder in the library ('One photo. Just this once.'). Prof.
+  Marsh gave her a 100% exam ('Perfect score. Your scholarship is safe.'), then held up the red folder ('But someone leaked my answers.') and
+  fired Owen in front of the class ('You lost my folder, Owen. You're fired.'). Owen: 'Please. I have a little girl at home.' Jules to Zara: 'Say
+  nothing. He takes the blame.' Owen walked out with his things in a box. **Clue:** the results screen: ZARA 50/50 **and JULES 50/50** (next
+  best 39). Vote A CONFESS / B STAY QUIET (tie-break A). New set **Lecture Hall 2** (ak02 scene3d.py, x = 460): results screen on the front wall
+  (y = +5), red aisle runner, three rows of tables with blue chairs, windows left, door + LECTURE HALL 2 sign at the back (y = -5), six extras
+  (`EXTRAS`, parked at AWAY outside the hall shots). Zara sits front row by the aisle (RX-1.0), Jules beside her (RX-1.52).
+  Staging: raised forearms come together with a **z** rotation of the shoulder (`arm_l=(-0.7, 0, 0.36)`, `arm_r` mirrored), not y; a phone in
+  one hand sits at `hand_l @ (0, 0, -0.045)` + (-0.03, 0.022, 0.045). Marsh/Owen two-shot: 27 mm from 3 m, 0.97 m apart.
 
 ---
 ## ARCHIVE (2026-12-14 .. 2026-12-19): "Finders Keepers" — 3D (Blender) animated drama, viewers vote

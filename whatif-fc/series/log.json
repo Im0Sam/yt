@@ -305,6 +305,11 @@
      "ep": "ak01",
      "slug": "ak01-the-answer-key",
      "beat": "Library, day. Hook: Zara walks at the camera with a red ANSWER KEY folder ('THE EXAM ANSWERS. / NIGHT BEFORE THE FINAL.'). At her table with a SCHOLARSHIP WARNING letter: 'If I fail tomorrow, I lose my scholarship.' Owen rushes past with a stack of exam papers; the folder slides off. Zara opens it: 'Every answer. All fifty.' Jules: 'Take a photo. Nobody will know.' Owen in the aisle: 'Has anyone seen a red folder?' Clue: Jules's bag on her table with a second ANSWER KEY folder. Vote A give it back / B take a photo."
+    },
+    {
+     "ep": "ak02",
+     "slug": "ak02-b-take-a-photo",
+     "beat": "Zara photographs the key, scores 100%, and Prof. Marsh fires Owen for the leak. Jules: 'Say nothing.' Clue: JULES 50/50 on the results screen. Vote A confess / B stay quiet (tie-break A)."
     }
    ],
    "canon": [
@@ -2745,7 +2750,96 @@
      "trial": false,
      "trial_note": "Trial Reel refused again ('too few followers to create trial reels', 2026-12-20). Posted as a normal Reel."
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "B",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-21 17:37 UTC",
+    "options": {
+     "A": "GIVE IT BACK",
+     "B": "TAKE A PHOTO"
+    }
    }
+  },
+  {
+   "ep": "ak02",
+   "slug": "ak02-b-take-a-photo",
+   "arc": "s3-answer-key",
+   "status": "ready",
+   "built": "2026-12-21",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "ak01-the-answer-key",
+   "branch": "B",
+   "video": "whatif-fc/videos/ak02-b-take-a-photo.mp4",
+   "choice": {
+    "question": "He got fired for what you did. What would you do?",
+    "A": "CONFESS",
+    "B": "STAY QUIET",
+    "keywords": {
+     "A": [
+      "CONFESS",
+      "TELL THE TRUTH",
+      "TELL HIM",
+      "TELL THE PROFESSOR",
+      "TELL THEM",
+      "TELL",
+      "TRUTH",
+      "ADMIT IT",
+      "ADMIT",
+      "OWN UP",
+      "COME CLEAN",
+      "BE HONEST",
+      "HONEST",
+      "SAVE OWEN",
+      "HELP OWEN",
+      "SAVE HIM",
+      "SPEAK UP"
+     ],
+     "B": [
+      "STAY QUIET",
+      "KEEP QUIET",
+      "QUIET",
+      "SAY NOTHING",
+      "NOTHING",
+      "STAY SILENT",
+      "SILENT",
+      "SHUT UP",
+      "KEEP THE SCHOLARSHIP",
+      "LET HIM",
+      "DON'T TELL",
+      "DONT TELL",
+      "DON'T CONFESS",
+      "DONT CONFESS",
+      "HIDE IT"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-21",
+   "note": "ak01 tied 0-0 (Instagram only), tie-break B (TAKE A PHOTO). Blender, 228 rendered frames (10 samples, ~95 min). New set Lecture Hall 2, new character Prof. Marsh. Frame 1: Zara ALONE walks up the aisle at the camera with her 100% exam; hook 'SHE CHEATED. / SOMEONE ELSE PAID.', badge 'EP 2 · OPTION B: TAKE A PHOTO'. 1.5 s library: she photographs the open folder, flash at 2.3 s ('One photo. Just this once.'). 3.0 s Marsh: 'Perfect score. Your scholarship is safe.' 4.7 s Marsh before the results screen with the red folder: 'But someone leaked my answers.' 6.3 s 'You lost my folder, Owen. You're fired.' 7.9 s Owen: 'Please. I have a little girl at home.' 9.4 s Jules: 'Say nothing. He takes the blame.' 11.4 s Zara looks into the lens, Owen walks out behind her with his box. 13.6 s vote card OWEN GOT FIRED FOR IT. WHAT WOULD YOU DO? A CONFESS / B STAY QUIET. 18.4 s clue: results screen, JULES also 50/50. Loop. Cover 12.5 s."
   }
  ],
  "accounts": {
@@ -4488,6 +4582,74 @@
     "New story, standalone Ep 1: the hook is a complete premise a cold viewer gets in one line ('THE EXAM ANSWERS. / NIGHT BEFORE THE FINAL.') and frame 1 is the hero alone walking at the lens in daylight with a BIG readable prop (red ANSWER KEY folder, ~23x31 cm, big type): wallet openers skipped 36-38% vs 43-52% for small or no props.",
     "Keep fk06's retention beats (avg watch 9.98 s): spoken stake by 3.2 s ('If I fail tomorrow, I lose my scholarship.'), tempter's line at 6.5 s, the owner looking for the folder at 7.9 s, a spoken line in every shot.",
     "A rewatch clue visible from 0:02 (a second ANSWER KEY folder in Jules's bag, JULES tag) and named in the pinned comment, like Samir's 'watch seat 7' After Closing captions."
+   ]
+  },
+  "ak01-the-answer-key": {
+   "date": "2026-12-21",
+   "hours_since_post": 22.3,
+   "instagram": {
+    "media_id": "18152712784604053",
+    "views": 133,
+    "skip_rate": 0.412,
+    "avg_watch_s": 7.47,
+    "likes": 0,
+    "comments": 1,
+    "real_comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission; no manual upload in Windsor youtube)",
+   "tiktok": "not posted (no manual post in Windsor tiktok_organic; latest TikTok is lh02, 2026-12-08)",
+   "source": "Windsor instagram"
+  },
+  "refresh-2026-12-21": {
+   "note": "lifetime snapshots, 2026-12-21 ~17:36 UTC (Instagram); YouTube rows are the last 14 days",
+   "instagram": {
+    "fk06": {
+     "views": 134,
+     "skip_rate": 0.422,
+     "avg_watch_s": 9.94
+    },
+    "fk05": {
+     "views": 123,
+     "skip_rate": 0.436,
+     "avg_watch_s": 7.11
+    },
+    "fk04": {
+     "views": 133
+    },
+    "fk03": {
+     "views": 126
+    },
+    "fk02": {
+     "views": 140
+    },
+    "fk01": {
+     "views": 134
+    },
+    "lh07_ending": {
+     "views": 806
+    }
+   },
+   "samir_youtube_shorts_14d": {
+    "lr08IVJXhb0 After Closing Ep 01": 1385,
+    "grVzXVt_yVI Ep 04": 1226,
+    "v_l1rpz8inU Ep 05": 1029,
+    "6P3HBPcVQSk Ep 03": 361,
+    "FORDd8kZewE shadow bow": 1223,
+    "source": "Windsor youtube"
+   }
+  },
+  "analysis-2026-12-21": {
+   "findings": [
+    "ak01 (Instagram only, ~22 h): 133 views (same 122-140 band as every fk episode), skip 41.2% (fk06 42.2%, fk01 38.6%), avg watch 7.47 s = 37% of 20 s (fk06 9.94 s), 0 likes, 0 shares, 0 votes (5th voted episode in a row without one).",
+    "The average viewer left at ~7.5 s, right before ak01's Owen-in-the-aisle shot (7.9 s), where no person was at stake. The two best holders put a human stake in that stretch: fk06 (9.94 s) and lh04 (14.04 s).",
+    "Samir's After Closing Shorts on the same YouTube channel: 1,385 / 1,226 / 1,029 / 361 views, while no fk/ak episode has reached YouTube: Buffer upload_asset still says the connector needs more permissions (14th day)."
+   ],
+   "changes_for_next": [
+    "Human stake where viewers leave (avg watch 7.47 s): Owen is fired at 6.4 s and pleads 'I have a little girl at home' at 8.0 s, close on his face.",
+    "Frame 1 = Zara alone walking at the lens with one huge number (a red 100% exam, 25x33 cm) and a hook that is the whole premise in two lines, 'SHE CHEATED. / SOMEONE ELSE PAID.' (ak01's 'ANSWER KEY. / EXAM TOMORROW.' was a label; skip 41.2%).",
+    "The vote asks about a person, not an object: 'OWEN GOT FIRED FOR IT.' CONFESS / STAY QUIET (0 votes on GIVE IT BACK / TAKE A PHOTO)."
    ]
   }
  }

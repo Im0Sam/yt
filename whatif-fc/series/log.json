@@ -2894,6 +2894,64 @@
      "B": "STAY QUIET"
     }
    }
+  },
+  {
+   "ep": "ak03",
+   "slug": "ak03-a-confess",
+   "arc": "s3-answer-key",
+   "status": "ready",
+   "built": "2026-12-22",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "ak02-b-take-a-photo",
+   "branch": "A",
+   "video": "whatif-fc/videos/ak03-a-confess.mp4",
+   "choice": {
+    "question": "He wants the truth about your best friend. What would you do?",
+    "A": "TELL THE TRUTH",
+    "B": "COVER FOR HIM",
+    "keywords": {
+     "A": [
+      "TELL THE TRUTH",
+      "TRUTH",
+      "TELL HIM",
+      "TELL",
+      "NAME HIM",
+      "NAME JULES",
+      "SAY YES",
+      "YES HE DID",
+      "HE CHEATED",
+      "EXPOSE HIM",
+      "EXPOSE JULES",
+      "BE HONEST",
+      "HONEST",
+      "SNITCH",
+      "TELL ON HIM"
+     ],
+     "B": [
+      "COVER FOR HIM",
+      "COVER",
+      "COVER HIM",
+      "PROTECT HIM",
+      "PROTECT JULES",
+      "SAY NO",
+      "LIE",
+      "LIE FOR HIM",
+      "STAY QUIET",
+      "SAY NOTHING",
+      "LOYAL",
+      "LOYALTY",
+      "DON'T TELL",
+      "DONT TELL",
+      "SAVE JULES",
+      "SAVE HIM"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-22",
+   "vote_count_on_or_after": "2026-12-23",
+   "note": "ak02 tied 0-0 (Instagram only; YouTube/TikTok not posted), tie-break A (CONFESS). Blender, 228 rendered frames (10 samples, ~70 min). New set: Prof. Marsh's office (x = 520). Frame 1: Zara ALONE walks in at the camera holding her 100% exam, looks into the lens at 0.25 s; hook 'SHE CHEATED. / THEN SHE CONFESSED.', badge 'EP 3 · OPTION A: CONFESS'. 1.5 s over Marsh's shoulder, she slaps the exam on his desk: 'It wasn't Owen. I took a photo of the key.' 3.2 s Marsh tears the 100% in two (3.9 s): 'Zero. There goes your scholarship.' 4.8 s Owen in the doorway with his box: 'My job's back? Because of you?' 6.4 s low on Marsh with the results sheet (ZARA/JULES highlighted): 'Two perfect scores. Did Jules see it?' 7.9 s Jules in the doorway: 'Zara, don't. They'll expel me.' 9.4 s over Zara's shoulder: 'The truth, Zara. Did he cheat?' 11.4 s Zara into the lens ('A OR B? COMMENT NOW'). 13.6 s vote card DID YOUR BEST FRIEND CHEAT? A TELL THE TRUTH / B COVER FOR HIM + FOLLOW SO YOU SEE EP 4. 18.4 s clue: the PRINT ROOM slip, COPIES: 2, 1 FOR OWEN, 1 FOR ?. Loop. Cover 12.5 s."
   }
  ],
  "accounts": {

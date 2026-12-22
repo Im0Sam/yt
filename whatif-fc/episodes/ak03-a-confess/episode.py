@@ -64,7 +64,7 @@ def vote(c, t, f):
 
 def note(c, t, f):
     lt = t - 18.4
-    c.save(); zoom(c, 1.0 + 0.12 * ease(seg(lt, 0.0, 0.45)), 540, 900)    # push in on COPIES: 2
+    c.save(); zoom(c, 1.0 + 0.03 * ease(seg(lt, 0.0, 0.45)), 540, 900)    # push in on COPIES: 2
     F3.draw(c, EP, 18.4)
     c.restore()
     return 0.1 * math.exp(-lt * 12)

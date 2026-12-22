@@ -42,6 +42,20 @@ the waist, keep the foreground clear; the across-the-table shot at 30 mm with th
   (`EXTRAS`, parked at AWAY outside the hall shots). Zara sits front row by the aisle (RX-1.0), Jules beside her (RX-1.52).
   Staging: raised forearms come together with a **z** rotation of the shoulder (`arm_l=(-0.7, 0, 0.36)`, `arm_r` mirrored), not y; a phone in
   one hand sits at `hand_l @ (0, 0, -0.045)` + (-0.03, 0.022, 0.045). Marsh/Owen two-shot: 27 mm from 3 m, 0.97 m apart.
+- **Data 2026-12-22 (ak02, ~22 h, Instagram only):** 121 views, skip 40.4% (ak01 41.2%), avg watch 7.93 s (ak01 7.47 s), 0 votes (6th voted
+  episode running). The firing/plea at 6.3-9.4 s bought ~0.5 s; viewers still leave at ~8 s. Samir's After Closing Reels on the same account:
+  skip 21-34%, avg watch 11.8-14.2 s, captions that open on a mystery + 'watch X' clue. **From ak03:** the new question lands before 7.5 s,
+  the price is shown (not only said) by 4 s, and the Instagram caption opens on the mystery + clue with the vote line second. Buffer still
+  blocks YouTube/TikTok (15th day).
+- **ak03 (A: CONFESS, ak02 tied 0-0, tie-break A):** NEW set **Prof. Marsh's office** (ak03 scene3d.py, x = 520): walnut desk (nameplate PROF. E.
+  MARSH, green banker lamp, exam stack, pen cup), two bookcases + his diploma on the back wall (y = -2.2), tall window on the left, the door in
+  the front wall (y = +2.6) open onto a lit corridor with a notice board. Zara confessed ('It wasn't Owen. I took a photo of the key.'), Marsh
+  tore her 100% in two ('Zero. There goes your scholarship.'), Owen got his job back ('My job's back? Because of you?'), Marsh held up the
+  results ('Two perfect scores. Did Jules see it?'), Jules in the doorway: 'Zara, don't. They'll expel me.' Marsh: 'The truth, Zara. Did he
+  cheat?' **Clue:** the PRINT ROOM slip on the desk: BIO 101 FINAL · ANSWER KEY, COPIES: 2, '1 FOR OWEN', '1 FOR ?'. Vote A TELL THE TRUTH /
+  B COVER FOR HIM (tie-break A). **ak04 = the finale vote, ak05 = the ending.** Staging: Zara always faces -Y (rot 0) at the desk, Marsh
+  behind it faces +Y (rot pi); a carried box sits low (arms -0.45, elbows -0.9) so the face stays clear; a sheet held up beside a face needs a
+  22 mm lens from ~1.3 m to keep both in frame.
 
 ---
 ## ARCHIVE (2026-12-14 .. 2026-12-19): "Finders Keepers" — 3D (Blender) animated drama, viewers vote

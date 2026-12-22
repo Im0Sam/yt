@@ -1,0 +1,507 @@
+{
+ "id": "ak03",
+ "slug": "ak03-a-confess",
+ "arc": "s3-answer-key",
+ "title_internal": "Answer Key, Ep 3 - Confess (then Marsh asks about Jules)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 903,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 3 · OPTION A: CONFESS",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "SHE CHEATED.",
+  "line2": "THEN SHE CONFESSED.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She cheated. Then she confessed.",
+   "caption": "",
+   "hl": [],
+   "anchor": 0.2,
+   "speed": 1.5
+  },
+  {
+   "text": "It wasn't Owen. I took a photo of the key.",
+   "caption": "\"IT WASN'T OWEN. I TOOK A PHOTO OF THE KEY.\"",
+   "hl": [
+    "OWEN.",
+    "PHOTO"
+   ],
+   "anchor": 1.6,
+   "speed": 1.6,
+   "voice": "af_nova",
+   "fill": "#9ff0e6"
+  },
+  {
+   "text": "Zero. There goes your scholarship.",
+   "caption": "\"ZERO. THERE GOES YOUR SCHOLARSHIP.\"",
+   "hl": [
+    "ZERO.",
+    "SCHOLARSHIP.\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.5,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "My job's back? Because of you?",
+   "caption": "\"MY JOB'S BACK? BECAUSE OF YOU?\"",
+   "hl": [
+    "JOB'S",
+    "YOU?\""
+   ],
+   "anchor": 4.9,
+   "speed": 1.45,
+   "voice": "bm_daniel",
+   "fill": "#ffc4a8"
+  },
+  {
+   "text": "Two perfect scores. Did Jules see it?",
+   "caption": "\"TWO PERFECT SCORES. DID JULES SEE IT?\"",
+   "hl": [
+    "TWO",
+    "JULES"
+   ],
+   "anchor": 6.48,
+   "speed": 1.75,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Zara, don't. They'll expel me.",
+   "caption": "\"ZARA, DON'T. THEY'LL EXPEL ME.\"",
+   "hl": [
+    "DON'T.",
+    "EXPEL"
+   ],
+   "anchor": 8.0,
+   "speed": 1.4,
+   "voice": "am_adam",
+   "fill": "#c8f0a0"
+  },
+  {
+   "text": "The truth, Zara. Did he cheat?",
+   "caption": "\"THE TRUTH, ZARA. DID HE CHEAT?\"",
+   "hl": [
+    "TRUTH,",
+    "CHEAT?\""
+   ],
+   "anchor": 9.5,
+   "speed": 1.35,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Tell the truth, or cover for him?",
+   "caption": "TELL THE TRUTH, OR COVER FOR HIM?",
+   "hl": [
+    "TRUTH,",
+    "HIM?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.3
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode four.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 4.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read the slip.",
+   "caption": "REWATCH. READ THE SLIP.",
+   "hl": [
+    "SLIP."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "He wants the truth about your best friend. What would you do?",
+  "A": "TELL THE TRUTH",
+  "B": "COVER FOR HIM",
+  "keywords": {
+   "A": [
+    "TELL THE TRUTH",
+    "TRUTH",
+    "TELL HIM",
+    "TELL",
+    "NAME HIM",
+    "NAME JULES",
+    "SAY YES",
+    "YES HE DID",
+    "HE CHEATED",
+    "EXPOSE HIM",
+    "EXPOSE JULES",
+    "BE HONEST",
+    "HONEST",
+    "SNITCH",
+    "TELL ON HIM"
+   ],
+   "B": [
+    "COVER FOR HIM",
+    "COVER",
+    "COVER HIM",
+    "PROTECT HIM",
+    "PROTECT JULES",
+    "SAY NO",
+    "LIE",
+    "LIE FOR HIM",
+    "STAY QUIET",
+    "SAY NOTHING",
+    "LOYAL",
+    "LOYALTY",
+    "DON'T TELL",
+    "DONT TELL",
+    "SAVE JULES",
+    "SAVE HIM"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.16
+   ],
+   [
+    3.2,
+    0.2
+   ],
+   [
+    4.8,
+    0.1
+   ],
+   [
+    6.4,
+    0.22
+   ],
+   [
+    7.9,
+    0.18
+   ],
+   [
+    9.4,
+    0.2
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    3.2,
+    49.0
+   ],
+   [
+    4.8,
+    55.0
+   ],
+   [
+    6.4,
+    49.0
+   ],
+   [
+    7.9,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 1.7,
+    "gain": 0.6,
+    "dur": 0.2,
+    "f": 120
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.85,
+    "gain": 0.5,
+    "dur": 0.3,
+    "lo": 1500,
+    "hi": 7000
+   },
+   {
+    "type": "hit",
+    "t": 3.95,
+    "gain": 0.6,
+    "dur": 1.0,
+    "f": 62,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 6.55,
+    "gain": 0.7,
+    "dur": 1.0,
+    "f": 58,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.9,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Confessed to Save His Job. Then He Asked About Her Friend | Answer Key Ep 3",
+  "description": "Zara confessed: she photographed the answer key, not Owen. Prof. Marsh tore up her perfect score and her scholarship went with it. Owen got his job back. Then Marsh asked the question she was dreading: two perfect scores, so did Jules see her photo? Jules is standing in the doorway, begging.\nAnswer Key, Episode 3. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nHe wants the truth about your best friend. What would YOU do? Comment A (tell the truth) or B (cover for him). Most votes decides Episode 4 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "answer key",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "exam",
+   "confession",
+   "best friend"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Zara confessed and lost her scholarship to save Owen's job. Then the professor asked if her best friend Jules cheated too.",
+  "question": "He wants the truth about your best friend. What would YOU do?",
+  "options": {
+   "A": "TELL THE TRUTH",
+   "B": "COVER FOR HIM"
+  },
+  "cover_offset_ms": 12500,
+  "caption_first_line": "Two perfect scores. Only one photo. 👀 Read the slip on his desk at 0:18.",
+  "pinned_comment": "Pause at 0:18 and read the slip on his desk 👀 how many answer keys were printed? A = TELL THE TRUTH, B = COVER FOR HIM. Most votes decides Episode 4. Follow so you see it."
+ }
+}

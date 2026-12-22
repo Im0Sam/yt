@@ -310,6 +310,11 @@
      "ep": "ak02",
      "slug": "ak02-b-take-a-photo",
      "beat": "Zara photographs the key, scores 100%, and Prof. Marsh fires Owen for the leak. Jules: 'Say nothing.' Clue: JULES 50/50 on the results screen. Vote A confess / B stay quiet (tie-break A)."
+    },
+    {
+     "ep": "ak03",
+     "slug": "ak03-a-confess",
+     "beat": "ak02 tied 0-0, tie-break A. Prof. Marsh's office (new set): Zara confesses ('It wasn't Owen. I took a photo of the key.'), Marsh tears her 100% in two ('Zero. There goes your scholarship.'), Owen gets his job back ('My job's back? Because of you?'), Marsh: 'Two perfect scores. Did Jules see it?', Jules in the doorway: 'Zara, don't. They'll expel me.' Marsh: 'The truth, Zara. Did he cheat?' Clue: PRINT ROOM slip on the desk, COPIES: 2, 1 FOR OWEN, 1 FOR ?. Vote A tell the truth / B cover for him (tie-break A). ak04 = finale vote, ak05 = the ending."
     }
    ],
    "canon": [
@@ -2663,9 +2668,9 @@
    "note": "fk05's finale vote tied 0-0 (Instagram only; YouTube/TikTok not posted), so the tie-break picked B (LET HER GO). THE ENDING, no vote. Blender, 230 rendered frames (10 samples, ~78 min). Frame 1: Nia ALONE strides down the sunlit aisle at the camera holding the INCIDENT REPORT clipboard, looks up into the lens at 0.25 s; hook 'HER BULLY LIED. / SHE LET HER GO.', badge 'EP 6 · THE ENDING · OPTION B: LET HER GO'. 1.5 s office, Nia to Pell: 'Don't report her. Let her go.' 3.2 s Pell tears the report in two ('Your call. Then this never happened.'). 4.9 s Chloe: 'Why? I lied about you.' 6.4 s Nia: 'Because your rent's due Friday too.' 7.9 s Pell: 'Then you'll both earn it. Shifts start tonight.' 9.4 s the aisle: Nia and Chloe (red staff lanyard) walk at the camera with armfuls of books; Chloe: 'Your jacket's actually nice.' Nia: 'Lost and found.' 11.4 s Nia smiles into the lens ('YES OR NO? COMMENT NOW', 'Her bully became her friend.'). 13.6 s end card THE END + WOULD YOU HAVE LET HER GO? YES / NO + FOLLOW FOR THE NEXT STORY. 18.4 s the office rota with CHLOE written in by hand + THANK YOU. - C. Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-19: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-20: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube / Buffer list_posts.",
+    "youtube_note": "2026-12-19: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-20: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-22: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-19: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-20: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
+    "tiktok_note": "2026-12-19: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-20: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL. 2026-12-22: no post on TikTok per Windsor tiktok_organic (no videos in 14 days); still MANUAL.",
     "instagram": {
      "media_id": "18039803672667369",
      "posted": "2026-12-19",
@@ -2738,9 +2743,9 @@
    "note": "New story (Finders Keepers ended with fk06). Blender, 233 rendered frames (10 samples, ~84 min). Library set reused from fk01. Frame 1: Zara ALONE walks down the sunlit aisle at the camera holding the big red ANSWER KEY folder, looks up into the lens at 0.25 s; hook 'ANSWER KEY. / EXAM TOMORROW.', badge 'NEW STORY · EP 1'. 1.5 s across the table, Zara with the SCHOLARSHIP WARNING letter: 'If I fail tomorrow, I lose my scholarship.' (Jules's bag beside her, a second ANSWER KEY folder sticking out). 3.2 s floor level: Owen rushes past with a stack of exam papers; the red folder slides off and lands at 3.87 s ('Then the professor's assistant dropped this.'). 5.0 s Zara opens it: 'Every answer. All fifty.' 6.4 s over her shoulder, Jules: 'Take a photo. Nobody will know.' 7.9 s the aisle, Owen: 'Has anyone seen a red folder?' 9.4 s Zara torn, folder behind her back ('One photo... and her scholarship is safe.'). 11.4 s Zara looks into the lens ('A OR B? COMMENT NOW', 'What would you do?'). 13.6 s vote card THE EXAM ANSWERS. WHAT WOULD YOU DO? A GIVE IT BACK / B TAKE A PHOTO + FOLLOW SO YOU SEE EP 2. 18.4 s clue: Jules's bag (JULES tag) with the second ANSWER KEY folder ('Rewatch. Check the bag.'). Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-20: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-21: upload_asset still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube / Buffer list_posts.",
+    "youtube_note": "2026-12-20: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the title in case he uploads by hand: check YouTube before posting. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-21: upload_asset still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube / Buffer list_posts. 2026-12-22: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-20: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-21: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL.",
+    "tiktok_note": "2026-12-20: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-21: no post on TikTok per Windsor tiktok_organic (latest is lh02, 2026-12-08); still MANUAL. 2026-12-22: no post on TikTok per Windsor tiktok_organic (no videos in 14 days); still MANUAL.",
     "instagram": {
      "media_id": "18152712784604053",
      "posted": "2026-12-20",
@@ -2844,9 +2849,9 @@
    "vote_count_on_or_after": "2026-12-22",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-21: Buffer upload_asset (url) still returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting.",
+    "youtube_note": "2026-12-21: Buffer upload_asset (url) still returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting. 2026-12-22: upload_asset (url) still returns the same permission error; still PENDING. Not on YouTube per Windsor youtube.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-21: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first.",
+    "tiktok_note": "2026-12-21: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-22: no post on TikTok per Windsor tiktok_organic (no videos in 14 days); still MANUAL.",
     "instagram": {
      "media_id": "18122586683113700",
      "posted": "2026-12-21",
@@ -2856,6 +2861,37 @@
      "permalink": "https://www.instagram.com/reel/DhOQENHIsOv/",
      "trial": false,
      "trial_note": "Trial Reel refused again (too few followers, 2026-12-21). Posted as a normal Reel."
+    }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-22 17:37 UTC",
+    "options": {
+     "A": "CONFESS",
+     "B": "STAY QUIET"
     }
    }
   }
@@ -4668,6 +4704,104 @@
     "Human stake where viewers leave (avg watch 7.47 s): Owen is fired at 6.4 s and pleads 'I have a little girl at home' at 8.0 s, close on his face.",
     "Frame 1 = Zara alone walking at the lens with one huge number (a red 100% exam, 25x33 cm) and a hook that is the whole premise in two lines, 'SHE CHEATED. / SOMEONE ELSE PAID.' (ak01's 'ANSWER KEY. / EXAM TOMORROW.' was a label; skip 41.2%).",
     "The vote asks about a person, not an object: 'OWEN GOT FIRED FOR IT.' CONFESS / STAY QUIET (0 votes on GIVE IT BACK / TAKE A PHOTO)."
+   ]
+  },
+  "ak02-b-take-a-photo": {
+   "date": "2026-12-22",
+   "hours_since_post": 21.9,
+   "instagram": {
+    "media_id": "18122586683113700",
+    "views": 121,
+    "skip_rate": 0.404,
+    "avg_watch_s": 7.93,
+    "likes": 1,
+    "comments": 1,
+    "real_comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission; no manual upload in Windsor youtube)",
+   "tiktok": "not posted (Windsor tiktok_organic has no videos in the last 14 days)",
+   "source": "Windsor instagram"
+  },
+  "refresh-2026-12-22": {
+   "note": "lifetime snapshots, 2026-12-22 ~17:38 UTC (Instagram); YouTube rows are the last 14 days",
+   "instagram": {
+    "ak01": {
+     "views": 133,
+     "skip_rate": 0.412,
+     "avg_watch_s": 7.47
+    },
+    "fk06": {
+     "views": 134,
+     "skip_rate": 0.422,
+     "avg_watch_s": 9.94
+    },
+    "fk05": {
+     "views": 123
+    },
+    "fk04": {
+     "views": 133
+    },
+    "fk03": {
+     "views": 126
+    },
+    "fk02": {
+     "views": 140
+    },
+    "fk01": {
+     "views": 134
+    },
+    "lh07_ending": {
+     "views": 806
+    },
+    "samir_after_closing_reels": {
+     "Ep 01 Passenger Three": {
+      "views": 378,
+      "skip_rate": 0.339,
+      "avg_watch_s": 12.81
+     },
+     "Ep 04 Their Turn": {
+      "views": 281,
+      "skip_rate": 0.233,
+      "avg_watch_s": 14.24
+     },
+     "Ep 05 Loose Thread": {
+      "views": 194,
+      "skip_rate": 0.234,
+      "avg_watch_s": 11.84
+     },
+     "Ep 03 Shake Gently": {
+      "views": 129,
+      "skip_rate": 0.569,
+      "avg_watch_s": 7.65
+     },
+     "theater / seat 7": {
+      "views": 154,
+      "skip_rate": 0.209,
+      "avg_watch_s": 14.02
+     }
+    }
+   },
+   "samir_youtube_shorts_14d": {
+    "lr08IVJXhb0 After Closing Ep 01": 1392,
+    "grVzXVt_yVI Ep 04": 1227,
+    "FORDd8kZewE shadow bow": 1229,
+    "v_l1rpz8inU Ep 05": 1030,
+    "6P3HBPcVQSk Ep 03": 357,
+    "source": "Windsor youtube"
+   }
+  },
+  "analysis-2026-12-22": {
+   "findings": [
+    "ak02 (Instagram only, ~22 h): 121 views (lowest of the arc; every fk/ak episode sits at 121-140), skip 40.4% (ak01 41.2%), avg watch 7.93 s = 40% of 20 s (ak01 7.47 s), 1 like, 0 shares, 0 votes (6th voted episode in a row with no vote). Owen's firing at 6.3 s and plea at 7.9 s bought ~0.5 s, but the average viewer still leaves at ~8 s.",
+    "Samir's After Closing Reels on the same Instagram account hold far better: skip 21-34% and avg watch 11.8-14.2 s on 4 of 5 (Ep 03 57% / 7.65 s), with captions that open on a mystery plus a 'watch X' clue and no vote; our vote-first captions sit at skip 40-52%, avg watch 5.6-9.9 s.",
+    "Buffer upload_asset still says the connector needs more permissions (15th day): no fk/ak episode has reached YouTube or TikTok, and Windsor shows no manual uploads."
+   ],
+   "changes_for_next": [
+    "Put the new question before the ~8 s drop: Marsh's 'Two perfect scores. Did Jules see it?' lands at 6.5 s (ak02's whisper twist came at 9.4 s), then Jules begs at 8.0 s, so a person is at stake through the drop zone (avg watch 7.93 s).",
+    "Make the price visible by 4 s: Marsh tears her 100% exam in two at 3.9 s ('Zero. There goes your scholarship.') instead of only saying it.",
+    "Instagram caption opens After Closing style with the mystery and the clue ('Two perfect scores. Only one photo. 👀 Read the slip on his desk at 0:18.'), the vote line second (After Closing skip 21-34% vs 40.4% for ak02's vote-first caption)."
    ]
   }
  }

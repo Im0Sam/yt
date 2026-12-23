@@ -315,6 +315,11 @@
      "ep": "ak03",
      "slug": "ak03-a-confess",
      "beat": "ak02 tied 0-0, tie-break A. Prof. Marsh's office (new set): Zara confesses ('It wasn't Owen. I took a photo of the key.'), Marsh tears her 100% in two ('Zero. There goes your scholarship.'), Owen gets his job back ('My job's back? Because of you?'), Marsh: 'Two perfect scores. Did Jules see it?', Jules in the doorway: 'Zara, don't. They'll expel me.' Marsh: 'The truth, Zara. Did he cheat?' Clue: PRINT ROOM slip on the desk, COPIES: 2, 1 FOR OWEN, 1 FOR ?. Vote A tell the truth / B cover for him (tie-break A). ak04 = finale vote, ak05 = the ending."
+    },
+    {
+     "ep": "ak04",
+     "slug": "ak04-a-tell-the-truth",
+     "beat": "ak03 tied 0-0, tie-break A. FINAL VOTE. Office: Zara hands Marsh Jules's own answer key from his bag ('He cheated. This was in his bag.'), Marsh: 'His own key. Jules is expelled.', Jules begs: 'Zara, please. Say I copied you.', Zara: 'You had a copy. Why push me?', Jules: 'If someone got caught, it had to be you.', Marsh: 'Your retake, Zara. Or you take his blame.' Clue: Jules's sticky note on the folder, IF I FAIL, DAD CUTS ME OFF. Vote A save yourself / B save Jules (tie-break A). ak05 = the ending."
     }
    ],
    "canon": [
@@ -2969,7 +2974,107 @@
      "trial_note": "Trial Reel refused again (too few followers, 2026-12-22). Posted as a normal Reel.",
      "caption_test": "first line = mystery + clue ('Two perfect scores. Only one photo. 👀 Read the slip on his desk at 0:18.'), vote line second (analysis-2026-12-22)"
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 1,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-23 17:37 UTC",
+    "options": {
+     "A": "TELL THE TRUTH",
+     "B": "COVER FOR HIM"
+    }
    }
+  },
+  {
+   "ep": "ak04",
+   "slug": "ak04-a-tell-the-truth",
+   "arc": "s3-answer-key",
+   "status": "ready",
+   "built": "2026-12-23",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "ak03-a-confess",
+   "branch": "A",
+   "finale_vote": true,
+   "video": "whatif-fc/videos/ak04-a-tell-the-truth.mp4",
+   "choice": {
+    "question": "Your best friend used you. What would you do?",
+    "A": "SAVE YOURSELF",
+    "B": "SAVE JULES",
+    "keywords": {
+     "A": [
+      "SAVE YOURSELF",
+      "SAVE HERSELF",
+      "SAVE ZARA",
+      "YOURSELF",
+      "TAKE THE RETAKE",
+      "RETAKE",
+      "TAKE IT",
+      "KEEP IT",
+      "LET HIM GO",
+      "EXPEL HIM",
+      "EXPEL JULES",
+      "HE USED HER",
+      "HE USED YOU",
+      "KARMA",
+      "HE DESERVES IT",
+      "DESERVES IT",
+      "NO WAY",
+      "PROTECT YOURSELF",
+      "PICK YOURSELF",
+      "CHOOSE YOURSELF"
+     ],
+     "B": [
+      "SAVE JULES",
+      "SAVE HIM",
+      "SAVE HIS",
+      "TAKE THE BLAME",
+      "TAKE HIS BLAME",
+      "TAKE BLAME",
+      "COVER FOR HIM",
+      "COVER",
+      "PROTECT JULES",
+      "PROTECT HIM",
+      "FORGIVE HIM",
+      "FORGIVE",
+      "BEST FRIEND",
+      "LOYAL",
+      "LOYALTY",
+      "HELP HIM",
+      "HELP JULES",
+      "SECOND CHANCE",
+      "HIS DAD"
+     ]
+    },
+    "tie_break": "A",
+    "finale": true
+   },
+   "analysis_changes": "analytics.analysis-2026-12-23",
+   "vote_count_on_or_after": "2026-12-24",
+   "note": "ak03 tied 0-0 (Instagram only; YouTube/TikTok not posted), tie-break A (TELL THE TRUTH). FINAL VOTE (ak05 is the ending). Blender, 222 rendered frames (10 samples, ~102 min). Office set (ak03). Frame 1: Zara ALONE walks in at the camera holding Jules's red ANSWER KEY folder with a yellow sticky note, looks into the lens at 0.25 s; hook 'HE CHEATED. / AND HE USED HER.', badge 'EP 4 · OPTION A: TELL THE TRUTH'. 1.5 s over Marsh's shoulder, she slaps the folder on the desk: 'He cheated. This was in his bag.' 3.2 s NEW low desk-height angle: Marsh holds the folder up beside his face: 'His own key. Jules is expelled.' 4.8 s Jules in the doorway, hands together: 'Zara, please. Say I copied you.' 6.4 s NEW reverse on Zara turned to the door, Marsh behind her: 'You had a copy. Why push me?' 7.9 s close on Jules, cold: 'If someone got caught, it had to be you.' (hit + push-in at 8.05). 9.4 s over Zara's shoulder, Marsh leans on the desk: 'Your retake, Zara. Or you take his blame.' 11.4 s Zara into the lens ('A OR B? COMMENT NOW'). 13.6 s vote card YOUR BEST FRIEND USED YOU. WHAT WOULD YOU DO? A SAVE YOURSELF / B SAVE JULES + FINAL VOTE · FOLLOW FOR THE ENDING. 18.4 s clue: the sticky note, IF I FAIL, DAD CUTS ME OFF. - J. Loop. Cover 12.5 s.",
+   "posts": {}
   }
  ],
  "accounts": {
@@ -4878,6 +4983,67 @@
     "Put the new question before the ~8 s drop: Marsh's 'Two perfect scores. Did Jules see it?' lands at 6.5 s (ak02's whisper twist came at 9.4 s), then Jules begs at 8.0 s, so a person is at stake through the drop zone (avg watch 7.93 s).",
     "Make the price visible by 4 s: Marsh tears her 100% exam in two at 3.9 s ('Zero. There goes your scholarship.') instead of only saying it.",
     "Instagram caption opens After Closing style with the mystery and the clue ('Two perfect scores. Only one photo. 👀 Read the slip on his desk at 0:18.'), the vote line second (After Closing skip 21-34% vs 40.4% for ak02's vote-first caption)."
+   ]
+  },
+  "ak03-a-confess": {
+   "date": "2026-12-23",
+   "hours_since_post": 22.5,
+   "instagram": {
+    "media_id": "17948775060091108",
+    "views": 125,
+    "skip_rate": 0.322,
+    "avg_watch_s": 6.66,
+    "likes": 1,
+    "comments": 1,
+    "real_comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "youtube": "not posted (Buffer upload_asset permission; no manual upload in Windsor youtube)",
+   "tiktok": "not posted (Windsor tiktok_organic has no videos in the last 14 days)",
+   "source": "Windsor instagram"
+  },
+  "refresh-2026-12-23": {
+   "note": "lifetime snapshots, 2026-12-23 ~17:40 UTC (Instagram)",
+   "instagram": {
+    "ak02": {
+     "views": 122,
+     "skip_rate": 0.4,
+     "avg_watch_s": 7.96
+    },
+    "ak01": {
+     "views": 134,
+     "skip_rate": 0.417,
+     "avg_watch_s": 7.41
+    },
+    "fk06": {
+     "views": 134,
+     "skip_rate": 0.422,
+     "avg_watch_s": 9.9
+    },
+    "fk05": {
+     "views": 123,
+     "skip_rate": 0.436,
+     "avg_watch_s": 7.11
+    },
+    "fk04": {
+     "views": 133,
+     "skip_rate": 0.46,
+     "avg_watch_s": 8.4
+    }
+   },
+   "youtube_14d": "no fk/ak episode on YouTube; Samir's After Closing Shorts 1,392 / 1,230 / 1,030 / 357 views (unchanged)"
+  },
+  "analysis-2026-12-23": {
+   "findings": [
+    "ak03 (Instagram only, ~22.5 h): 125 views (ak02 122), skip 32.2%, the best of the fk/ak run (ak02 40.0%, ak01 41.7%, fk04 46%). The only first-second change was the caption: it opened on the mystery + clue ('Two perfect scores. Only one photo. Read the slip at 0:18.') with the vote line second, After Closing style.",
+    "But avg watch fell to 6.66 s (ak02 7.96 s, ak01 7.41 s): the stayers now leave around 6.5 s, right after Owen's happy 'My job's back?' beat (4.8-6.4 s), the one stretch with relief instead of threat, and before the next question (6.48 s).",
+    "0 votes again (7th voted episode in a row; Instagram only). YouTube/TikTok still blocked: Buffer upload_asset returns the reconnect-permission error (16th day), no manual uploads in Windsor."
+   ],
+   "changes_for_next": [
+    "Keep the mystery + clue caption opener for Instagram ('He had his own answer key the whole time. Read his note at 0:18.'): skip 32.2% vs 40.0% with the vote-first caption.",
+    "No relief beat before 8 s (avg watch 6.66 s, viewers left after Owen's happy beat): the price is shown at 3.3 s (Marsh holds up Jules's own key: 'Jules is expelled'), Jules begs at 4.9 s, Zara's new question at 6.48 s and the betrayal twist ('it had to be you') at 8.0 s with a hit + push-in.",
+    "Make both finale options defensible so people argue in the comments (0 votes in 7 episodes): A SAVE YOURSELF / B SAVE JULES, with a sympathetic clue for Jules (his sticky note 'IF I FAIL, DAD CUTS ME OFF'), shown in frame 1 and read at 0:18."
    ]
   }
  }

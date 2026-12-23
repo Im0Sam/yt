@@ -1,0 +1,517 @@
+{
+ "id": "ak04",
+ "slug": "ak04-a-tell-the-truth",
+ "arc": "s3-answer-key",
+ "title_internal": "Answer Key, Ep 4 - Tell the truth (Jules had his own key and used her) - FINAL VOTE",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 904,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 4 · OPTION A: TELL THE TRUTH",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HE CHEATED.",
+  "line2": "AND HE USED HER.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She told the truth about her best friend.",
+   "caption": "",
+   "hl": [],
+   "anchor": 0.2,
+   "speed": 1.6
+  },
+  {
+   "text": "He cheated. This was in his bag.",
+   "caption": "\"HE CHEATED. THIS WAS IN HIS BAG.\"",
+   "hl": [
+    "CHEATED.",
+    "BAG.\""
+   ],
+   "anchor": 1.6,
+   "speed": 1.55,
+   "voice": "af_nova",
+   "fill": "#9ff0e6"
+  },
+  {
+   "text": "His own key. Jules is expelled.",
+   "caption": "\"HIS OWN KEY. JULES IS EXPELLED.\"",
+   "hl": [
+    "OWN",
+    "EXPELLED.\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.5,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Zara, please. Say I copied you.",
+   "caption": "\"ZARA, PLEASE. SAY I COPIED YOU.\"",
+   "hl": [
+    "PLEASE.",
+    "COPIED"
+   ],
+   "anchor": 4.9,
+   "speed": 1.45,
+   "voice": "am_adam",
+   "fill": "#c8f0a0"
+  },
+  {
+   "text": "You had a copy. Why push me?",
+   "caption": "\"YOU HAD A COPY. WHY PUSH ME?\"",
+   "hl": [
+    "COPY.",
+    "ME?\""
+   ],
+   "anchor": 6.48,
+   "speed": 1.55,
+   "voice": "af_nova",
+   "fill": "#9ff0e6"
+  },
+  {
+   "text": "If someone got caught, it had to be you.",
+   "caption": "\"IF SOMEONE GOT CAUGHT, IT HAD TO BE YOU.\"",
+   "hl": [
+    "CAUGHT,",
+    "YOU.\""
+   ],
+   "anchor": 8.0,
+   "speed": 1.5,
+   "voice": "am_adam",
+   "fill": "#c8f0a0"
+  },
+  {
+   "text": "Your retake, Zara. Or you take his blame.",
+   "caption": "\"YOUR RETAKE, ZARA. OR YOU TAKE HIS BLAME.\"",
+   "hl": [
+    "RETAKE,",
+    "BLAME.\""
+   ],
+   "anchor": 9.5,
+   "speed": 1.45,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Save yourself, or save Jules?",
+   "caption": "SAVE YOURSELF, OR SAVE JULES?",
+   "hl": [
+    "YOURSELF,",
+    "JULES?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.3
+  },
+  {
+   "text": "Final vote. Most votes decides the ending.",
+   "caption": "FINAL VOTE. MOST VOTES DECIDES THE ENDING.",
+   "hl": [
+    "FINAL",
+    "ENDING."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read his note.",
+   "caption": "REWATCH. READ HIS NOTE.",
+   "hl": [
+    "NOTE."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "Your best friend used you. What would you do?",
+  "A": "SAVE YOURSELF",
+  "B": "SAVE JULES",
+  "keywords": {
+   "A": [
+    "SAVE YOURSELF",
+    "SAVE HERSELF",
+    "SAVE ZARA",
+    "YOURSELF",
+    "TAKE THE RETAKE",
+    "RETAKE",
+    "TAKE IT",
+    "KEEP IT",
+    "LET HIM GO",
+    "EXPEL HIM",
+    "EXPEL JULES",
+    "HE USED HER",
+    "HE USED YOU",
+    "KARMA",
+    "HE DESERVES IT",
+    "DESERVES IT",
+    "NO WAY",
+    "PROTECT YOURSELF",
+    "PICK YOURSELF",
+    "CHOOSE YOURSELF"
+   ],
+   "B": [
+    "SAVE JULES",
+    "SAVE HIM",
+    "SAVE HIS",
+    "TAKE THE BLAME",
+    "TAKE HIS BLAME",
+    "TAKE BLAME",
+    "COVER FOR HIM",
+    "COVER",
+    "PROTECT JULES",
+    "PROTECT HIM",
+    "FORGIVE HIM",
+    "FORGIVE",
+    "BEST FRIEND",
+    "LOYAL",
+    "LOYALTY",
+    "HELP HIM",
+    "HELP JULES",
+    "SECOND CHANCE",
+    "HIS DAD"
+   ]
+  },
+  "tie_break": "A",
+  "finale": true
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.16
+   ],
+   [
+    3.2,
+    0.2
+   ],
+   [
+    4.8,
+    0.14
+   ],
+   [
+    6.4,
+    0.2
+   ],
+   [
+    7.9,
+    0.24
+   ],
+   [
+    9.4,
+    0.2
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    3.2,
+    49.0
+   ],
+   [
+    4.8,
+    52.0
+   ],
+   [
+    6.4,
+    49.0
+   ],
+   [
+    7.9,
+    44.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 1.7,
+    "gain": 0.6,
+    "dur": 0.2,
+    "f": 120
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.3,
+    "gain": 0.45,
+    "dur": 0.3,
+    "lo": 800,
+    "hi": 5000
+   },
+   {
+    "type": "hit",
+    "t": 3.55,
+    "gain": 0.6,
+    "dur": 1.0,
+    "f": 62,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 8.05,
+    "gain": 0.75,
+    "dur": 1.2,
+    "f": 55,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.9,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "Her Best Friend Used Her to Cheat. Final Vote | Answer Key Ep 4",
+  "description": "Zara told the truth: Jules cheated, and the red answer key in his bag proved it. It was his own copy, printed before the exam. Prof. Marsh expelled him on the spot. Then Jules begged her to say he only copied her photo, and admitted why he pushed her to take it: if someone got caught, it had to be her. Now Marsh gives Zara the choice: her retake, or take his blame.\nAnswer Key, Episode 4. FINAL VOTE: YOU decide the ending.\nFictional story. Animated, original characters.\n\nYour best friend used you. What would YOU do? Comment A (save yourself) or B (save Jules). Most votes decides the ending 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "answer key",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "exam",
+   "betrayal",
+   "best friend",
+   "final vote"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Zara told the truth about her best friend. Then she found out he had his own answer key all along, and pushed her to cheat so she'd take the fall.",
+  "question": "Your best friend used you. What would YOU do?",
+  "options": {
+   "A": "SAVE YOURSELF",
+   "B": "SAVE JULES"
+  },
+  "cover_offset_ms": 12500,
+  "caption_first_line": "He had his own answer key the whole time. 👀 Read his note at 0:18.",
+  "pinned_comment": "Pause at 0:18 and read Jules's note 👀 why did he need to pass? FINAL VOTE: A = SAVE YOURSELF, B = SAVE JULES. Most votes decides the ending. Follow so you see it."
+ }
+}

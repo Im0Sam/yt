@@ -56,6 +56,18 @@ the waist, keep the foreground clear; the across-the-table shot at 30 mm with th
   B COVER FOR HIM (tie-break A). **ak04 = the finale vote, ak05 = the ending.** Staging: Zara always faces -Y (rot 0) at the desk, Marsh
   behind it faces +Y (rot pi); a carried box sits low (arms -0.45, elbows -0.9) so the face stays clear; a sheet held up beside a face needs a
   22 mm lens from ~1.3 m to keep both in frame.
+- **Data 2026-12-23 (ak03, ~22.5 h, Instagram only):** 125 views, skip **32.2%** (ak02 40.0%, best of the fk/ak run) with the mystery + clue
+  caption opener; avg watch fell to 6.66 s (ak02 7.96 s): the stayers left after Owen's happy beat at 4.8-6.4 s. 0 votes (7th voted episode).
+  **From ak04:** keep the mystery + clue caption first; no relief beat before 8 s; finale options both defensible (a sympathetic clue for
+  the 'bad' side) so people argue. Buffer still blocks YouTube/TikTok (16th day).
+- **ak04 (A: TELL THE TRUTH, ak03 tied 0-0, tie-break A) - FINAL VOTE:** office set. Zara slapped **Jules's own red ANSWER KEY folder** on
+  Marsh's desk ('He cheated. This was in his bag.'); Marsh held it up: 'His own key. Jules is expelled.' Jules in the doorway, hands together:
+  'Zara, please. Say I copied you.' Zara: 'You had a copy. Why push me?' Jules, cold smile: 'If someone got caught, it had to be you.' Marsh:
+  'Your retake, Zara. Or you take his blame.' **Clue:** a yellow sticky note on Jules's folder in his hand: 'IF I FAIL, DAD CUTS ME OFF. - J'.
+  Vote A SAVE YOURSELF / B SAVE JULES (tie-break A). **ak05 = the ending** (A: she takes the retake and earns it, Jules faces it; B: she
+  takes his blame, then the note's story). Staging: a folder held up beside Marsh's face from the low desk-height camera on +X uses his
+  **left** hand (`arm_l=(-0.65, 0.1, 0)`, elbow -1.05, folder at `hand_l + (0.06, 0.05, 0.09)`), camera aimed between head and folder.
+  Owen not shown in ak04 (job back since ak03).
 
 ---
 ## ARCHIVE (2026-12-14 .. 2026-12-19): "Finders Keepers" — 3D (Blender) animated drama, viewers vote

@@ -68,6 +68,15 @@ the waist, keep the foreground clear; the across-the-table shot at 30 mm with th
   takes his blame, then the note's story). Staging: a folder held up beside Marsh's face from the low desk-height camera on +X uses his
   **left** hand (`arm_l=(-0.65, 0.1, 0)`, elbow -1.05, folder at `hand_l + (0.06, 0.05, 0.09)`), camera aimed between head and folder.
   Owen not shown in ak04 (job back since ak03).
+- **Data 2026-12-24 (ak04, ~22 h, Instagram only):** 121 views, skip 35.9% (ak03 32.2%), avg watch 7.62 s (ak03 6.66 s): removing the early
+  relief beat bought ~1 s. 0 votes (8th voted episode running). Buffer still blocks YouTube/TikTok (17th day). **From ak05:** payoff only
+  after 9.4 s; the ending question is one word, YES/NO, about the viewer ('WOULD YOU HAVE SAVED YOURSELF?').
+- **ak05 = THE ENDING (A: SAVE YOURSELF, ak04 tied 0-0, tie-break A):** office: Zara: 'I'll take the retake. Not his blame.' Marsh holds up
+  Jules's folder: 'Then Jules is expelled. Today.' Jules in the doorway: 'Zara, please. My dad will cut me off.' Zara: 'You'd have let me take
+  the fall.' Jules, cold: 'Then we're done. Enjoy it.' and walks out. Lecture Hall 2, the retake, the seat beside her empty (RETAKE · JULES
+  card): Marsh hands her the marked paper: 'Forty-one. You passed. Scholarship kept.' Zara smiles into the lens holding it up ('Not perfect.
+  But this time, it's hers.'). **Clue:** the retake on her table: 41/50 PASS, 'EARNED. - E.M.' in Marsh's hand. End card WOULD YOU HAVE
+  SAVED YOURSELF? YES / NO. **Answer Key ends here; the next run starts a new story (Ep 1).**
 
 ---
 ## ARCHIVE (2026-12-14 .. 2026-12-19): "Finders Keepers" — 3D (Blender) animated drama, viewers vote

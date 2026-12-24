@@ -1,0 +1,484 @@
+{
+ "id": "ak05",
+ "slug": "ak05-a-save-yourself",
+ "arc": "s3-answer-key",
+ "title_internal": "Answer Key, Ep 5 - THE ENDING, A: Save Yourself (ak04 tied 0-0, tie-break A)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 905,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 5 · THE ENDING · OPTION A: SAVE YOURSELF",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HE USED HER.",
+  "line2": "NOW HE'S OUT.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She chose herself over her best friend.",
+   "caption": "",
+   "hl": [],
+   "anchor": 0.2,
+   "speed": 1.6
+  },
+  {
+   "text": "I'll take the retake. Not his blame.",
+   "caption": "\"I'LL TAKE THE RETAKE. NOT HIS BLAME.\"",
+   "hl": [
+    "RETAKE.",
+    "BLAME.\""
+   ],
+   "anchor": 1.6,
+   "speed": 1.5,
+   "voice": "af_nova",
+   "fill": "#9ff0e6"
+  },
+  {
+   "text": "Then Jules is expelled. Today.",
+   "caption": "\"THEN JULES IS EXPELLED. TODAY.\"",
+   "hl": [
+    "EXPELLED.",
+    "TODAY.\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.45,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Zara, please. My dad will cut me off.",
+   "caption": "\"ZARA, PLEASE. MY DAD WILL CUT ME OFF.\"",
+   "hl": [
+    "PLEASE.",
+    "OFF.\""
+   ],
+   "anchor": 4.9,
+   "speed": 1.5,
+   "voice": "am_adam",
+   "fill": "#c8f0a0"
+  },
+  {
+   "text": "You'd have let me take the fall.",
+   "caption": "\"YOU'D HAVE LET ME TAKE THE FALL.\"",
+   "hl": [
+    "FALL.\""
+   ],
+   "anchor": 6.48,
+   "speed": 1.45,
+   "voice": "af_nova",
+   "fill": "#9ff0e6"
+  },
+  {
+   "text": "Then we're done. Enjoy it.",
+   "caption": "\"THEN WE'RE DONE. ENJOY IT.\"",
+   "hl": [
+    "DONE.",
+    "IT.\""
+   ],
+   "anchor": 8.0,
+   "speed": 1.4,
+   "voice": "am_adam",
+   "fill": "#c8f0a0"
+  },
+  {
+   "text": "Forty-one. You passed. Scholarship kept.",
+   "caption": "\"41. YOU PASSED. SCHOLARSHIP KEPT.\"",
+   "hl": [
+    "PASSED.",
+    "KEPT.\""
+   ],
+   "anchor": 9.5,
+   "speed": 1.45,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Not perfect. But this time, it's hers.",
+   "caption": "NOT PERFECT. BUT THIS TIME, IT'S HERS.",
+   "hl": [
+    "HERS."
+   ],
+   "anchor": 11.6,
+   "speed": 1.4
+  },
+  {
+   "text": "Would you have saved yourself?",
+   "caption": "WOULD YOU HAVE SAVED YOURSELF?",
+   "hl": [
+    "SAVED",
+    "YOURSELF?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment yes or no. Follow for the next story.",
+   "caption": "COMMENT YES OR NO. FOLLOW FOR THE NEXT STORY.",
+   "hl": [
+    "YES",
+    "NO.",
+    "FOLLOW"
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read what he wrote.",
+   "caption": "REWATCH. READ WHAT HE WROTE.",
+   "hl": [
+    "WROTE."
+   ],
+   "anchor": 18.45,
+   "speed": 1.4
+  }
+ ],
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.14
+   ],
+   [
+    3.2,
+    0.2
+   ],
+   [
+    4.8,
+    0.16
+   ],
+   [
+    6.4,
+    0.2
+   ],
+   [
+    7.9,
+    0.24
+   ],
+   [
+    9.4,
+    0.08
+   ],
+   [
+    11.45,
+    0.04
+   ],
+   [
+    11.5,
+    0.22
+   ],
+   [
+    13.6,
+    0.14
+   ],
+   [
+    18.4,
+    0.1
+   ],
+   [
+    20,
+    0.08
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    3.2,
+    49.0
+   ],
+   [
+    6.4,
+    49.0
+   ],
+   [
+    7.9,
+    44.0
+   ],
+   [
+    9.4,
+    55.0
+   ],
+   [
+    11.5,
+    65.4
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 1.75,
+    "gain": 0.35,
+    "dur": 0.2,
+    "f": 110
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.3,
+    "gain": 0.45,
+    "dur": 0.3,
+    "lo": 800,
+    "hi": 5000
+   },
+   {
+    "type": "hit",
+    "t": 3.55,
+    "gain": 0.6,
+    "dur": 1.0,
+    "f": 62,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 8.05,
+    "gain": 0.75,
+    "dur": 1.2,
+    "f": 55,
+    "click": 0.5
+   },
+   {
+    "type": "footsteps",
+    "t": 8.95,
+    "n": 2,
+    "step": 0.3,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.3,
+    "dur": 0.35,
+    "lo": 300,
+    "hi": 3000
+   },
+   {
+    "type": "piano",
+    "t": 9.5,
+    "until": 13.6,
+    "per": 1.4,
+    "gain": 0.22,
+    "chords": [
+     [
+      60,
+      64,
+      67,
+      72
+     ],
+     [
+      57,
+      60,
+      64,
+      69
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ]
+    ]
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 0.7,
+    "dur": 1.6,
+    "f": 55,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Chose Herself Over Her Best Friend | Answer Key Ending",
+  "description": "Jules cheated, used Zara to take the fall, and begged her to take his blame. She took the retake instead. Prof. Marsh expelled him, and Jules walked out on her: \"Then we're done.\" Then she sat the retake alone, next to his empty seat, and passed on her own: 41 out of 50, scholarship kept. Not perfect. But this time, it's hers.\nAnswer Key, Episode 5: the ending. A new story starts soon.\nFictional story. Animated, original characters.\n\nWould you have saved yourself? Comment YES or NO 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "answer key",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "exam",
+   "best friend",
+   "ending"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Her best friend cheated and tried to make her take the fall. Zara chose herself: Jules was expelled, and she passed the retake on her own.",
+  "question": "Would you have saved yourself? Comment YES or NO",
+  "cover_offset_ms": 12500,
+  "caption_first_line": "She chose herself. 👀 Read what Marsh wrote on her retake at 0:18.",
+  "pinned_comment": "Pause at 0:18 and read what Marsh wrote on her retake 👀 Would you have saved yourself? Comment YES or NO. Follow for the next story."
+ },
+ "ending": true
+}

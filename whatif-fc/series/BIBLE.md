@@ -76,7 +76,7 @@ the waist, keep the foreground clear; the across-the-table shot at 30 mm with th
   the fall.' Jules, cold: 'Then we're done. Enjoy it.' and walks out. Lecture Hall 2, the retake, the seat beside her empty (RETAKE · JULES
   card): Marsh hands her the marked paper: 'Forty-one. You passed. Scholarship kept.' Zara smiles into the lens holding it up ('Not perfect.
   But this time, it's hers.'). **Clue:** the retake on her table: 41/50 PASS, 'EARNED. - E.M.' in Marsh's hand. End card WOULD YOU HAVE
-  SAVED YOURSELF? YES / NO. **Answer Key ends here; the next run starts a new story (Ep 1).**
+  SAVED YOURSELF? YES / NO. Posted 2026-12-24 (Instagram https://www.instagram.com/reel/DhWFl2rpC7q/). **Answer Key ends here; the next run starts a new story (Ep 1).**
 
 ---
 ## ARCHIVE (2026-12-14 .. 2026-12-19): "Finders Keepers" — 3D (Blender) animated drama, viewers vote

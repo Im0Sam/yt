@@ -35,7 +35,8 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
 - **gp01 (NEW STORY, Ep 1):** hook 'HE BUILT IT. / KYLE TOOK IT.' Dev walks up the aisle with the board; 'Best project gets the internship.
   I built it.'; Kyle takes the board ('Relax. I'm the leader. I'll present it.'); at the easel with his cue card ('I designed every part.
   Myself.'); Marsh shakes his hand ('Brilliant, Kyle. Internship's yours.'); front row, Kyle leans in ('Say one word, I'll say you did
-  nothing.'); Marsh: 'Anyone else from Group 4?'; Dev into the lens. Vote A EXPOSE HIM / B LET IT GO.
+  nothing.'); Marsh: 'Anyone else from Group 4?'; Dev into the lens. Vote A EXPOSE HIM / B LET IT GO. Posted 2026-12-25 (Instagram
+  media 17869706385693955; YouTube PENDING, TikTok MANUAL).
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

@@ -1,6 +1,44 @@
 # Series bible
 
-## CURRENT SERIES (from 2026-12-20): "Answer Key" — 3D (Blender) animated drama, viewers vote
+## CURRENT SERIES (from 2026-12-25): "Group Project" — 3D (Blender) animated drama, viewers vote
+Same channel, look, pipeline, format and guardrails as Answer Key / Finders Keepers / Last $100 below. Slugs `gp01-...`, `gp02-a-...`. Arc id
+`s4-group-project` in log.json. Same Answer Key rules: standalone "What would YOU do?" dilemma (A/B), stake spoken by the hero by ~3 s,
+a big readable prop in the hero's hands in frame 1 (daylight, hero alone walking at the lens), a spoken line in every shot, no relief
+beat before 8 s, a rewatch clue on screen early and named in the pinned comment, Instagram caption opens on the mystery + clue. Wrap up
+within ~5 episodes (finale vote, then the ending).
+**Premise:** Dev, a first-year at the fictional Halden College, built Group 4's SOLAR WATER FILTER project alone; on final-project day in
+Lecture Hall 2 the best project wins the summer internship. His team leader Kyle takes the board out of his hands, tells Prof. Marsh he
+designed every part himself, and gets the internship; then threatens Dev ('Say one word, I'll say you did nothing.'). Marsh: 'Anyone else
+from Group 4?' **Clue:** Kyle's cue card on his table, in his own handwriting: 'HOW DOES IT WORK??' / '-> ASK DEV' (Kyle can't explain it).
+Vote A EXPOSE HIM / B LET IT GO (tie-break A).
+**Story plan (votes bend it):** expose him -> Dev speaks up, Kyle calls him a liar, Marsh tests them both with one question about the
+filter (the card pays off), but the rest of Group 4 backs Kyle / let it go -> Kyle starts his internship, then the filter breaks at the
+demo and Kyle blames Dev in front of everyone. Consequences stack: the internship, the grade for the whole group, why Kyle needs it so
+badly (a sympathetic secret for the 'bad' side), and whether Dev turns into Kyle. Stealing credit never pays off without consequences;
+staying quiet is never boring.
+**Cast (original characters):**
+- **Dev** (19, engineering first-year): brown skin, short black hair, round black glasses, bright orange hoodie, dark-blue jeans, white
+  sneakers. Quiet, proud of his work. Voice `am_echo` (caption fill `#ffcf9e`).
+  `Char('dev', skin=(0.42, 0.25, 0.15), hair='short', hair_col=(0.02, 0.015, 0.012), top=(0.9, 0.28, 0.02), top_kind='hoodie', pants=(0.1, 0.14, 0.26), shoes=(0.93, 0.93, 0.9), height=0.98, width=0.93, seed=71)` + glasses (gp01 scene3d.py; hair sheen 0.08).
+- **Kyle** (Group 4's team leader): light skin, brown combed-up hair, royal-blue jacket over a white shirt, black trousers, white sneakers,
+  confident smirk. Voice `am_fenrir` (caption fill `#a9c8ff`). `Char('kyle', skin='light', hair='short', hair_col=(0.28, 0.17, 0.08), top=(0.08, 0.17, 0.55), top_kind='jacket', pants=(0.05, 0.05, 0.06), shoes=(0.93, 0.93, 0.9), height=1.05, width=1.02, seed=72)` + quiff + shirt.
+- **Prof. Marsh** returns (Answer Key's professor; here he runs Engineering 101 final projects). Look/voice as below (ak02 code, copied into gp01).
+- Narrator `am_michael`, third person, short lines.
+**Places/props (gp01 scene3d.py/textures.py):** Lecture Hall 2 (x = 460) with the screen FINAL PROJECTS · BEST PROJECT WINS THE SUMMER
+INTERNSHIP · ENGINEERING 101 · PROF. MARSH, an easel at the front (E = RX+1.2, 3.55), six student extras in the rows; Dev's foam project
+board (SOLAR WATER FILTER, filter drawing, GROUP 4 tag, 0.6 x 0.45 m); Kyle's cue card (clue). Dev sits front row by the aisle (RX-1.0),
+Kyle beside him (RX-1.72). **Staging that works:** the board held at the waist (`arm` -0.45, elbow -0.7, board 4 cm below the hands'
+midpoint) keeps the face clear in the hook; a handshake between two people facing ±X uses the hands on the camera side (Kyle `l`, Marsh
+`r`, arm -0.6, elbow -0.3, 0.83 m apart) shot from the audience side at 24 mm from ~1.9 m; Kyle's beige jacket read as skin, so royal blue.
+- **Data 2026-12-25 (ak05 ending, ~24 h):** no numbers: Windsor.ai paused every read (Free plan includes 1 account; 3 are connected:
+  instagram, tiktok_organic, youtube). Buffer still blocks YouTube/TikTok uploads (18th day). gp01 keeps the Answer Key rules above.
+- **gp01 (NEW STORY, Ep 1):** hook 'HE BUILT IT. / KYLE TOOK IT.' Dev walks up the aisle with the board; 'Best project gets the internship.
+  I built it.'; Kyle takes the board ('Relax. I'm the leader. I'll present it.'); at the easel with his cue card ('I designed every part.
+  Myself.'); Marsh shakes his hand ('Brilliant, Kyle. Internship's yours.'); front row, Kyle leans in ('Say one word, I'll say you did
+  nothing.'); Marsh: 'Anyone else from Group 4?'; Dev into the lens. Vote A EXPOSE HIM / B LET IT GO.
+
+---
+## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote
 Same channel, look, pipeline, format and guardrails as Last $100 / Finders Keepers below. Slugs `ak01-...`, `ak02-a-...`. Arc id
 `s3-answer-key` in log.json. Each episode is a standalone **"What would YOU do?"** dilemma with two options (A/B), the stake spoken by
 the hero by ~3 s, a big readable prop in the hero's hand in frame 1 (daylight, hero alone walking at the lens), a spoken line in every

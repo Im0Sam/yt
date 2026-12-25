@@ -1,0 +1,519 @@
+{
+ "id": "gp01",
+ "slug": "gp01-he-built-it",
+ "arc": "s4-group-project",
+ "title_internal": "Group Project, Ep 1 - He Built It (new story)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 1001,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "NEW STORY · EP 1",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HE BUILT IT.",
+  "line2": "KYLE TOOK IT.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "He built it. Kyle took it.",
+   "caption": "HE BUILT IT. KYLE TOOK IT.",
+   "hl": [
+    "BUILT",
+    "TOOK"
+   ],
+   "anchor": 0.25,
+   "speed": 1.4
+  },
+  {
+   "text": "Best project gets the internship. I built it.",
+   "caption": "\"BEST PROJECT GETS THE INTERNSHIP. I BUILT IT.\"",
+   "hl": [
+    "INTERNSHIP.",
+    "BUILT"
+   ],
+   "anchor": 1.6,
+   "speed": 1.7,
+   "voice": "am_echo",
+   "fill": "#ffcf9e"
+  },
+  {
+   "text": "Relax. I'm the leader. I'll present it.",
+   "caption": "\"RELAX. I'M THE LEADER. I'LL PRESENT IT.\"",
+   "hl": [
+    "LEADER.",
+    "PRESENT"
+   ],
+   "anchor": 3.3,
+   "speed": 1.55,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "I designed every part. Myself.",
+   "caption": "\"I DESIGNED EVERY PART. MYSELF.\"",
+   "hl": [
+    "EVERY",
+    "MYSELF.\""
+   ],
+   "anchor": 4.9,
+   "speed": 1.35,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "Brilliant, Kyle. Internship's yours.",
+   "caption": "\"BRILLIANT, KYLE. THE INTERNSHIP'S YOURS.\"",
+   "hl": [
+    "INTERNSHIP'S",
+    "YOURS.\""
+   ],
+   "anchor": 6.5,
+   "speed": 1.45,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Say one word, I'll say you did nothing.",
+   "caption": "\"SAY ONE WORD, I'LL SAY YOU DID NOTHING.\"",
+   "hl": [
+    "ONE",
+    "NOTHING.\""
+   ],
+   "anchor": 8.0,
+   "speed": 1.55,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "Anyone else from Group 4?",
+   "caption": "\"ANYONE ELSE FROM GROUP 4?\"",
+   "hl": [
+    "GROUP",
+    "4?\""
+   ],
+   "anchor": 9.5,
+   "speed": 1.3,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Expose him, or let it go?",
+   "caption": "EXPOSE HIM, OR LET IT GO?",
+   "hl": [
+    "EXPOSE",
+    "GO?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode two.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 2.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read Kyle's card.",
+   "caption": "REWATCH. READ KYLE'S CARD.",
+   "hl": [
+    "CARD."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "He stole your work. What would you do?",
+  "A": "EXPOSE HIM",
+  "B": "LET IT GO",
+  "keywords": {
+   "A": [
+    "EXPOSE HIM",
+    "EXPOSE KYLE",
+    "EXPOSE",
+    "SPEAK UP",
+    "SPEAK",
+    "TELL MARSH",
+    "TELL THE PROFESSOR",
+    "TELL HIM",
+    "TELL THE TRUTH",
+    "TRUTH",
+    "SAY SOMETHING",
+    "STAND UP",
+    "CALL HIM OUT",
+    "ASK HIM HOW IT WORKS",
+    "ASK HIM",
+    "PROVE IT",
+    "HE BUILT IT",
+    "IT'S HIS",
+    "SNITCH"
+   ],
+   "B": [
+    "LET IT GO",
+    "LET GO",
+    "STAY QUIET",
+    "KEEP QUIET",
+    "QUIET",
+    "SAY NOTHING",
+    "IGNORE IT",
+    "IGNORE",
+    "WALK AWAY",
+    "NOT WORTH IT",
+    "MOVE ON",
+    "DROP IT",
+    "KARMA",
+    "KEEP THE GRADE",
+    "LET HIM HAVE IT"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.06
+   ],
+   [
+    13.6,
+    0.06
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.14
+   ],
+   [
+    3.2,
+    0.16
+   ],
+   [
+    4.8,
+    0.14
+   ],
+   [
+    6.4,
+    0.18
+   ],
+   [
+    7.9,
+    0.22
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    4.8,
+    49.0
+   ],
+   [
+    7.9,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.5,
+    "gain": 0.45,
+    "dur": 0.3,
+    "lo": 800,
+    "hi": 5000
+   },
+   {
+    "type": "thump",
+    "t": 3.8,
+    "gain": 0.4,
+    "dur": 0.2,
+    "f": 110
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 5.0,
+    "until": 6.4,
+    "period": 0.55,
+    "gain": 0.28
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 7.3,
+    "gain": 0.7,
+    "dur": 1.2,
+    "f": 55,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 8.1,
+    "gain": 0.6,
+    "dur": 1.0,
+    "f": 50,
+    "click": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.9,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Built the Whole Project. His Team Leader Took the Credit | Group Project Ep 1",
+  "description": "Dev built the whole project alone, and the best project wins the summer internship. Then his team leader Kyle took the board out of his hands and told the professor he designed every part himself.\nGroup Project, Episode 1. A new story. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (expose him) or B (let it go). Most votes decides Episode 2 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "group project",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "stolen credit",
+   "internship"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Dev built the whole project alone. Best project wins the internship. Then his team leader presented it as his own.",
+  "caption_opener": "Kyle can't explain his own project. Read the card on his desk at 0:18.",
+  "question": "He stole your work. What would YOU do?",
+  "options": {
+   "A": "EXPOSE HIM",
+   "B": "LET IT GO"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Rewatch at 0:08 and read the card on Kyle's desk 👀 A = EXPOSE HIM, B = LET IT GO. Most votes decides Episode 2. Follow so you see it."
+ }
+}

@@ -48,6 +48,7 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   nothing.'; Marsh: 'Three against one. Drop it, or you fail too.' **Clue:** Kyle's yellow sticky note on Maya's red book: 'BACK ME OR WE ALL
   FAIL. - K' (why the group lies). Vote A FIGHT ON / B BACK DOWN (tie-break A). Staging: a two-shot of row 2 standing from between the rows
   (camera y ~0.4, z 1.38, 20 mm) fits both and shows their table; stepping 0.14 m forward out of the chair as `sit` goes to 0 avoids the seat.
+  Posted 2026-12-26 (Instagram media 18140020852664274; YouTube PENDING, TikTok MANUAL).
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

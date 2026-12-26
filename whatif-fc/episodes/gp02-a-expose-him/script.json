@@ -1,0 +1,544 @@
+{
+ "id": "gp02",
+ "slug": "gp02-a-expose-him",
+ "arc": "s4-group-project",
+ "title_internal": "Group Project, Ep 2 - A: Expose Him",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 1002,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 2 · OPTION A: EXPOSE HIM",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "HE SPOKE UP.",
+  "line2": "HIS GROUP LIED.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "He spoke up. His group lied.",
+   "caption": "HE SPOKE UP. HIS GROUP LIED.",
+   "hl": [
+    "SPOKE",
+    "LIED."
+   ],
+   "anchor": 0.25,
+   "speed": 1.45
+  },
+  {
+   "text": "Kyle didn't build it. I did. All of it.",
+   "caption": "\"KYLE DIDN'T BUILD IT. I DID. ALL OF IT.\"",
+   "hl": [
+    "DIDN'T",
+    "I"
+   ],
+   "anchor": 1.6,
+   "speed": 1.6,
+   "voice": "am_echo",
+   "fill": "#ffcf9e"
+  },
+  {
+   "text": "He's lying. He never even showed up.",
+   "caption": "\"HE'S LYING. HE NEVER EVEN SHOWED UP.\"",
+   "hl": [
+    "LYING.",
+    "NEVER"
+   ],
+   "anchor": 3.3,
+   "speed": 1.55,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "Then tell me, Kyle. How does it work?",
+   "caption": "\"THEN TELL ME, KYLE. HOW DOES IT WORK?\"",
+   "hl": [
+    "HOW",
+    "WORK?\""
+   ],
+   "anchor": 4.9,
+   "speed": 1.5,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Ask my group. They watched me build it.",
+   "caption": "\"ASK MY GROUP. THEY WATCHED ME BUILD IT.\"",
+   "hl": [
+    "GROUP.",
+    "WATCHED"
+   ],
+   "anchor": 6.5,
+   "speed": 1.55,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "Kyle built it. Dev did nothing.",
+   "caption": "\"KYLE BUILT IT. DEV DID NOTHING.\"",
+   "hl": [
+    "KYLE",
+    "NOTHING.\""
+   ],
+   "anchor": 8.05,
+   "speed": 1.35,
+   "voice": "af_sky",
+   "fill": "#b6f0b0"
+  },
+  {
+   "text": "Three against one. Drop it, or you fail too.",
+   "caption": "\"THREE AGAINST ONE. DROP IT, OR YOU FAIL TOO.\"",
+   "hl": [
+    "THREE",
+    "FAIL"
+   ],
+   "anchor": 9.5,
+   "speed": 1.5,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Fight on, or back down?",
+   "caption": "FIGHT ON, OR BACK DOWN?",
+   "hl": [
+    "FIGHT",
+    "DOWN?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode three.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 3.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read Maya's note.",
+   "caption": "REWATCH. READ MAYA'S NOTE.",
+   "hl": [
+    "NOTE."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "Three against one. What would you do?",
+  "A": "FIGHT ON",
+  "B": "BACK DOWN",
+  "keywords": {
+   "A": [
+    "FIGHT ON",
+    "FIGHT",
+    "KEEP FIGHTING",
+    "FIGHT IT",
+    "DONT DROP IT",
+    "DON'T DROP IT",
+    "NEVER DROP IT",
+    "PROVE IT",
+    "PROVE HIM WRONG",
+    "EXPOSE HIM",
+    "EXPOSE KYLE",
+    "SHOW THE NOTE",
+    "SHOW MARSH",
+    "TELL MARSH",
+    "ASK HIM HOW IT WORKS",
+    "STAND UP",
+    "DONT BACK DOWN",
+    "DON'T BACK DOWN",
+    "NEVER BACK DOWN",
+    "KEEP GOING",
+    "TRUTH"
+   ],
+   "B": [
+    "BACK DOWN",
+    "DROP IT",
+    "LET IT GO",
+    "LET GO",
+    "GIVE UP",
+    "WALK AWAY",
+    "STAY QUIET",
+    "KEEP QUIET",
+    "SAY NOTHING",
+    "NOT WORTH IT",
+    "MOVE ON",
+    "SAVE YOURSELF",
+    "DONT FAIL",
+    "DON'T FAIL",
+    "PROTECT THE GRADE",
+    "KEEP THE GRADE"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.06
+   ],
+   [
+    13.6,
+    0.06
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.14
+   ],
+   [
+    3.2,
+    0.16
+   ],
+   [
+    4.8,
+    0.14
+   ],
+   [
+    6.4,
+    0.18
+   ],
+   [
+    7.9,
+    0.22
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    4.8,
+    49.0
+   ],
+   [
+    7.9,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.45,
+    "gain": 0.45,
+    "dur": 0.3,
+    "lo": 800,
+    "hi": 5000
+   },
+   {
+    "type": "thump",
+    "t": 3.55,
+    "gain": 0.4,
+    "dur": 0.2,
+    "f": 110
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 5.0,
+    "until": 6.4,
+    "period": 0.55,
+    "gain": 0.28
+   },
+   {
+    "type": "hit",
+    "t": 6.2,
+    "gain": 0.55,
+    "dur": 1.2,
+    "f": 55,
+    "click": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 7.85,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 7.98,
+    "gain": 0.35,
+    "dur": 0.2,
+    "f": 90
+   },
+   {
+    "type": "hit",
+    "t": 8.1,
+    "gain": 0.6,
+    "dur": 1.0,
+    "f": 50,
+    "click": 0.3
+   },
+   {
+    "type": "thump",
+    "t": 8.1,
+    "gain": 0.3,
+    "dur": 0.2,
+    "f": 80
+   },
+   {
+    "type": "whoosh",
+    "t": 9.35,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 9.9,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 10.45,
+    "gain": 0.55,
+    "dur": 1.0,
+    "f": 52,
+    "click": 0.3
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Exposed the Leader Who Stole His Project. Then His Group Lied | Group Project Ep 2",
+  "description": "Viewers voted A, so Dev exposed Kyle in front of Prof. Marsh: \"Kyle didn't build it. I did.\" Kyle called him a liar. Marsh asked Kyle how the filter works, and Kyle said: ask my group. Then Maya and Ben stood up for Kyle.\nGroup Project, Episode 2. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (fight on) or B (back down). Most votes decides Episode 3 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "group project",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "stolen credit",
+   "group project betrayal"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Dev called out the team leader who stole his project. Then his own group stood up and lied for Kyle.",
+  "caption_opener": "Why would his own group lie for Kyle? Read the yellow note on Maya's desk at 0:18.",
+  "question": "Three against one. What would YOU do?",
+  "options": {
+   "A": "FIGHT ON",
+   "B": "BACK DOWN"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Rewatch at 0:08 and spot the yellow note on Maya's desk 👀 A = FIGHT ON, B = BACK DOWN. Most votes decides Episode 3. Follow so you see it."
+ }
+}

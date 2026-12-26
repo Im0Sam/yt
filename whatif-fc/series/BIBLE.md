@@ -37,6 +37,17 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   Myself.'); Marsh shakes his hand ('Brilliant, Kyle. Internship's yours.'); front row, Kyle leans in ('Say one word, I'll say you did
   nothing.'); Marsh: 'Anyone else from Group 4?'; Dev into the lens. Vote A EXPOSE HIM / B LET IT GO. Posted 2026-12-25 (Instagram
   media 17869706385693955; YouTube PENDING, TikTok MANUAL).
+- **Data 2026-12-26 (gp01, ~23.5 h):** no numbers again: Windsor.ai still pauses every read (Free plan, 3 accounts connected), so no
+  comments either and gp01's vote went to the tie-break (A). Buffer still blocks YouTube/TikTok uploads (19th day).
+- **gp02 (A: EXPOSE HIM, gp01 tied 0-0, tie-break A):** NEW cast: **Maya** (Group 4): pale skin, curly auburn hair, green eyes, blue
+  sweater, navy trousers, white sneakers; nervous, guilty. Voice `af_sky` (caption fill `#b6f0b0`). `Char('maya', skin='pale', hair='curly', hair_col=(0.42, 0.13, 0.05), top=(0.2, 0.3, 0.55), top_kind='sweater', pants=(0.12, 0.14, 0.2), shoes=(0.92, 0.92, 0.9), height=0.95, width=0.9, seed=73)`.
+  **Ben** (Group 4): light skin, short brown hair, maroon hoodie, navy trousers; follows Kyle, silent so far. `Char('ben', skin='light', hair='short', hair_col=(0.12, 0.07, 0.04), top=(0.55, 0.2, 0.3), top_kind='hoodie', pants=(0.12, 0.14, 0.2), shoes=(0.92, 0.92, 0.9), height=1.0, width=0.98, seed=74)`.
+  They sit in row 2 right behind Dev and Kyle (Maya RX-1.0, Ben RX-1.72). Hook 'HE SPOKE UP. / NOBODY BACKED HIM.' Dev, holding his board at the
+  front: 'Kyle didn't build it. I did. All of it.'; Kyle stands and points: 'He's lying. He never even showed up.'; Marsh: 'Then tell me, Kyle.
+  How does it work?' (the cue card pays off); Kyle: 'Ask my group. They watched me build it.'; Maya and Ben stand: 'Kyle built it. Dev did
+  nothing.'; Marsh: 'Three against one. Drop it, or you fail too.' **Clue:** Kyle's yellow sticky note on Maya's red book: 'BACK ME OR WE ALL
+  FAIL. - K' (why the group lies). Vote A FIGHT ON / B BACK DOWN (tie-break A). Staging: a two-shot of row 2 standing from between the rows
+  (camera y ~0.4, z 1.38, 20 mm) fits both and shows their table; stepping 0.14 m forward out of the chair as `sit` goes to 0 avoids the seat.
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

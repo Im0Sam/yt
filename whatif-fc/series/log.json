@@ -350,6 +350,11 @@
      "ep": "gp01",
      "slug": "gp01-he-built-it",
      "beat": "Lecture Hall 2, final-project day. Hook: Dev walks up the aisle with the SOLAR WATER FILTER board ('HE BUILT IT. / KYLE TOOK IT.'). 'Best project gets the internship. I built it.' Kyle takes the board ('Relax. I'm the leader. I'll present it.'), presents it with a cue card ('I designed every part. Myself.'), Marsh shakes his hand ('Brilliant, Kyle. Internship's yours.'), Kyle to Dev: 'Say one word, I'll say you did nothing.' Marsh: 'Anyone else from Group 4?' Clue: Kyle's cue card. Vote A expose him / B let it go."
+    },
+    {
+     "ep": "gp02",
+     "slug": "gp02-a-expose-him",
+     "beat": "A: EXPOSE HIM (gp01 tied 0-0, tie-break A). Lecture Hall 2. Hook: Dev walks at the lens with his board ('HE SPOKE UP. / NOBODY BACKED HIM.'). Dev to Marsh: 'Kyle didn't build it. I did. All of it.' Kyle stands and points: 'He's lying. He never even showed up.' Marsh: 'Then tell me, Kyle. How does it work?' Kyle: 'Ask my group. They watched me build it.' Maya and Ben (Group 4) stand: 'Kyle built it. Dev did nothing.' Marsh: 'Three against one. Drop it, or you fail too.' Clue: Kyle's sticky note on Maya's book 'BACK ME OR WE ALL FAIL. - K'. Vote A FIGHT ON / B BACK DOWN."
     }
    ],
    "canon": [
@@ -3166,7 +3171,7 @@
    "note": "ak04's finale vote tied 0-0 (Instagram only; YouTube/TikTok not posted), so the tie-break picked A (SAVE YOURSELF). THE ENDING, no vote. Blender, 222 rendered frames (10 samples, ~2 h 35 min; f_0282 and f_0408 re-rendered as stills because the cut teleports smeared them). Sets: Lecture Hall 2 (ak02, screen now BIO 101 RETAKE / EYES ON YOUR OWN PAPER) and Marsh's office (ak03/ak04). Frame 1: Zara ALONE walks up the lecture-hall aisle at the camera holding her marked RETAKE (41/50 PASS), looks into the lens at 0.25 s; hook 'HE USED HER. / NOW HE'S OUT.', badge 'EP 5 · THE ENDING · OPTION A: SAVE YOURSELF'. 1.5 s office, over Marsh's shoulder: 'I'll take the retake. Not his blame.' 3.2 s low desk angle, Marsh holds up Jules's folder: 'Then Jules is expelled. Today.' 4.8 s Jules in the doorway, hands together: 'Zara, please. My dad will cut me off.' 6.4 s Zara: 'You'd have let me take the fall.' 7.9 s NEW fixed doorway frame: Jules, cold: 'Then we're done. Enjoy it.', turns his back and walks out (9.0 s). 9.4 s NEW lecture hall retake: Marsh hands her the paper: 'Forty-one. You passed. Scholarship kept.' 11.4 s NEW Zara holds the retake up and smiles into the lens, the empty seat beside her ('YES OR NO? COMMENT NOW', 'Not perfect. But this time, it's hers.'). 13.6 s end card ANSWER KEY · THE ENDING, THE END, WOULD YOU HAVE SAVED YOURSELF? YES / NO, FOLLOW FOR THE NEXT STORY. 18.4 s clue: the retake on her table, 41/50 PASS, EARNED. - E.M. Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-24: Buffer upload_asset (url and file) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting. 2026-12-25: upload_asset (url and file) still returns the same permission error; still PENDING. YouTube could not be checked (Windsor reads paused).",
+    "youtube_note": "2026-12-24: Buffer upload_asset (url and file) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting. 2026-12-25: upload_asset (url and file) still returns the same permission error; still PENDING. YouTube could not be checked (Windsor reads paused). 2026-12-26: still the same Buffer permission error; still PENDING.",
     "tiktok": "MANUAL",
     "tiktok_note": "2026-12-24: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first. 2026-12-25: Windsor reads paused (Free plan), so a manual TikTok post could not be checked.",
     "instagram": {
@@ -3241,9 +3246,9 @@
    "note": "NEW STORY, Ep 1 (Answer Key ended with ak05). Blender, 234 rendered frames (10 samples, ~65 min; the grab frames 3.85-4.8 s and the clue re-rendered after the check). Set: Lecture Hall 2 (ak02/ak05) on final-project day: screen FINAL PROJECTS / BEST PROJECT WINS THE SUMMER INTERNSHIP, NEW easel, six student extras. Frame 1: Dev ALONE walks up the aisle at the camera holding his SOLAR WATER FILTER board, looks into the lens at 0.25 s; hook 'HE BUILT IT. / KYLE TOOK IT.', badge 'NEW STORY · EP 1'. 1.5 s over Kyle's shoulder: 'Best project gets the internship. I built it.' 3.2 s NEW low two-shot: Kyle takes the board ('Relax. I'm the leader. I'll present it.'). 4.8 s NEW over Dev's shoulder from his seat: Kyle at the easel with his cue card ('I designed every part. Myself.'). 6.4 s NEW handshake: Marsh: 'Brilliant, Kyle. Internship's yours.' 7.9 s NEW front-row two-shot: Kyle leans in: 'Say one word, I'll say you did nothing.' 9.4 s close on Dev, Marsh: 'Anyone else from Group 4?' 11.4 s Dev into the lens (A OR B? COMMENT NOW). 13.6 s vote card HE STOLE YOUR WORK. WHAT WOULD YOU DO? A EXPOSE HIM / B LET IT GO. 18.4 s clue: Kyle's cue card HOW DOES IT WORK?? -> ASK DEV. Loop. Cover 12.5 s.",
    "posts": {
     "youtube": "PENDING",
-    "youtube_note": "2026-12-25: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting.",
+    "youtube_note": "2026-12-25: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting. 2026-12-26: upload_asset (url and file) still returns the same permission error; still PENDING. Buffer list_posts shows no manual upload.",
     "tiktok": "MANUAL",
-    "tiktok_note": "2026-12-25: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first (reads were paused today).",
+    "tiktok_note": "2026-12-25: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic for it first (reads were paused today). 2026-12-26: Buffer still blocked; Windsor tiktok_organic unreadable (reads paused); Buffer shows no TikTok post since 2026-12-08.",
     "instagram": {
      "media_id": "17869706385693955",
      "posted": "2026-12-25",
@@ -3255,7 +3260,104 @@
      "permalink": "unknown (Windsor reads paused; read it next run)",
      "caption_test": "first line = mystery + clue ('Kyle can't explain his own project. Read the card on his desk at 0:18.'), vote line second"
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": true
+     }
+    },
+    "counted": "2026-12-26 17:36 UTC",
+    "options": {
+     "A": "EXPOSE HIM",
+     "B": "LET IT GO"
+    },
+    "note": "2026-12-26: no comments readable on any platform (Windsor reads paused; YouTube/TikTok not posted), so the tie-break picked A (EXPOSE HIM)."
    }
+  },
+  {
+   "ep": "gp02",
+   "slug": "gp02-a-expose-him",
+   "arc": "s4-group-project",
+   "status": "ready",
+   "built": "2026-12-26",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "gp01-he-built-it",
+   "branch": "A",
+   "video": "whatif-fc/videos/gp02-a-expose-him.mp4",
+   "choice": {
+    "question": "Three against one. What would you do?",
+    "A": "FIGHT ON",
+    "B": "BACK DOWN",
+    "keywords": {
+     "A": [
+      "FIGHT ON",
+      "FIGHT",
+      "KEEP FIGHTING",
+      "FIGHT IT",
+      "DONT DROP IT",
+      "DON'T DROP IT",
+      "NEVER DROP IT",
+      "PROVE IT",
+      "PROVE HIM WRONG",
+      "EXPOSE HIM",
+      "EXPOSE KYLE",
+      "SHOW THE NOTE",
+      "SHOW MARSH",
+      "TELL MARSH",
+      "ASK HIM HOW IT WORKS",
+      "STAND UP",
+      "DONT BACK DOWN",
+      "DON'T BACK DOWN",
+      "NEVER BACK DOWN",
+      "KEEP GOING",
+      "TRUTH"
+     ],
+     "B": [
+      "BACK DOWN",
+      "DROP IT",
+      "LET IT GO",
+      "LET GO",
+      "GIVE UP",
+      "WALK AWAY",
+      "STAY QUIET",
+      "KEEP QUIET",
+      "SAY NOTHING",
+      "NOT WORTH IT",
+      "MOVE ON",
+      "SAVE YOURSELF",
+      "DONT FAIL",
+      "DON'T FAIL",
+      "PROTECT THE GRADE",
+      "KEEP THE GRADE"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-26",
+   "vote_count_on_or_after": "2026-12-27",
+   "note": "gp01 tied 0-0 (no comments readable: Windsor reads paused; YouTube/TikTok not posted), tie-break A (EXPOSE HIM). Blender, 240 rendered frames (10 samples, ~70 min). Lecture Hall 2 (gp01). NEW cast: Maya and Ben (Group 4, row 2 behind Dev/Kyle). Frame 1: Dev ALONE walks at the camera holding his SOLAR WATER FILTER board, looks into the lens at 0.25 s; hook 'HE SPOKE UP. / HIS GROUP LIED.', badge 'EP 2 · OPTION A: EXPOSE HIM'. 1.5 s over Marsh's shoulder on Dev at the front: 'Kyle didn't build it. I did. All of it.' 3.2 s NEW front single: Kyle stands up and points: 'He's lying. He never even showed up.' 4.8 s NEW low angle on Marsh turned to Kyle: 'Then tell me, Kyle. How does it work?' 6.4 s NEW Kyle, smirking, a hand back to row 2: 'Ask my group. They watched me build it.' 7.9 s NEW between the rows: Maya and Ben stand up, Maya: 'Kyle built it. Dev did nothing.' (the yellow sticky note on her red book in frame). 9.4 s close on Dev turned to the room, Marsh behind: 'Three against one. Drop it, or you fail too.' 11.4 s Dev into the lens (A OR B? COMMENT NOW). 13.6 s vote card THREE AGAINST ONE. WHAT WOULD YOU DO? A FIGHT ON / B BACK DOWN + FOLLOW SO YOU SEE EP 3. 18.4 s clue: Kyle's sticky note on Maya's book: BACK ME OR WE ALL FAIL. - K. Loop. Cover 12.5 s.",
+   "posts": {}
   }
  ],
  "accounts": {
@@ -5298,6 +5400,26 @@
     "New story Ep 1 with a two-line premise hook a cold viewer gets at once ('HE BUILT IT. / KYLE TOOK IT.') and a big board in the hero's hands in frame 1 (story openers with a big prop skipped 36-41%, empty-handed 45-52%).",
     "The price is shown, not said, by 7.3 s (Marsh shakes Kyle's hand: 'Internship's yours.') and the threat lands at 8.0 s, with no relief beat before 8 s (ak04 7.62 s avg watch vs 6.66 s with ak03's early relief).",
     "Instagram caption opens on the mystery + clue ('Kyle can't explain his own project. Read the card on his desk at 0:18.') with the vote line second (skip 32-36% vs 40-42% vote-first)."
+   ]
+  },
+  "gp01-he-built-it": {
+   "date": "2026-12-26",
+   "hours_since_post": 23.5,
+   "instagram": "no numbers: Windsor.ai reads paused (Free plan includes 1 account; 3 connected)",
+   "youtube": "not posted (Buffer upload_asset permission); Buffer list_posts shows no manual upload since 2026-12-17",
+   "tiktok": "not posted by Buffer; no manual TikTok visible in Buffer; Windsor tiktok_organic unreadable",
+   "source": "none (Windsor paused)"
+  },
+  "analysis-2026-12-26": {
+   "findings": [
+    "No new numbers for gp01 (posted 2026-12-25, Instagram only): Windsor.ai still pauses every read ('3 accounts connected, Free plan includes 1'). Comments unreadable too, so gp01's vote went to its tie-break (A, EXPOSE HIM) - 2nd day without data.",
+    "Buffer upload_asset (url and file) still refuses with 'This connector requires additional permissions' (19th day): YouTube/TikTok still blocked; Buffer list_posts shows no manual YouTube/TikTok upload of ak05 or gp01.",
+    "Carried over (last real data, ak01-ak04): skip 32-41%, avg watch 6.7-7.9 s; best avg watch when a cold betrayal line lands at ~7.9 s with no relief beat before it (ak04 7.62 s), best skip with the mystery + clue caption opener (32-36%)."
+   ],
+   "changes_for_next": [
+    "Hook is cause + consequence about a person turning on the hero ('HE SPOKE UP. / NOBODY BACKED HIM.'), with the board in Dev's hands in frame 1 (big-prop openers skipped 36-41% vs 45-52% empty-handed).",
+    "The betrayal lands at 8.05 s from two NEW faces standing up (Maya and Ben: 'Kyle built it. Dev did nothing.'), no relief before it (ak04's cold line at 7.9 s gave the best avg watch, 7.62 s vs 6.66 s).",
+    "The rewatch clue is planted on screen inside the betrayal shot (the yellow note on Maya's red book at 8-9 s) and named in the caption opener and pinned comment ('Read the yellow note on Maya's desk at 0:18'; mystery + clue openers skipped 32-36% vs 40-42%)."
    ]
   }
  }

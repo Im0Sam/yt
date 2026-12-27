@@ -49,6 +49,15 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   FAIL. - K' (why the group lies). Vote A FIGHT ON / B BACK DOWN (tie-break A). Staging: a two-shot of row 2 standing from between the rows
   (camera y ~0.4, z 1.38, 20 mm) fits both and shows their table; stepping 0.14 m forward out of the chair as `sit` goes to 0 avoids the seat.
   Posted 2026-12-26 (Instagram media 18140020852664274; YouTube PENDING, TikTok MANUAL).
+- **Data 2026-12-27 (gp02, ~24 h):** no numbers for the 3rd day: Windsor.ai still pauses every read (Free plan, 3 accounts connected), so
+  no comments and gp02's vote went to the tie-break (A). Buffer still blocks YouTube/TikTok uploads (20th day).
+- **gp03 (A: FIGHT ON, gp02 tied 0-0, tie-break A):** same moment, Kyle/Maya/Ben still standing. Hook 'HE FOUGHT ON. / NOW THEY ALL FAIL.'
+  Dev to Marsh: 'I'm not dropping it. Ask him what's inside.'; Marsh to Kyle: 'Kyle. What's inside your filter?'; Kyle stares at his table:
+  'It's, uh, sand. And solar stuff.'; Dev: 'Charcoal, sand, UV lamp. I wired it.'; Marsh points at Group 4 (8.2 s): 'Group 4 lied to me. All
+  three of you fail.'; Maya: 'Dev, please. If I fail, I'm out of college.' **Clue (Kyle's secret, sets up Ep 4):** Kyle's phone face up on his
+  table: DEAN'S OFFICE · FINAL WARNING: ONE MORE FAIL AND YOU'RE OUT. Vote A SAVE THEM / B LET THEM FAIL (tie-break A). Ep 4 is the finale
+  vote, Ep 5 the ending. Staging: `brow_tilt` is + angry/cocky, - sad/worried in practice (the lib docstring has it the other way round);
+  a high shot from the front of Kyle's table (camera z 2.05, 22 mm) shows his face looking down plus the phone and cue card.
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

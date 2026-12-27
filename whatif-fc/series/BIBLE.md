@@ -56,7 +56,7 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   'It's, uh, sand. And solar stuff.'; Dev: 'Charcoal, sand, UV lamp. I wired it.'; Marsh points at Group 4 (8.2 s): 'Group 4 lied to me. All
   three of you fail.'; Maya: 'Dev, please. If I fail, I'm out of college.' **Clue (Kyle's secret, sets up Ep 4):** Kyle's phone face up on his
   table: DEAN'S OFFICE · FINAL WARNING: ONE MORE FAIL AND YOU'RE OUT. Vote A SAVE THEM / B LET THEM FAIL (tie-break A). Ep 4 is the finale
-  vote, Ep 5 the ending. Staging: `brow_tilt` is + angry/cocky, - sad/worried in practice (the lib docstring has it the other way round);
+  vote, Ep 5 the ending. Posted 2026-12-27 (Instagram media 18001534119108290; YouTube PENDING, TikTok MANUAL). Staging: `brow_tilt` is + angry/cocky, - sad/worried in practice (the lib docstring has it the other way round);
   a high shot from the front of Kyle's table (camera z 2.05, 22 mm) shows his face looking down plus the phone and cue card.
 
 ---

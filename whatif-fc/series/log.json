@@ -360,6 +360,11 @@
      "ep": "gp03",
      "slug": "gp03-a-fight-on",
      "beat": "A: FIGHT ON (gp02 tied 0-0, tie-break A). Lecture Hall 2, same moment. Hook: Dev walks at the lens with his board ('HE FOUGHT ON. / NOW THEY ALL FAIL.'). Dev: 'I'm not dropping it. Ask him what's inside.' Marsh: 'Kyle. What's inside your filter?' Kyle, staring at his table: 'It's, uh, sand. And solar stuff.' Dev: 'Charcoal, sand, UV lamp. I wired it.' Marsh: 'Group 4 lied to me. All three of you fail.' Maya: 'Dev, please. If I fail, I'm out of college.' Clue: Kyle's phone: DEAN'S OFFICE, FINAL WARNING: ONE MORE FAIL AND YOU'RE OUT. Vote A SAVE THEM / B LET THEM FAIL."
+    },
+    {
+     "ep": "gp04",
+     "slug": "gp04-a-save-them",
+     "beat": "A: SAVE THEM (gp03 tied 0-0, tie-break A). FINALE VOTE. Lecture Hall 2, same moment. Hook: Dev walks at the lens with his board (\"THEY'RE SAFE. / NOW KYLE PAYS.\"). Dev: 'Kyle made them lie. Fail him, not them.' Marsh: 'Fine. They pass. Kyle fails.' Kyle: 'Dev, please. One more fail and I'm expelled.' Marsh: 'Your call. Save him, and share the internship.' Ben: 'He'd never save you. Let him fall.' Kyle at his phone: 'Please. My mum can't find out.' Clue: his mum's text about the internship and his fees. Vote A SAVE KYLE / B LET HIM FALL; gp05 = the ending."
     }
    ],
    "canon": [
@@ -3492,7 +3497,106 @@
      "permalink": "unknown (Windsor reads paused; read it next run)",
      "caption_test": "first line = mystery + clue ('Why does Kyle need this so badly? Read the phone on his desk at 0:18.'), vote line second"
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     }
+    },
+    "counted": "2026-12-28 17:37 UTC",
+    "options": {
+     "A": "SAVE THEM",
+     "B": "LET THEM FAIL"
+    },
+    "note": "2026-12-28: no comments readable on any platform (Windsor reads paused on the Free plan, 4th day; YouTube/TikTok not posted through Buffer), so the tie-break picked A (SAVE THEM)."
    }
+  },
+  {
+   "ep": "gp04",
+   "slug": "gp04-a-save-them",
+   "arc": "s4-group-project",
+   "status": "ready",
+   "built": "2026-12-28",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "gp03-a-fight-on",
+   "branch": "A",
+   "video": "whatif-fc/videos/gp04-a-save-them.mp4",
+   "choice": {
+    "question": "Kyle's future is in your hands. What would you do?",
+    "A": "SAVE KYLE",
+    "B": "LET HIM FALL",
+    "keywords": {
+     "A": [
+      "SAVE KYLE",
+      "SAVE HIM",
+      "SAVE",
+      "HELP KYLE",
+      "HELP HIM",
+      "SHARE",
+      "SHARE IT",
+      "SHARE THE INTERNSHIP",
+      "FORGIVE",
+      "FORGIVE HIM",
+      "FORGIVE KYLE",
+      "SECOND CHANCE",
+      "ANOTHER CHANCE",
+      "MERCY",
+      "BIGGER PERSON",
+      "BE THE BIGGER PERSON",
+      "HIS MUM",
+      "FOR HIS MUM",
+      "SAY HE HELPED"
+     ],
+     "B": [
+      "LET HIM FALL",
+      "LET HIM FAIL",
+      "LET HIM GO",
+      "LET KYLE FALL",
+      "LET KYLE FAIL",
+      "FALL",
+      "KARMA",
+      "HE DESERVES IT",
+      "DESERVES IT",
+      "DESERVED",
+      "NO MERCY",
+      "EXPEL HIM",
+      "HE LIED",
+      "LIAR",
+      "TAKE THE INTERNSHIP",
+      "KEEP THE INTERNSHIP",
+      "NOT MY PROBLEM",
+      "HIS FAULT",
+      "HIS PROBLEM"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "final_vote": true,
+   "analysis_changes": "analytics.analysis-2026-12-28",
+   "vote_count_on_or_after": "2026-12-29",
+   "note": "FINALE VOTE. gp03 tied 0-0 (no comments readable: Windsor reads paused; YouTube/TikTok not posted), tie-break A (SAVE THEM). Blender, 240 rendered frames (10 samples, ~92 min). Lecture Hall 2, same moment (Kyle, Maya, Ben standing). Frame 1: Dev ALONE walks at the camera holding his SOLAR WATER FILTER board, looks into the lens at 0.25 s; hook \"THEY'RE SAFE. / NOW KYLE PAYS.\", badge 'EP 4 · OPTION A: SAVE THEM'. 1.5 s over Marsh's shoulder: 'Kyle made them lie. Fail him, not them.' 3.2 s low angle on Marsh, pointing at Kyle: 'Fine. They pass. Kyle fails.' 4.8 s NEW front single on Kyle, hands out, his table (phone + cue card) in the foreground: 'Dev, please. One more fail and I'm expelled.' 6.4 s NEW in front of Dev, Marsh behind him: 'Your call. Save him, and share the internship.' 8.1 s NEW close on Ben (first line, voice am_liam): 'He'd never save you. Let him fall.' 9.95 s high over Kyle's table, Kyle stares at his phone: 'Please. My mum can't find out.' 11.4 s Dev into the lens (A OR B? COMMENT NOW). 13.6 s vote card KYLE'S FUTURE IS YOURS. WHAT WOULD YOU DO? A SAVE KYLE / B LET HIM FALL + FINAL VOTE · FOLLOW FOR THE ENDING. 18.4 s clue: Kyle's phone: MUM: DID YOU GET THE INTERNSHIP? IT'S OUR LAST CHANCE TO PAY YOUR FEES. x. Loop. Cover 12.5 s. Next: gp05 = the ending.",
+   "posts": {}
   }
  ],
  "accounts": {
@@ -5567,6 +5671,18 @@
     "The hero's win (Dev answers at 6.5 s) is undercut at once by a cold verdict at 8.2 s ('Group 4 lied to me. All three of you fail.') so there is no relief beat before 8 s (ak04's cold line at 7.9 s: avg watch 7.62 s vs 6.66 s).",
     "The rewatch clue gives the 'bad side' a secret (Kyle's phone: FINAL WARNING, ONE MORE FAIL AND YOU'RE OUT), on screen in the 4.8 s shot and named in the caption opener and pinned comment (mystery + clue openers skipped 32-36% vs 40-42%).",
     "Board in Dev's hands in frame 1 again and the hook is cause + consequence ('HE FOUGHT ON. / NOW THEY ALL FAIL.'; big-prop openers skipped 36-41% vs 45-52% empty-handed)."
+   ]
+  },
+  "analysis-2026-12-28": {
+   "findings": [
+    "No new numbers for gp03 (posted 2026-12-27, Instagram only): Windsor.ai still pauses every read ('3 accounts connected, Free plan includes 1'). Comments unreadable too, so gp03's vote went to its tie-break (A, SAVE THEM) - 4th day without data.",
+    "Buffer upload_asset (url and file) still refuses with 'This connector requires additional permissions' (21st day): YouTube/TikTok still blocked; Buffer list_posts shows no YouTube/TikTok post since 2026-12-20.",
+    "Carried over (last real data, ak01-ak04): skip 32-41%, avg watch 6.7-7.9 s; best avg watch when a cold line lands at ~7.9-8 s with no relief beat before it (ak04 7.62 s), best skip with the mystery + clue caption opener (32-36%)."
+   ],
+   "changes_for_next": [
+    "The relief of the vote (Maya and Ben pass, 3.5 s) is undercut in the same line ('Kyle fails.') and by Kyle begging at 5 s; then Marsh's cold offer (6.5 s) and Ben's 'Let him fall.' (8.3 s) keep the pressure on through 8 s (ak04's cold line at 7.9 s: avg watch 7.62 s vs 6.66 s with a relief beat).",
+    "The clue answers gp03's caption mystery ('why does Kyle need this so badly?'): his mum's text on the same phone, in frame at 5 s (Kyle's table in the foreground) and 10 s, named in the caption opener and pinned comment (mystery + clue openers skipped 32-36% vs 40-42%).",
+    "Finale-vote format from ak04 (FINAL VOTE badge line + 'FOLLOW FOR THE ENDING' footer), board in Dev's hands in frame 1 and a cause + consequence hook (\"THEY'RE SAFE. / NOW KYLE PAYS.\")."
    ]
   }
  }

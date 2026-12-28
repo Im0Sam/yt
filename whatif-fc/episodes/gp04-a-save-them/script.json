@@ -1,0 +1,522 @@
+{
+ "id": "gp04",
+ "slug": "gp04-a-save-them",
+ "arc": "s4-group-project",
+ "title_internal": "Group Project, Ep 4 - A: Save Them (FINAL VOTE)",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 1004,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 4 · OPTION A: SAVE THEM",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "THEY'RE SAFE.",
+  "line2": "NOW KYLE PAYS.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "They're safe. Now Kyle pays.",
+   "caption": "THEY'RE SAFE. NOW KYLE PAYS.",
+   "hl": [
+    "SAFE.",
+    "PAYS."
+   ],
+   "anchor": 0.25,
+   "speed": 1.6
+  },
+  {
+   "text": "Kyle made them lie. Fail him, not them.",
+   "caption": "\"KYLE MADE THEM LIE. FAIL HIM, NOT THEM.\"",
+   "hl": [
+    "LIE.",
+    "HIM,"
+   ],
+   "anchor": 1.6,
+   "speed": 1.6,
+   "voice": "am_echo",
+   "fill": "#ffcf9e"
+  },
+  {
+   "text": "Fine. They pass. Kyle fails.",
+   "caption": "\"FINE. THEY PASS. KYLE FAILS.\"",
+   "hl": [
+    "PASS.",
+    "FAILS.\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.55,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "Dev, please. One more fail and I'm expelled.",
+   "caption": "\"DEV, PLEASE. ONE MORE FAIL AND I'M EXPELLED.\"",
+   "hl": [
+    "PLEASE.",
+    "EXPELLED.\""
+   ],
+   "anchor": 4.95,
+   "speed": 1.6,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "Your call. Save him, and share the internship.",
+   "caption": "\"YOUR CALL. SAVE HIM, AND SHARE THE INTERNSHIP.\"",
+   "hl": [
+    "CALL.",
+    "SHARE"
+   ],
+   "anchor": 6.45,
+   "speed": 1.75,
+   "voice": "bm_george",
+   "fill": "#d8c8ff"
+  },
+  {
+   "text": "He'd never save you. Let him fall.",
+   "caption": "\"HE'D NEVER SAVE YOU. LET HIM FALL.\"",
+   "hl": [
+    "NEVER",
+    "FALL.\""
+   ],
+   "anchor": 8.3,
+   "speed": 1.55,
+   "voice": "am_liam",
+   "fill": "#f0b8cc"
+  },
+  {
+   "text": "Please. My mum can't find out.",
+   "caption": "\"PLEASE. MY MUM CAN'T FIND OUT.\"",
+   "hl": [
+    "MUM"
+   ],
+   "anchor": 10.05,
+   "speed": 1.4,
+   "voice": "am_fenrir",
+   "fill": "#a9c8ff"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Save Kyle, or let him fall?",
+   "caption": "SAVE KYLE, OR LET HIM FALL?",
+   "hl": [
+    "SAVE",
+    "FALL?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Final vote. Most votes decides the ending.",
+   "caption": "FINAL VOTE. MOST VOTES DECIDES THE ENDING.",
+   "hl": [
+    "FINAL",
+    "ENDING."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Read Kyle's phone.",
+   "caption": "REWATCH. READ KYLE'S PHONE.",
+   "hl": [
+    "PHONE."
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "Kyle's future is in your hands. What would you do?",
+  "A": "SAVE KYLE",
+  "B": "LET HIM FALL",
+  "keywords": {
+   "A": [
+    "SAVE KYLE",
+    "SAVE HIM",
+    "SAVE",
+    "HELP KYLE",
+    "HELP HIM",
+    "SHARE",
+    "SHARE IT",
+    "SHARE THE INTERNSHIP",
+    "FORGIVE",
+    "FORGIVE HIM",
+    "FORGIVE KYLE",
+    "SECOND CHANCE",
+    "ANOTHER CHANCE",
+    "MERCY",
+    "BIGGER PERSON",
+    "BE THE BIGGER PERSON",
+    "HIS MUM",
+    "FOR HIS MUM",
+    "SAY HE HELPED"
+   ],
+   "B": [
+    "LET HIM FALL",
+    "LET HIM FAIL",
+    "LET HIM GO",
+    "LET KYLE FALL",
+    "LET KYLE FAIL",
+    "FALL",
+    "KARMA",
+    "HE DESERVES IT",
+    "DESERVES IT",
+    "DESERVED",
+    "NO MERCY",
+    "EXPEL HIM",
+    "HE LIED",
+    "LIAR",
+    "TAKE THE INTERNSHIP",
+    "KEEP THE INTERNSHIP",
+    "NOT MY PROBLEM",
+    "HIS FAULT",
+    "HIS PROBLEM"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.06
+   ],
+   [
+    13.6,
+    0.06
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.14
+   ],
+   [
+    3.2,
+    0.16
+   ],
+   [
+    4.8,
+    0.2
+   ],
+   [
+    6.4,
+    0.14
+   ],
+   [
+    8.1,
+    0.24
+   ],
+   [
+    9.95,
+    0.18
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    4.8,
+    49.0
+   ],
+   [
+    7.9,
+    44.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 3.4,
+    "gain": 0.3,
+    "dur": 0.2,
+    "f": 100
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 4.9,
+    "until": 6.4,
+    "period": 0.5,
+    "gain": 0.32
+   },
+   {
+    "type": "hit",
+    "t": 6.25,
+    "gain": 0.45,
+    "dur": 0.9,
+    "f": 60,
+    "click": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 8.05,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 8.2,
+    "gain": 0.75,
+    "dur": 1.2,
+    "f": 48,
+    "click": 0.5
+   },
+   {
+    "type": "thump",
+    "t": 9.75,
+    "gain": 0.35,
+    "dur": 0.2,
+    "f": 80
+   },
+   {
+    "type": "whoosh",
+    "t": 9.9,
+    "gain": 0.25,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.0,
+    "until": 11.45,
+    "period": 0.5,
+    "gain": 0.33
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "He Saved His Group. Now the Guy Who Stole His Work Begs Him | Group Project Ep 4",
+  "description": "Viewers voted A, so Dev saved Maya and Ben. Prof. Marsh let them pass and failed Kyle alone, and one more fail gets Kyle expelled. Now Marsh gives Dev the call: say Kyle helped and share the internship, or let him fall.\nGroup Project, Episode 4. FINAL VOTE: YOU decide the ending.\nFictional story. Animated, original characters.\n\nKyle's future is in your hands. What would YOU do? Comment A (save Kyle) or B (let him fall). Most votes decides the ending 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "group project",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "college story",
+   "3d animation",
+   "short story",
+   "stolen credit",
+   "final vote",
+   "second chance"
+  ],
+  "genre": "Animated college story.",
+  "hook": "Dev saved his group. Now Kyle, the guy who stole his project, gets expelled unless Dev says he helped.",
+  "caption_opener": "Why can't Kyle's mum find out? Read his phone at 0:18.",
+  "question": "Kyle's future is in your hands. What would YOU do?",
+  "options": {
+   "A": "SAVE KYLE",
+   "B": "LET HIM FALL"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Pause at 0:18 and read Kyle's phone 👀 FINAL VOTE: A = SAVE KYLE, B = LET HIM FALL. Most votes decides the ending. Follow so you see it."
+ }
+}

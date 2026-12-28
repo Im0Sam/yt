@@ -58,6 +58,17 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   table: DEAN'S OFFICE · FINAL WARNING: ONE MORE FAIL AND YOU'RE OUT. Vote A SAVE THEM / B LET THEM FAIL (tie-break A). Ep 4 is the finale
   vote, Ep 5 the ending. Posted 2026-12-27 (Instagram media 18001534119108290; YouTube PENDING, TikTok MANUAL). Staging: `brow_tilt` is + angry/cocky, - sad/worried in practice (the lib docstring has it the other way round);
   a high shot from the front of Kyle's table (camera z 2.05, 22 mm) shows his face looking down plus the phone and cue card.
+- **Data 2026-12-28 (gp03, ~22 h):** no numbers for the 4th day: Windsor.ai still pauses every read (Free plan, 3 accounts connected), so
+  no comments and gp03's vote went to the tie-break (A). Buffer still blocks YouTube/TikTok uploads (21st day).
+- **gp04 (A: SAVE THEM, gp03 tied 0-0, tie-break A) = FINALE VOTE:** same moment. Hook "THEY'RE SAFE. / NOW KYLE PAYS." (hook line 1 wraps past ~13 characters, line 2 past ~16, and then overlaps) Dev to
+  Marsh: 'Kyle made them lie. Fail him, not them.'; Marsh points at Kyle: 'Fine. They pass. Kyle fails.'; Kyle, hands out: 'Dev, please. One
+  more fail and I'm expelled.'; Marsh behind Dev: 'Your call. Save him, and share the internship.'; **Ben speaks for the first time** (voice
+  `am_liam`, caption fill `#f0b8cc`), cold: 'He'd never save you. Let him fall.'; Kyle stares at his phone: 'Please. My mum can't find out.'
+  **Clue (Kyle's sympathetic secret):** his phone now shows MUM: 'DID YOU GET THE INTERNSHIP? IT'S OUR LAST CHANCE TO PAY YOUR FEES. x', 2
+  MISSED CALLS. Vote A SAVE KYLE / B LET HIM FALL (tie-break A), FINAL VOTE; gp05 is the ending (A: Dev says Kyle helped, they share the
+  internship and Kyle has to learn the filter from Dev; B: Kyle is expelled and Dev wins alone, but sees the phone). Staging: a front
+  single on Kyle from 2.0 m along his facing, 0.12 m below the head, aimed 0.36 m below it, keeps his raised hands and his table (phone,
+  cue card) in frame; Dev's facing from 1.95 m with the aim 60/40 between his head and Marsh's fits Marsh behind him (26 mm).
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

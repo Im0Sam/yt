@@ -69,6 +69,7 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   internship and Kyle has to learn the filter from Dev; B: Kyle is expelled and Dev wins alone, but sees the phone). Staging: a front
   single on Kyle from 2.0 m along his facing, 0.12 m below the head, aimed 0.36 m below it, keeps his raised hands and his table (phone,
   cue card) in frame; Dev's facing from 1.95 m with the aim 60/40 between his head and Marsh's fits Marsh behind him (26 mm).
+  Posted 2026-12-28 (Instagram media 18087886250405161; YouTube PENDING, TikTok MANUAL).
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

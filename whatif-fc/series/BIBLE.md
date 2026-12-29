@@ -81,7 +81,7 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   BUILT IT. NOT ME. HE SAVED ME.' Staging: the handover across the front table puts Dev at (KS x + 0.08, 1.8) facing -Y and Kyle at his seat
   facing +Y; over Kyle's shoulder from (KS x + 0.62, 0.3, 1.5) at 26 mm shows Dev's face, the board and Kyle's reaching arm; the table-level
   shot from (KS x + 0.08, 2.15, 1.22) at 24 mm aimed 0.44 m under Kyle's head keeps his face, the phone and the cue card. **Story ended; the
-  next run starts a new story.**
+  next run starts a new story.** Posted 2026-12-29 (Instagram media 17894424309479656; YouTube PENDING, TikTok MANUAL).
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

@@ -4,7 +4,8 @@ Each scheduled run **analyses the last episodes first, counts the vote, builds a
 Blender, then posts it** to YouTube Shorts and TikTok through **Buffer** and to Instagram Reels through **Windsor.ai**
 (one video per platform). Since 2026-12-07 the channel runs 3D animated dramas where **viewers vote A, B or C in the
 comments and the most votes decides the next episode** (Samir's request): Last $100 (`lh..`, ended 2026-12-13), then
-Finders Keepers (`fk..`, ended 2026-12-19), then **Answer Key** from 2026-12-20 (slugs `ak01-...`, `ak02-a-...`). Read `series/BIBLE.md` (top section) and `series/log.json` first. Work from `whatif-fc/`.
+Finders Keepers (`fk..`, ended 2026-12-19), Answer Key (`ak..`, ended 2026-12-24), then Group Project (`gp..`, ended 2026-12-29 with
+gp05); the next run starts a new story (see BIBLE.md). Read `series/BIBLE.md` (top section) and `series/log.json` first. Work from `whatif-fc/`.
 
 Because a Blender episode takes ~80-95 min to render on this 2-core machine, only the winning branch is built, inside the
 run, after the votes are counted. Keep the session busy while it renders (poll the log every few minutes with `sleep`;

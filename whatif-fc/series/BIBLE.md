@@ -70,6 +70,18 @@ midpoint) keeps the face clear in the hook; a handshake between two people facin
   single on Kyle from 2.0 m along his facing, 0.12 m below the head, aimed 0.36 m below it, keeps his raised hands and his table (phone,
   cue card) in frame; Dev's facing from 1.95 m with the aim 60/40 between his head and Marsh's fits Marsh behind him (26 mm).
   Posted 2026-12-28 (Instagram media 18087886250405161; YouTube PENDING, TikTok MANUAL).
+- **Data 2026-12-29 (gp04, ~22 h):** no numbers for the 5th day: Windsor.ai still pauses every read (Free plan, 3 accounts connected), so
+  no comments and gp04's final vote went to the tie-break (A). Buffer still blocks YouTube/TikTok uploads (22nd day).
+- **gp05 = THE ENDING (A: SAVE KYLE, gp04 tied 0-0, tie-break A):** same moment. Hook 'HE SAVED HIM. / ONE CONDITION.' Dev to Marsh: 'Kyle
+  helped me. We share the internship.'; Marsh points at Kyle: 'Then he explains it. Right now.'; NEW table-level shot over Kyle's phone and
+  cue card: 'I can't. I don't know how it works.'; Ben, smirking: 'Told you. He'll steal it again.'; Dev walks round to Kyle's table and hands
+  him the board across it (NEW, over Kyle's shoulder): 'Then learn it. Sand, charcoal, UV lamp.'; Kyle holds the board up to Marsh (NEW): 'Sand,
+  charcoal, UV. Dev built it.'; Dev smiles into the lens over Kyle's shoulder (NEW): 'Half an internship. And a second chance.' End card GROUP
+  PROJECT · THE ENDING, THE END, WOULD YOU HAVE SAVED HIM? YES / NO. **Clue:** Kyle's phone: his reply under his mum's text, 'HALF OF IT. DEV
+  BUILT IT. NOT ME. HE SAVED ME.' Staging: the handover across the front table puts Dev at (KS x + 0.08, 1.8) facing -Y and Kyle at his seat
+  facing +Y; over Kyle's shoulder from (KS x + 0.62, 0.3, 1.5) at 26 mm shows Dev's face, the board and Kyle's reaching arm; the table-level
+  shot from (KS x + 0.08, 2.15, 1.22) at 24 mm aimed 0.44 m under Kyle's head keeps his face, the phone and the cue card. **Story ended; the
+  next run starts a new story.**
 
 ---
 ## ARCHIVE (2026-12-20 .. 2026-12-24): "Answer Key" — 3D (Blender) animated drama, viewers vote

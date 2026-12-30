@@ -1,6 +1,48 @@
 # Series bible
 
-## CURRENT SERIES (from 2026-12-25): "Group Project" — 3D (Blender) animated drama, viewers vote
+## CURRENT SERIES (from 2026-12-30): "Table Four" — 3D (Blender) animated drama, viewers vote
+Same channel, look, pipeline, format and guardrails as Group Project / Answer Key below. Slugs `tf01-...`, `tf02-a-...`. Arc id
+`s5-table-four` in log.json. Same rules: standalone "What would YOU do?" dilemma (A/B), stake spoken by the hero by ~3 s, a big readable
+prop in the hero's hands in frame 1 (daylight, hero alone walking at the lens), a spoken line in every shot, no relief beat before 8 s, a
+rewatch clue on screen early and named in the pinned comment, Instagram caption opens on the mystery + clue. Wrap up within ~5 episodes.
+**Premise:** Priya, a waitress at Rosa's Diner (and a Halden first-year), carries two milkshakes to table four (the window booth) and
+freezes: Marco, her best friend Jess's boyfriend, is holding hands with another girl (Jade). Marco: 'Jess can't find out. Not till
+Friday.' Jess calls Priya on speaker ('Marco says he's studying tonight. Seen him?'), Marco sees Priya, comes over and begs ('Please.
+Don't tell Jess. Give me one day.'), Jess: 'Priya? Just tell me. Is he lying to me?' **Clue:** a little white gift bag on table four with a
+red ring box and a tag 'FOR J' + heart (Jess? or Jade?). Vote A TELL HER / B KEEP QUIET (tie-break A).
+**Story plan (votes bend it):** the truth is ambiguous on purpose: Jade could be the other girl, or Marco's cousin helping him choose a
+ring for Jess (Friday = Jess's birthday). Tell her -> Jess storms into the diner, Marco's surprise (or his lie) blows up, and someone
+blames Priya / Keep quiet -> Friday comes, and Jess finds out Priya knew. Consequences stack: the friendship, Priya's job at Rosa's
+(Rosa returns from Last $100), who Jade really is, whether Marco deserves a second chance. Lying never pays off without consequences;
+staying quiet is never boring.
+**Cast (original characters):**
+- **Priya** (19, waitress at Rosa's): warm brown skin, long black hair down her back with a side-swept fringe, small gold studs, mint-green
+  top, white waist apron, red name tag, black trousers, white sneakers. Torn, loyal. Voice `af_jessica` (caption fill `#9ff0c8`).
+  `Char('priya', skin=(0.45, 0.27, 0.17), hair='short', hair_col=(0.02, 0.016, 0.014), top=(0.3, 0.72, 0.6), top_kind='sweater', pants=(0.04, 0.04, 0.05), shoes=(0.93, 0.93, 0.9), height=0.96, width=0.9, seed=81)` + long hair/side locks/fringe/studs/apron/tag (tf01 scene3d.py; hair sheen 0.08).
+- **Marco** (Jess's boyfriend): tan skin, black combed-up hair, black jacket over a white tee, light-blue jeans, white sneakers. Charming,
+  cornered. Voice `am_onyx` (caption fill `#c9f2a8`). `Char('marco', skin='tan', hair='short', hair_col=(0.03, 0.025, 0.02), top=(0.05, 0.05, 0.06), top_kind='jacket', pants=(0.33, 0.43, 0.6), shoes=(0.93, 0.93, 0.9), height=1.04, width=1.0, seed=82)` + quiff + tee.
+- **Jade** (the girl at table four, identity open): light skin, dark-brown curls, gold hoops, red jacket, black jeans, white sneakers.
+  Voice `af_river` (caption fill `#ffc0a8`). `Char('jade', skin='light', hair='curly', hair_col=(0.06, 0.04, 0.03), top=(0.75, 0.12, 0.14), top_kind='jacket', pants=(0.03, 0.03, 0.04), shoes=(0.92, 0.92, 0.9), height=0.95, width=0.9, seed=83)` + hoops.
+- **Jess** (Priya's best friend): heard on speaker only so far, voice `af_aoede` (caption fill `#ffb8d8`). When shown: give her a look here.
+- **Rosa** (owner, from Last $100) in the background behind the counter; Narrator `am_michael`.
+**Places/props (tf01 scene3d.py/textures.py):** Rosa's Diner by day (lh07's set, x = 300) with table four = the window booth (BX = RX-2.25,
+BY = 0.4; a '4' stand on the table; bench backs lowered to 0.55 m so seated heads clear them), a two-top by the aisle (RX-0.05, -0.5), the
+tray with two pink milkshakes, Priya's phone (JESS · ON SPEAKER), the gift bag (BAG, ring box, tag FOR J). Staff board now has PRIYA.
+**Staging that works:** hand-holding across the booth: sit them 0.64 m from the table centre, chest 0.25, reaching arm (-1.5, ±0.05, 0) with
+elbow -0.05 (hands meet at z 0.83); a phone held for speaker: `arm_r=(-0.8, 0, -0.4)`, elbow -1.45, phone 5 cm above the hand (negative z on
+the right shoulder brings the hand in, positive pushes it out); the reveal of the booth from beside Priya (camera = her head - 0.3 m along
+her facing + 0.5 m to her right, 24 mm) fits both people, the joined hands, the bag and the tray in the foreground. Over-the-shoulder
+cameras behind a standing hero hide a seated person in the far booth: check with a projection (world_to_camera_view) before rendering.
+- **Data 2026-12-30 (gp05 ending, ~24 h):** no numbers for the 6th day: Windsor.ai still pauses every read (Free plan, 3 accounts
+  connected). Buffer still blocks YouTube/TikTok uploads (23rd day). Part-N episodes sat at 121-137 Instagram views and endings alone
+  don't travel (fk06 133 vs lh07 805), so tf01 is a new, everyday dilemma in a bright location not seen for 19 days.
+- **tf01 (NEW STORY, Ep 1):** hook "HE'S TAKEN. / SO WHO'S SHE?" Priya walks at the lens with the milkshake tray; booth reveal ('That's
+  Marco. My best friend's boyfriend.'); Marco to Jade over the joined hands ('Jess can't find out. Not till Friday.'); Jess on speaker;
+  Marco sees Priya, Jade turns ('Marco? Why is she staring at us?'); Marco begs (8.2 s); Jess: 'Is he lying to me?'; Priya into the lens.
+  Vote A TELL HER / B KEEP QUIET.
+
+---
+## ARCHIVE (2026-12-25 .. 2026-12-29): "Group Project" — 3D (Blender) animated drama, viewers vote
 Same channel, look, pipeline, format and guardrails as Answer Key / Finders Keepers / Last $100 below. Slugs `gp01-...`, `gp02-a-...`. Arc id
 `s4-group-project` in log.json. Same Answer Key rules: standalone "What would YOU do?" dilemma (A/B), stake spoken by the hero by ~3 s,
 a big readable prop in the hero's hands in frame 1 (daylight, hero alone walking at the lens), a spoken line in every shot, no relief

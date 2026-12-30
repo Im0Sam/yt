@@ -380,6 +380,24 @@
     "gp05 (posted 2026-12-29, A: SAVE KYLE, THE ENDING): Dev told Marsh: 'Kyle helped me. We share the internship.' Marsh pointed at Kyle: 'Then he explains it. Right now.' Kyle, over his phone and cue card: 'I can't. I don't know how it works.' Ben smirked: 'Told you. He'll steal it again.' Dev walked round to Kyle's table and handed him the board: 'Then learn it. Sand, charcoal, UV lamp.' Kyle held it up to Marsh: 'Sand, charcoal, UV. Dev built it.' Half an internship and a second chance; Dev smiled. Clue: Kyle's reply to his mum: HALF OF IT. DEV BUILT IT. NOT ME. HE SAVED ME. End card: WOULD YOU HAVE SAVED HIM? YES / NO. Story over."
    ],
    "ended": "2026-12-29"
+  },
+  {
+   "id": "s5-table-four",
+   "title": "Table Four",
+   "status": "active",
+   "started": "2026-12-30",
+   "engine": "blender",
+   "premise": "Priya, a waitress at Rosa's Diner, carries two milkshakes to table four and sees Marco, her best friend Jess's boyfriend, holding hands with another girl (Jade). Marco: 'Jess can't find out. Not till Friday.' Jess calls on speaker and asks if he's lying; Marco begs Priya for one day. Clue: a gift bag on the table with a red ring box and a tag 'FOR J' (Jess? or Jade?). Each episode ends on a 'What would YOU do?' vote (A/B).",
+   "why": "Group Project ended 2026-12-29 (gp05). New everyday dilemma (loyalty vs. staying out of it) in a bright location not used since 2026-12-11, with a big prop in frame 1 (milkshake tray), the stake spoken at 1.6 s, the visible price (Marco begging) at 8.2 s, and a clue that argues for the other option so both votes are defensible.",
+   "plan": "4-6 episodes; votes bend it; finale vote by ep 4, then the ending. Tell her: Jess storms into Rosa's, the ring/lie blows up and someone blames Priya. Keep quiet: Friday comes and Jess learns Priya knew. Open questions: who Jade is (other girl or cousin helping with a ring), Friday (Jess's birthday?), Priya's job at Rosa's, whether Marco deserves a second chance.",
+   "outline": [
+    {
+     "ep": "tf01",
+     "slug": "tf01-table-four",
+     "beat": "Rosa's Diner by day. Hook: Priya walks at the lens with a tray of two milkshakes (\"HE'S TAKEN. / SO WHO'S SHE?\"). 'That's Marco. My best friend's boyfriend.' Marco to Jade, holding hands: 'Jess can't find out. Not till Friday.' Jess on speaker: 'Hey! Marco says he's studying tonight. Seen him?' Jade: 'Marco? Why is she staring at us?' Marco: 'Please. Don't tell Jess. Give me one day.' Jess: 'Priya? Just tell me. Is he lying to me?' Clue: the gift bag FOR J with a ring box. Vote A TELL HER / B KEEP QUIET."
+    }
+   ],
+   "canon": []
   }
  ],
  "episodes": [
@@ -3685,6 +3703,72 @@
      "caption_test": "first line = mystery + clue ('What did Kyle finally tell his mum? Read his phone at 0:18.'), 'THE ENDING you chose' second"
     }
    }
+  },
+  {
+   "ep": "tf01",
+   "slug": "tf01-table-four",
+   "arc": "s5-table-four",
+   "status": "ready",
+   "built": "2026-12-30",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "video": "whatif-fc/videos/tf01-table-four.mp4",
+   "choice": {
+    "question": "Your best friend asked. What would you do?",
+    "A": "TELL HER",
+    "B": "KEEP QUIET",
+    "keywords": {
+     "A": [
+      "TELL HER",
+      "TELL JESS",
+      "TELL",
+      "TELL THE TRUTH",
+      "TRUTH",
+      "EXPOSE HIM",
+      "EXPOSE MARCO",
+      "EXPOSE",
+      "SNITCH",
+      "BE HONEST",
+      "HONEST",
+      "SHE DESERVES TO KNOW",
+      "DESERVES TO KNOW",
+      "SHE HAS TO KNOW",
+      "BESTIE",
+      "LOYALTY",
+      "SEND A PIC",
+      "TAKE A PIC",
+      "HE'S CHEATING",
+      "HES CHEATING",
+      "CHEATER"
+     ],
+     "B": [
+      "KEEP QUIET",
+      "STAY QUIET",
+      "QUIET",
+      "SAY NOTHING",
+      "STAY OUT OF IT",
+      "STAY OUT",
+      "MIND YOUR BUSINESS",
+      "NOT MY BUSINESS",
+      "GIVE HIM A DAY",
+      "ONE DAY",
+      "WAIT",
+      "WAIT TILL FRIDAY",
+      "FRIDAY",
+      "THE RING",
+      "RING",
+      "PROPOSAL",
+      "SURPRISE",
+      "ASK HIM",
+      "TRUST HIM",
+      "DON'T TELL",
+      "DONT TELL"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-30",
+   "note": "NEW STORY (Group Project ended with gp05). Blender, 222 rendered frames (10 samples, ~82 min; f_0553 clue re-rendered twice to keep the tag clear of the captions). Rosa's Diner by day. Frame 1: Priya ALONE walks at the camera with a tray of two pink milkshakes, looks into the lens at 0.25 s; hook \"HE'S TAKEN. / SO WHO'S SHE?\", badge 'NEW STORY · EP 1'. 1.5 s beside Priya (tray in the foreground): table four, Marco and Jade holding hands ('That's Marco. My best friend's boyfriend.'). 3.2 s over Jade's shoulder on Marco, the joined hands and the gift bag ('Jess can't find out. Not till Friday.'). 4.8 s Priya turned away, phone on speaker (Jess: 'Hey! Marco says he's studying tonight. Seen him?'). 6.4 s from beside Priya: Marco looks up into the lens, Jade turns ('Marco? Why is she staring at us?'). 8.1 s Marco in front of Priya, hands together ('Please. Don't tell Jess. Give me one day.'). 9.95 s over Marco's shoulder on Priya with the phone (Jess: 'Priya? Just tell me. Is he lying to me?'). 11.4 s Priya into the lens ('A OR B? COMMENT NOW'). 13.6 s vote card YOUR BEST FRIEND ASKED. WHAT WOULD YOU DO? A TELL HER / B KEEP QUIET. 18.4 s clue: the gift bag, red ring box, tag FOR J. Loop. Cover 12.5 s."
   }
  ],
  "accounts": {
@@ -5783,6 +5867,18 @@
     "Ending payoff only after 9.4 s (ak05 rule): Kyle can't explain the filter at 5 s and Ben's cold 'He'll steal it again.' lands at 6.5-7.5 s; the warm turn (Dev teaching, Kyle saying 'Dev built it.') starts at 8.3/10 s (ak04's cold line at 7.9 s: avg watch 7.62 s vs 6.66 s with an early relief beat).",
     "End-card question is one YES/NO about the viewer ('WOULD YOU HAVE SAVED HIM?'), as ak05.",
     "The clue answers gp04's caption mystery (Kyle's mum): his reply on the same phone, in frame at 5 s (table-level shot) and named in the caption opener and pinned comment (mystery + clue openers skipped 32-36% vs 40-42%)."
+   ]
+  },
+  "analysis-2026-12-30": {
+   "findings": [
+    "No new numbers for gp05 (posted 2026-12-29, Instagram only): Windsor.ai still pauses every read ('3 accounts connected, Free plan includes 1') - 6th day without data or readable comments. gp05 was the ending (no vote to count).",
+    "Buffer upload_asset (url and file) still refuses with 'This connector requires additional permissions' (23rd day): YouTube/TikTok still blocked; Buffer list_posts shows no YouTube/TikTok post since 2026-12-17 (no manual upload of any gp episode).",
+    "Carried over (last real data): part-N episodes sat at 121-137 Instagram views; endings alone don't travel (fk06 133 vs lh07 805); skip 32-41%, avg watch 6.7-7.9 s; best skip with a big prop in frame 1 (36-41% vs 45-52% empty-handed) and the mystery + clue caption opener (32-36%)."
+   ],
+   "changes_for_next": [
+    "New story Ep 1 with an everyday, cold-viewer dilemma (best friend's boyfriend with another girl) and a two-line premise hook (\"HE'S TAKEN. / SO WHO'S SHE?\"), since part-N stories stall at 121-137 views.",
+    "Frame 1: Priya alone walking at the lens with a big tray of two pink milkshakes in daylight (big-prop openers skipped 36-41% vs 45-52%); stake spoken by her at 1.6 s; Marco begging at 8.2 s, no relief beat before 8 s (ak04 7.62 s avg watch vs 6.66 s).",
+    "A clue that argues for the other option (ring box tagged 'FOR J': Jess or Jade?) so both votes are defensible, named in the caption opener ('Who's the ring for? Read the tag on table four at 0:18.') and pinned comment (0 votes on 8+ episodes: give people something to argue about)."
    ]
   }
  }

@@ -39,7 +39,7 @@ cameras behind a standing hero hide a seated person in the far booth: check with
 - **tf01 (NEW STORY, Ep 1):** hook "HE'S TAKEN. / SO WHO'S SHE?" Priya walks at the lens with the milkshake tray; booth reveal ('That's
   Marco. My best friend's boyfriend.'); Marco to Jade over the joined hands ('Jess can't find out. Not till Friday.'); Jess on speaker;
   Marco sees Priya, Jade turns ('Marco? Why is she staring at us?'); Marco begs (8.2 s); Jess: 'Is he lying to me?'; Priya into the lens.
-  Vote A TELL HER / B KEEP QUIET.
+  Vote A TELL HER / B KEEP QUIET. Posted 2026-12-30 (Instagram media 17928008331532033; YouTube PENDING, TikTok MANUAL).
 
 ---
 ## ARCHIVE (2026-12-25 .. 2026-12-29): "Group Project" — 3D (Blender) animated drama, viewers vote

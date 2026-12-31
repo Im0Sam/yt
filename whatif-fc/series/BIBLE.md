@@ -55,6 +55,7 @@ cameras behind a standing hero hide a seated person in the far booth: check with
   Staging: a wide of the booth from behind the near bench (camera BX+0.6, BY-1.35, z 1.45, 17 mm) keeps Marco seated, the bag and the '4'
   stand and Jess standing at the aisle end in one frame (a camera on the booth's axis hides Marco behind Jade); facing the bright door the
   key light washes faces out: drop `r_door` to 12 and the sun to 45 for that shot.
+  Posted 2026-12-31 (Instagram media 18112835215970957; YouTube PENDING, TikTok MANUAL).
 
 ---
 ## ARCHIVE (2026-12-25 .. 2026-12-29): "Group Project" — 3D (Blender) animated drama, viewers vote

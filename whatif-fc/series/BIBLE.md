@@ -23,7 +23,9 @@ staying quiet is never boring.
   cornered. Voice `am_onyx` (caption fill `#c9f2a8`). `Char('marco', skin='tan', hair='short', hair_col=(0.03, 0.025, 0.02), top=(0.05, 0.05, 0.06), top_kind='jacket', pants=(0.33, 0.43, 0.6), shoes=(0.93, 0.93, 0.9), height=1.04, width=1.0, seed=82)` + quiff + tee.
 - **Jade** (the girl at table four, identity open): light skin, dark-brown curls, gold hoops, red jacket, black jeans, white sneakers.
   Voice `af_river` (caption fill `#ffc0a8`). `Char('jade', skin='light', hair='curly', hair_col=(0.06, 0.04, 0.03), top=(0.75, 0.12, 0.14), top_kind='jacket', pants=(0.03, 0.03, 0.04), shoes=(0.92, 0.92, 0.9), height=0.95, width=0.9, seed=83)` + hoops.
-- **Jess** (Priya's best friend): heard on speaker only so far, voice `af_aoede` (caption fill `#ffb8d8`). When shown: give her a look here.
+- **Jess** (Priya's best friend, on screen from tf02): deep-brown skin, black hair in a high ponytail with a yellow scrunchie, small silver
+  studs, pink hoodie, light-grey joggers, white sneakers. Fierce, proud. Voice `af_aoede` (caption fill `#ffb8d8`).
+  `Char('jess', skin=(0.24, 0.13, 0.075), hair='short', hair_col=(0.025, 0.018, 0.014), top=(0.95, 0.45, 0.66), top_kind='hoodie', pants=(0.72, 0.72, 0.74), shoes=(0.93, 0.93, 0.9), height=0.97, width=0.9, seed=84)` + ponytail/scrunchie/studs (tf02 scene3d.py).
 - **Rosa** (owner, from Last $100) in the background behind the counter; Narrator `am_michael`.
 **Places/props (tf01 scene3d.py/textures.py):** Rosa's Diner by day (lh07's set, x = 300) with table four = the window booth (BX = RX-2.25,
 BY = 0.4; a '4' stand on the table; bench backs lowered to 0.55 m so seated heads clear them), a two-top by the aisle (RX-0.05, -0.5), the
@@ -40,6 +42,19 @@ cameras behind a standing hero hide a seated person in the far booth: check with
   Marco. My best friend's boyfriend.'); Marco to Jade over the joined hands ('Jess can't find out. Not till Friday.'); Jess on speaker;
   Marco sees Priya, Jade turns ('Marco? Why is she staring at us?'); Marco begs (8.2 s); Jess: 'Is he lying to me?'; Priya into the lens.
   Vote A TELL HER / B KEEP QUIET. Posted 2026-12-30 (Instagram media 17928008331532033; YouTube PENDING, TikTok MANUAL).
+- **Data 2026-12-31 (tf01, ~24 h):** no numbers for the 7th day: Windsor.ai still pauses every read (Free plan, 3 accounts connected), so
+  no comments and tf01's vote went to the tie-break (A). Buffer still blocks YouTube/TikTok uploads (24th day).
+- **tf02 (A: TELL HER, tf01 tied 0-0, tie-break A):** hook 'SHE TOLD HER. / JESS IS HERE.' Priya with the tray; Priya on the phone facing
+  the door ('Jess, I'm so sorry. He's at table four.'); NEW Jess storms in through the front door at the lens ('Where is he? Priya, where
+  is he?'); NEW wide from the near bench: Jess at the aisle end of table four points at Marco ('Studying, Marco? Really?'); over Jess's
+  shoulder, Marco on his feet, hands out ('Jess, wait! It's not what you think!'); NEW Jade holds up the open ring box ('I'm his cousin! The
+  ring's for you, Jess!'); over Priya's shoulder, Jess points at her ('You nearly ruined it. Say sorry. Now.'); Priya into the lens.
+  **Clue:** Jade's phone face up on table four: 'M' + heart, 5:14 PM (two minutes after Priya's 5:12 call): 'JUST SAY YOU'RE MY COUSIN.'
+  Vote A SAY SORRY / B SHOW THE TEXT (tie-break A). Plan: A -> Priya apologises, Jess says yes to the ring, but the text is still there
+  (Friday party); B -> Priya shows Jess the phone, Jade and Marco have to explain who 'M' is (Jade's other boyfriend Matt? or Marco?).
+  Staging: a wide of the booth from behind the near bench (camera BX+0.6, BY-1.35, z 1.45, 17 mm) keeps Marco seated, the bag and the '4'
+  stand and Jess standing at the aisle end in one frame (a camera on the booth's axis hides Marco behind Jade); facing the bright door the
+  key light washes faces out: drop `r_door` to 12 and the sun to 45 for that shot.
 
 ---
 ## ARCHIVE (2026-12-25 .. 2026-12-29): "Group Project" — 3D (Blender) animated drama, viewers vote

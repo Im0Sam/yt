@@ -1,0 +1,540 @@
+{
+ "id": "tf02",
+ "slug": "tf02-a-tell-her",
+ "arc": "s5-table-four",
+ "title_internal": "Table Four, Ep 2 - A: Tell Her",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 1102,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 2 · OPTION A: TELL HER",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "SHE TOLD HER.",
+  "line2": "JESS IS HERE.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She told her. Jess is here.",
+   "caption": "SHE TOLD HER. JESS IS HERE.",
+   "hl": [
+    "TOLD",
+    "HERE."
+   ],
+   "anchor": 0.25,
+   "speed": 1.4
+  },
+  {
+   "text": "Jess, I'm so sorry. He's at table four.",
+   "caption": "\"JESS, I'M SO SORRY. HE'S AT TABLE FOUR.\"",
+   "hl": [
+    "SORRY.",
+    "FOUR.\""
+   ],
+   "anchor": 1.6,
+   "speed": 1.6,
+   "voice": "af_jessica",
+   "fill": "#9ff0c8"
+  },
+  {
+   "text": "Where is he? Priya, where is he?",
+   "caption": "\"WHERE IS HE? PRIYA, WHERE IS HE?\"",
+   "hl": [
+    "WHERE",
+    "HE?\""
+   ],
+   "anchor": 3.3,
+   "speed": 1.5,
+   "voice": "af_aoede",
+   "fill": "#ffb8d8"
+  },
+  {
+   "text": "Studying, Marco? Really?",
+   "caption": "\"STUDYING, MARCO? REALLY?\"",
+   "hl": [
+    "STUDYING,",
+    "REALLY?\""
+   ],
+   "anchor": 4.9,
+   "speed": 1.4,
+   "voice": "af_aoede",
+   "fill": "#ffb8d8"
+  },
+  {
+   "text": "Jess, wait! It's not what you think!",
+   "caption": "\"JESS, WAIT! IT'S NOT WHAT YOU THINK!\"",
+   "hl": [
+    "WAIT!",
+    "THINK!\""
+   ],
+   "anchor": 6.5,
+   "speed": 1.5,
+   "voice": "am_onyx",
+   "fill": "#c9f2a8"
+  },
+  {
+   "text": "I'm his cousin! The ring's for you, Jess!",
+   "caption": "\"I'M HIS COUSIN! THE RING'S FOR YOU, JESS!\"",
+   "hl": [
+    "COUSIN!",
+    "RING'S"
+   ],
+   "anchor": 8.2,
+   "speed": 1.55,
+   "voice": "af_river",
+   "fill": "#ffc0a8"
+  },
+  {
+   "text": "You nearly ruined it. Say sorry. Now.",
+   "caption": "\"YOU NEARLY RUINED IT. SAY SORRY. NOW.\"",
+   "hl": [
+    "RUINED",
+    "SORRY."
+   ],
+   "anchor": 10.05,
+   "speed": 1.5,
+   "voice": "af_aoede",
+   "fill": "#ffb8d8"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Say sorry, or show her the text?",
+   "caption": "SAY SORRY, OR SHOW HER THE TEXT?",
+   "hl": [
+    "SORRY,",
+    "TEXT?"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode three.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 3.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. Who's M?",
+   "caption": "REWATCH. WHO'S M?",
+   "hl": [
+    "M?"
+   ],
+   "anchor": 18.5,
+   "speed": 1.3
+  }
+ ],
+ "choice": {
+  "question": "Jess wants an apology. What would you do?",
+  "A": "SAY SORRY",
+  "B": "SHOW THE TEXT",
+  "keywords": {
+   "A": [
+    "SAY SORRY",
+    "SORRY",
+    "APOLOGISE",
+    "APOLOGIZE",
+    "APOLOGY",
+    "SAY YOU'RE SORRY",
+    "SAY YOURE SORRY",
+    "LET IT GO",
+    "DROP IT",
+    "STAY QUIET",
+    "KEEP QUIET",
+    "BE HAPPY FOR HER",
+    "HAPPY FOR HER",
+    "HE'S HER COUSIN",
+    "HES HER COUSIN",
+    "IT'S HIS COUSIN",
+    "ITS HIS COUSIN",
+    "COUSIN",
+    "TRUST HIM",
+    "SAVE THE FRIENDSHIP",
+    "FRIENDSHIP",
+    "PEACE"
+   ],
+   "B": [
+    "SHOW THE TEXT",
+    "SHOW TEXT",
+    "SHOW HER",
+    "SHOW JESS",
+    "SHOW THE PHONE",
+    "SHOW HER THE PHONE",
+    "THE TEXT",
+    "TEXT",
+    "THE PHONE",
+    "PHONE",
+    "READ THE PHONE",
+    "EXPOSE",
+    "EXPOSE HIM",
+    "EXPOSE THEM",
+    "PROOF",
+    "NOT HIS COUSIN",
+    "SHE'S LYING",
+    "SHES LYING",
+    "LIAR",
+    "LIARS"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.07
+   ],
+   [
+    13.6,
+    0.07
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.14
+   ],
+   [
+    3.2,
+    0.16
+   ],
+   [
+    4.8,
+    0.14
+   ],
+   [
+    6.4,
+    0.18
+   ],
+   [
+    7.9,
+    0.22
+   ],
+   [
+    9.4,
+    0.18
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    4.8,
+    49.0
+   ],
+   [
+    7.9,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "thump",
+    "t": 3.25,
+    "gain": 0.6,
+    "dur": 0.3,
+    "f": 80
+   },
+   {
+    "type": "footsteps",
+    "t": 3.3,
+    "n": 5,
+    "step": 0.24,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 4.95,
+    "gain": 0.7,
+    "dur": 1.0,
+    "f": 60,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "heartbeat",
+    "t": 6.5,
+    "until": 8.1,
+    "period": 0.5,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 8.05,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 8.25,
+    "gain": 0.8,
+    "dur": 1.2,
+    "f": 52,
+    "click": 0.5
+   },
+   {
+    "type": "riser",
+    "t": 9.0,
+    "gain": 0.25,
+    "dur": 0.9
+   },
+   {
+    "type": "whoosh",
+    "t": 9.9,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 10.1,
+    "gain": 0.6,
+    "dur": 0.9,
+    "f": 50,
+    "click": 0.4
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.3,
+    "until": 11.45,
+    "period": 0.45,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Told Her Best Friend. Then the Ring Came Out | Table Four Ep 2",
+  "description": "You voted A: Priya told Jess. Jess stormed into Rosa's Diner and caught Marco at table four. Then the girl with him said she's his cousin, and held up a ring. For Jess.\nTable Four, Episode 2. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (say sorry) or B (show the text). Most votes decides Episode 3 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "table four",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "best friend",
+   "cheating boyfriend",
+   "3d animation",
+   "short story",
+   "diner story"
+  ],
+  "genre": "Animated diner story.",
+  "hook": "Priya told her best friend. Her best friend stormed in. Then the other girl said she's his cousin, and pulled out a ring.",
+  "caption_opener": "Who's \"M\"? Read Jade's phone on table four at 0:18.",
+  "question": "Jess wants an apology. What would YOU do?",
+  "options": {
+   "A": "SAY SORRY",
+   "B": "SHOW THE TEXT"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Rewatch at 0:08 and read the phone on the table next to Jade 👀 A = SAY SORRY, B = SHOW THE TEXT. Most votes decides Episode 3. Follow so you see it."
+ }
+}

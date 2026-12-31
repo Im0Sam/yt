@@ -3787,7 +3787,108 @@
      "permalink": "unknown (Windsor reads paused; read it next run)",
      "caption_test": "first line = mystery + clue ('Who's the ring for? Read the tag on table four at 0:18.'), vote line second"
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     }
+    },
+    "counted": "2026-12-31 17:37 UTC",
+    "options": {
+     "A": "TELL HER",
+     "B": "KEEP QUIET"
+    },
+    "note": "2026-12-31: no comments readable on any platform (Windsor reads paused on the Free plan, 7th day; YouTube/TikTok not posted through Buffer), so the tie-break picked A (TELL HER)."
    }
+  },
+  {
+   "ep": "tf02",
+   "slug": "tf02-a-tell-her",
+   "arc": "s5-table-four",
+   "status": "ready",
+   "built": "2026-12-31",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "tf01-table-four",
+   "branch": "A",
+   "video": "whatif-fc/videos/tf02-a-tell-her.mp4",
+   "choice": {
+    "question": "Jess wants an apology. What would you do?",
+    "A": "SAY SORRY",
+    "B": "SHOW THE TEXT",
+    "keywords": {
+     "A": [
+      "SAY SORRY",
+      "SORRY",
+      "APOLOGISE",
+      "APOLOGIZE",
+      "APOLOGY",
+      "SAY YOU'RE SORRY",
+      "SAY YOURE SORRY",
+      "LET IT GO",
+      "DROP IT",
+      "STAY QUIET",
+      "KEEP QUIET",
+      "BE HAPPY FOR HER",
+      "HAPPY FOR HER",
+      "HE'S HER COUSIN",
+      "HES HER COUSIN",
+      "IT'S HIS COUSIN",
+      "ITS HIS COUSIN",
+      "COUSIN",
+      "TRUST HIM",
+      "SAVE THE FRIENDSHIP",
+      "FRIENDSHIP",
+      "PEACE"
+     ],
+     "B": [
+      "SHOW THE TEXT",
+      "SHOW TEXT",
+      "SHOW HER",
+      "SHOW JESS",
+      "SHOW THE PHONE",
+      "SHOW HER THE PHONE",
+      "THE TEXT",
+      "TEXT",
+      "THE PHONE",
+      "PHONE",
+      "READ THE PHONE",
+      "EXPOSE",
+      "EXPOSE HIM",
+      "EXPOSE THEM",
+      "PROOF",
+      "NOT HIS COUSIN",
+      "SHE'S LYING",
+      "SHES LYING",
+      "LIAR",
+      "LIARS"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2026-12-31",
+   "vote_count_on_or_after": "2027-01-01",
+   "note": "tf01 tied 0-0 (no comments readable: Windsor reads paused; YouTube/TikTok not posted), tie-break A (TELL HER). Blender, 233 rendered frames (10 samples, ~93 min). Rosa's Diner by day. Frame 1: Priya ALONE walks at the camera with the milkshake tray, looks into the lens at 0.25 s; hook 'SHE TOLD HER. / JESS IS HERE.', badge 'EP 2 · OPTION A: TELL HER'. 1.5 s Priya in the aisle, phone on speaker, facing the door ('Jess, I'm so sorry. He's at table four.'). 3.2 s NEW Jess (first time on screen) storms in through the front door at the lens ('Where is he? Priya, where is he?'). 4.8 s NEW wide from behind the near bench: Jess at the aisle end of table four points at Marco ('Studying, Marco? Really?'). 6.4 s over Jess's shoulder: Marco on his feet, hands out ('Jess, wait! It's not what you think!'). 8.1 s NEW Jade holds up the open ring box, her phone face up on the table ('I'm his cousin! The ring's for you, Jess!'). 9.95 s over Priya's shoulder: Jess points at her ('You nearly ruined it. Say sorry. Now.'). 11.4 s Priya into the lens ('A OR B? COMMENT NOW'). 13.6 s vote card JESS WANTS AN APOLOGY. WHAT WOULD YOU DO? A SAY SORRY / B SHOW THE TEXT. 18.4 s clue: Jade's phone, M + heart, 5:14 PM, JUST SAY YOU'RE MY COUSIN. Loop. Cover 12.5 s."
   }
  ],
  "accounts": {
@@ -5898,6 +5999,18 @@
     "New story Ep 1 with an everyday, cold-viewer dilemma (best friend's boyfriend with another girl) and a two-line premise hook (\"HE'S TAKEN. / SO WHO'S SHE?\"), since part-N stories stall at 121-137 views.",
     "Frame 1: Priya alone walking at the lens with a big tray of two pink milkshakes in daylight (big-prop openers skipped 36-41% vs 45-52%); stake spoken by her at 1.6 s; Marco begging at 8.2 s, no relief beat before 8 s (ak04 7.62 s avg watch vs 6.66 s).",
     "A clue that argues for the other option (ring box tagged 'FOR J': Jess or Jade?) so both votes are defensible, named in the caption opener ('Who's the ring for? Read the tag on table four at 0:18.') and pinned comment (0 votes on 8+ episodes: give people something to argue about)."
+   ]
+  },
+  "analysis-2026-12-31": {
+   "findings": [
+    "No new numbers for tf01 (posted 2026-12-30, Instagram only): Windsor.ai still pauses every read ('3 accounts connected, Free plan includes 1'), 7th day without data or readable comments, so tf01's vote went to the tie-break (A: TELL HER).",
+    "Buffer upload_asset (url and file) still refuses with 'This connector requires additional permissions' (24th day): YouTube/TikTok still blocked; Buffer list_posts shows no YouTube/TikTok post since 2026-12-17 (no manual upload of any gp/tf episode).",
+    "Carried over (last real data): part-N episodes sat at 121-137 Instagram views; skip 32-41%, avg watch 6.7-7.9 s; best skip with a big prop in frame 1 (36-41% vs 45-52% empty-handed) and the mystery + clue caption opener (32-36%)."
+   ],
+   "changes_for_next": [
+    "Keep the big-prop opener (Priya with the milkshake tray, skip 36-41% vs 45-52% empty-handed) and add a second walk-at-the-lens entrance at 3.2 s (Jess storming through the door) so the first 5 s carry two arrivals instead of one.",
+    "Twist at 8.2 s (Jade: 'I'm his cousin! The ring's for you!') with no relief before 8 s (ak04 7.62 s avg watch vs 6.66 s), then the blame flips onto the hero at 10 s.",
+    "A readable, time-stamped clue that argues for B (Jade's phone: 'M' + heart, 5:14 PM, JUST SAY YOU'RE MY COUSIN., two minutes after Priya's 5:12 call), visible on the table at 8-10 s and named in the caption opener and pinned comment (0 votes on 8+ episodes: give people something to argue about)."
    ]
   }
  }

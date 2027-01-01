@@ -69,6 +69,7 @@ cameras behind a standing hero hide a seated person in the far booth: check with
   end (BX+0.1, BY-0.05) so a shot over Priya's shoulder (20 mm, target 0.6 Marco's head + 0.4 phone) holds Marco's face, the ring box in his
   hands and the phone in one frame; Jess steps next to Marco (BX+1.2, BY+0.62) after the ban so she doesn't block it. Ring box held out in
   both hands: arm (-1.05, 0, +-0.3), elbow -0.55 (hands 0.5 m in front at chest height).
+  Posted 2027-01-01 (Instagram media 18107247509674965; YouTube PENDING, TikTok MANUAL).
 ---
 ## ARCHIVE (2026-12-25 .. 2026-12-29): "Group Project" — 3D (Blender) animated drama, viewers vote
 Same channel, look, pipeline, format and guardrails as Answer Key / Finders Keepers / Last $100 below. Slugs `gp01-...`, `gp02-a-...`. Arc id

@@ -409,7 +409,8 @@
    ],
    "canon": [
     "tf01 (posted 2026-12-30): Priya, a waitress at Rosa's Diner, carried two milkshakes to table four and saw Marco (her best friend Jess's boyfriend) holding hands with Jade. Marco: 'Jess can't find out. Not till Friday.' Jess called Priya on speaker: 'Marco says he's studying tonight. Seen him?' Marco saw Priya; Jade: 'Marco? Why is she staring at us?' Marco came over: 'Please. Don't tell Jess. Give me one day.' Jess: 'Priya? Just tell me. Is he lying to me?' On the table: a white gift bag with a red ring box, tag FOR J. Vote A TELL HER / B KEEP QUIET.",
-    "tf02 (posted 2026-12-31): Priya told Jess (vote A by tie-break). Jess stormed into Rosa's Diner ('Where is he? Priya, where is he?') and caught Marco at table four ('Studying, Marco? Really?'). Marco stood up: 'Jess, wait! It's not what you think!' Jade held up the open red ring box: 'I'm his cousin! The ring's for you, Jess!' Jess turned on Priya: 'You nearly ruined it. Say sorry. Now.' On the table, Jade's phone showed a text from 'M' + heart at 5:14 PM (two minutes after Priya's call): 'JUST SAY YOU'RE MY COUSIN.' Vote A SAY SORRY / B SHOW THE TEXT."
+    "tf02 (posted 2026-12-31): Priya told Jess (vote A by tie-break). Jess stormed into Rosa's Diner ('Where is he? Priya, where is he?') and caught Marco at table four ('Studying, Marco? Really?'). Marco stood up: 'Jess, wait! It's not what you think!' Jade held up the open red ring box: 'I'm his cousin! The ring's for you, Jess!' Jess turned on Priya: 'You nearly ruined it. Say sorry. Now.' On the table, Jade's phone showed a text from 'M' + heart at 5:14 PM (two minutes after Priya's call): 'JUST SAY YOU'RE MY COUSIN.' Vote A SAY SORRY / B SHOW THE TEXT.",
+    "tf03 (posted 2027-01-01): Priya said sorry (vote A by tie-break): 'Jess, I'm sorry. I got it all wrong.' Marco held out the open red ring box: 'It's for Friday. Your birthday, Jess.' Jess turned on Priya: 'Sorry's not enough. Don't come Friday.' Marco, the ring box in both hands, smirked: 'No hard feelings, Priya.' Then Jade's phone on the table lit up: a text from 'M' + heart at 5:31 PM: 'SHE SAID SORRY? LOL. FRIDAY. JUST US.' (Marco's hands were full when it arrived.) Jade to Priya: 'Don't. You already said sorry once.' Vote A SHOW JESS / B ASK JADE."
    ]
   }
  ],
@@ -3954,7 +3955,7 @@
    "ep": "tf03",
    "slug": "tf03-a-say-sorry",
    "arc": "s5-table-four",
-   "status": "ready",
+   "status": "partial",
    "built": "2027-01-01",
    "duration_s": 20.0,
    "engine": "blender",
@@ -4020,7 +4021,26 @@
    },
    "analysis_changes": "analytics.analysis-2027-01-01",
    "vote_count_on_or_after": "2027-01-02",
-   "note": "tf02 tied 0-0 (no comments readable: Windsor reads paused; YouTube/TikTok not posted), tie-break A (SAY SORRY). Blender, 228 rendered frames (10 samples, ~105 min; the 8.1-9.95 phone shot re-rendered with the phone higher in frame, clear of the captions). Rosa's Diner by day, same moment as tf02. Frame 1: Priya ALONE walks at the camera with the milkshake tray, looks into the lens at 0.25 s; hook 'SORRY, JESS. / THEN IT BUZZED.', badge 'EP 3 · OPTION A: SAY SORRY'. 1.5 s NEW over Jess's shoulder on Priya: 'Jess, I'm sorry. I got it all wrong.' 3.2 s over Jess's shoulder, Marco holds out the open ring box in both hands: 'It's for Friday. Your birthday, Jess.' 4.8 s NEW low front angle on Jess pointing at Priya: 'Sorry's not enough. Don't come Friday.' 6.4 s over Priya's shoulder: Marco (ring box in BOTH hands, Jess beside him) smirks: 'No hard feelings, Priya.'; 7.7 s Jade's phone on the table lights up (buzz). 8.1 s NEW top-down push-in on the phone: M + heart, 5:31 PM, SHE SAID SORRY? LOL. FRIDAY. JUST US. (narrator: 'Then Jade's phone lit up. M again.') 9.95 s NEW over Priya's shoulder on Jade: 'Don't. You already said sorry once.' 11.4 s Priya into the lens (A OR B? COMMENT NOW). 13.6 s vote card SHE SAW THE TEXT. WHAT WOULD YOU DO? A SHOW JESS / B ASK JADE + FOLLOW SO YOU SEE EP 4. 18.4 s clue: the booth at 7.95 s, Marco's hands full with the ring box while the phone is lit ('Rewatch. His hands were full.'). Loop. Cover 12.5 s. Next: Ep 4 is the finale vote."
+   "note": "tf02 tied 0-0 (no comments readable: Windsor reads paused; YouTube/TikTok not posted), tie-break A (SAY SORRY). Blender, 228 rendered frames (10 samples, ~105 min; the 8.1-9.95 phone shot re-rendered with the phone higher in frame, clear of the captions). Rosa's Diner by day, same moment as tf02. Frame 1: Priya ALONE walks at the camera with the milkshake tray, looks into the lens at 0.25 s; hook 'SORRY, JESS. / THEN IT BUZZED.', badge 'EP 3 · OPTION A: SAY SORRY'. 1.5 s NEW over Jess's shoulder on Priya: 'Jess, I'm sorry. I got it all wrong.' 3.2 s over Jess's shoulder, Marco holds out the open ring box in both hands: 'It's for Friday. Your birthday, Jess.' 4.8 s NEW low front angle on Jess pointing at Priya: 'Sorry's not enough. Don't come Friday.' 6.4 s over Priya's shoulder: Marco (ring box in BOTH hands, Jess beside him) smirks: 'No hard feelings, Priya.'; 7.7 s Jade's phone on the table lights up (buzz). 8.1 s NEW top-down push-in on the phone: M + heart, 5:31 PM, SHE SAID SORRY? LOL. FRIDAY. JUST US. (narrator: 'Then Jade's phone lit up. M again.') 9.95 s NEW over Priya's shoulder on Jade: 'Don't. You already said sorry once.' 11.4 s Priya into the lens (A OR B? COMMENT NOW). 13.6 s vote card SHE SAW THE TEXT. WHAT WOULD YOU DO? A SHOW JESS / B ASK JADE + FOLLOW SO YOU SEE EP 4. 18.4 s clue: the booth at 7.95 s, Marco's hands full with the ring box while the phone is lit ('Rewatch. His hands were full.'). Loop. Cover 12.5 s. Next: Ep 4 is the finale vote.",
+   "posts": {
+    "youtube": "PENDING",
+    "youtube_note": "2027-01-01: Buffer upload_asset (url) returns 'This connector requires additional permissions' (Samir must reconnect Buffer). Not posted; Samir got the file and title in case he uploads by hand: check YouTube before posting.",
+    "tiktok": "MANUAL",
+    "tiktok_note": "2027-01-01: same Buffer error. Sent Samir the file and a ready-to-paste caption (cover 12.5 s). Next run: check Windsor tiktok_organic / Buffer list_posts for it first.",
+    "instagram": {
+     "media_id": "18107247509674965",
+     "posted": "2027-01-01",
+     "posted_at": "2027-01-01T20:04:20Z",
+     "via": "windsor",
+     "buffer_post_id": "6b3806d4be35807064b350ae",
+     "pinned_comment_id": "18084715523584778",
+     "cover_offset_ms": 12500,
+     "trial": false,
+     "trial_note": "Trial Reel refused again (too few followers, 2027-01-01); no media id came back, so it was posted as a normal Reel.",
+     "permalink": "unknown (Windsor reads paused; read it next run)",
+     "caption_test": "first line = mystery + clue ('Marco's hands were full. So who's \"M\"? Rewatch at 0:07.'), vote line second"
+    }
+   }
   }
  ],
  "accounts": {

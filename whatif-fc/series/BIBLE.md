@@ -56,7 +56,19 @@ cameras behind a standing hero hide a seated person in the far booth: check with
   stand and Jess standing at the aisle end in one frame (a camera on the booth's axis hides Marco behind Jade); facing the bright door the
   key light washes faces out: drop `r_door` to 12 and the sun to 45 for that shot.
   Posted 2026-12-31 (Instagram media 18112835215970957; YouTube PENDING, TikTok MANUAL).
-
+- **Data 2027-01-01 (tf02, ~22 h):** no numbers for the 8th day: Windsor.ai still pauses every read (Free plan, 3 accounts connected), so
+  no comments and tf02's vote went to the tie-break (A). Buffer still blocks YouTube/TikTok uploads (25th day).
+- **tf03 (A: SAY SORRY, tf02 tied 0-0, tie-break A):** hook 'SHE SAID SORRY. / THEN IT BUZZED.' Priya with the tray; NEW over Jess's
+  shoulder on Priya ('Jess, I'm sorry. I got it all wrong.'); over Jess's shoulder, Marco holds out the open ring box in both hands ('It's for
+  Friday. Your birthday, Jess.'); NEW low front angle on Jess pointing at Priya ('Sorry's not enough. Don't come Friday.'); over Priya's
+  shoulder, Marco (ring box in BOTH hands, Jess beside him) smirks ('No hard feelings, Priya.') and at 7.7 s Jade's phone on the table lights
+  up (buzz); NEW top-down push-in on the phone: 'M' + heart, 5:31 PM: 'SHE SAID SORRY? LOL. FRIDAY. JUST US.'; NEW over Priya's shoulder on
+  Jade ('Don't. You already said sorry once.'); Priya into the lens. **Clue:** Marco's hands were full when M texted (so M may not be Marco).
+  Vote A SHOW JESS / B ASK JADE (tie-break A). Plan: tf04 = FINALE VOTE. A -> Priya shows Jess the text, Jade/Marco must explain who M is;
+  B -> Priya takes Jade aside: M is someone else (Jade's secret, or Marco's second phone). Staging: Jade's phone moved to the table's aisle
+  end (BX+0.1, BY-0.05) so a shot over Priya's shoulder (20 mm, target 0.6 Marco's head + 0.4 phone) holds Marco's face, the ring box in his
+  hands and the phone in one frame; Jess steps next to Marco (BX+1.2, BY+0.62) after the ban so she doesn't block it. Ring box held out in
+  both hands: arm (-1.05, 0, +-0.3), elbow -0.55 (hands 0.5 m in front at chest height).
 ---
 ## ARCHIVE (2026-12-25 .. 2026-12-29): "Group Project" — 3D (Blender) animated drama, viewers vote
 Same channel, look, pipeline, format and guardrails as Answer Key / Finders Keepers / Last $100 below. Slugs `gp01-...`, `gp02-a-...`. Arc id

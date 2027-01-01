@@ -1,0 +1,566 @@
+{
+ "id": "tf03",
+ "slug": "tf03-a-say-sorry",
+ "arc": "s5-table-four",
+ "title_internal": "Table Four, Ep 3 - A: Say Sorry",
+ "duration": 20.0,
+ "voice": "am_michael",
+ "seed": 1103,
+ "engine": "blender",
+ "style": {
+  "hl_col": "#ffcc33",
+  "hook2_col": "#ffcc33",
+  "badge": "EP 3 · OPTION A: SAY SORRY",
+  "badge_until": 2.6
+ },
+ "hook": {
+  "line1": "SORRY, JESS.",
+  "line2": "THEN IT BUZZED.",
+  "until": 1.45,
+  "pulse_at": 0.25
+ },
+ "lines": [
+  {
+   "text": "She said sorry. Then it buzzed.",
+   "caption": "SHE SAID SORRY. THEN IT BUZZED.",
+   "hl": [
+    "SORRY.",
+    "BUZZED."
+   ],
+   "anchor": 0.25,
+   "speed": 1.4
+  },
+  {
+   "text": "Jess, I'm sorry. I got it all wrong.",
+   "caption": "\"JESS, I'M SORRY. I GOT IT ALL WRONG.\"",
+   "hl": [
+    "SORRY.",
+    "WRONG.\""
+   ],
+   "anchor": 1.6,
+   "speed": 1.55,
+   "voice": "af_jessica",
+   "fill": "#9ff0c8"
+  },
+  {
+   "text": "It's for Friday. Your birthday, Jess.",
+   "caption": "\"IT'S FOR FRIDAY. YOUR BIRTHDAY, JESS.\"",
+   "hl": [
+    "FRIDAY.",
+    "BIRTHDAY,"
+   ],
+   "anchor": 3.3,
+   "speed": 1.5,
+   "voice": "am_onyx",
+   "fill": "#c9f2a8"
+  },
+  {
+   "text": "Sorry's not enough. Don't come Friday.",
+   "caption": "\"SORRY'S NOT ENOUGH. DON'T COME FRIDAY.\"",
+   "hl": [
+    "ENOUGH.",
+    "FRIDAY.\""
+   ],
+   "anchor": 4.9,
+   "speed": 1.5,
+   "voice": "af_aoede",
+   "fill": "#ffb8d8"
+  },
+  {
+   "text": "No hard feelings, Priya.",
+   "caption": "\"NO HARD FEELINGS, PRIYA.\"",
+   "hl": [
+    "HARD",
+    "PRIYA.\""
+   ],
+   "anchor": 6.5,
+   "speed": 1.35,
+   "voice": "am_onyx",
+   "fill": "#c9f2a8"
+  },
+  {
+   "text": "Then Jade's phone lit up. M again.",
+   "caption": "THEN JADE'S PHONE LIT UP. M AGAIN.",
+   "hl": [
+    "LIT",
+    "M"
+   ],
+   "anchor": 8.2,
+   "speed": 1.4
+  },
+  {
+   "text": "Don't. You already said sorry once.",
+   "caption": "\"DON'T. YOU ALREADY SAID SORRY ONCE.\"",
+   "hl": [
+    "DON'T.",
+    "ONCE.\""
+   ],
+   "anchor": 10.05,
+   "speed": 1.5,
+   "voice": "af_river",
+   "fill": "#ffc0a8"
+  },
+  {
+   "text": "What would you do?",
+   "caption": "WHAT WOULD YOU DO?",
+   "hl": [
+    "YOU"
+   ],
+   "anchor": 11.75,
+   "speed": 1.25
+  },
+  {
+   "text": "Show Jess, or ask Jade who M is?",
+   "caption": "SHOW JESS, OR ASK JADE WHO M IS?",
+   "hl": [
+    "JESS,",
+    "M"
+   ],
+   "anchor": 13.75,
+   "speed": 1.35
+  },
+  {
+   "text": "Comment A or B. Most votes decides episode four.",
+   "caption": "COMMENT A OR B. MOST VOTES DECIDES EP 4.",
+   "hl": [
+    "A",
+    "B."
+   ],
+   "anchor": 15.4,
+   "speed": 1.4
+  },
+  {
+   "text": "Rewatch. His hands were full.",
+   "caption": "REWATCH. HIS HANDS WERE FULL.",
+   "hl": [
+    "HANDS",
+    "FULL."
+   ],
+   "anchor": 18.45,
+   "speed": 1.4
+  }
+ ],
+ "choice": {
+  "question": "She saw the text. What would you do?",
+  "A": "SHOW JESS",
+  "B": "ASK JADE",
+  "keywords": {
+   "A": [
+    "SHOW JESS",
+    "SHOW HER",
+    "SHOW",
+    "TELL JESS",
+    "TELL HER",
+    "TELL",
+    "SHOW THE TEXT",
+    "SHOW THE PHONE",
+    "THE TEXT",
+    "EXPOSE",
+    "EXPOSE HIM",
+    "EXPOSE THEM",
+    "EXPOSE MARCO",
+    "GRAB THE PHONE",
+    "TAKE THE PHONE",
+    "TRUTH",
+    "TELL THE TRUTH",
+    "SHE DESERVES TO KNOW",
+    "DESERVES TO KNOW",
+    "HE'S CHEATING",
+    "HES CHEATING",
+    "CHEATER"
+   ],
+   "B": [
+    "ASK JADE",
+    "ASK HER",
+    "ASK",
+    "WHO IS M",
+    "WHO'S M",
+    "WHOS M",
+    "TALK TO JADE",
+    "TALK TO HER",
+    "ASK WHO M IS",
+    "FIND OUT",
+    "FIND OUT FIRST",
+    "INVESTIGATE",
+    "HANDS WERE FULL",
+    "HIS HANDS WERE FULL",
+    "NOT MARCO",
+    "IT'S NOT MARCO",
+    "ITS NOT MARCO",
+    "WAIT",
+    "STAY QUIET",
+    "KEEP QUIET",
+    "STAY OUT OF IT",
+    "DON'T RUIN IT",
+    "DONT RUIN IT"
+   ]
+  },
+  "tie_break": "A"
+ },
+ "sound": {
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "crowd": [
+   [
+    0,
+    0.07
+   ],
+   [
+    13.6,
+    0.07
+   ],
+   [
+    13.65,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "buzz": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20,
+    0.0
+   ]
+  ],
+  "drone": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1.5,
+    0.13
+   ],
+   [
+    3.2,
+    0.12
+   ],
+   [
+    4.8,
+    0.17
+   ],
+   [
+    6.4,
+    0.14
+   ],
+   [
+    7.7,
+    0.2
+   ],
+   [
+    8.1,
+    0.24
+   ],
+   [
+    9.95,
+    0.2
+   ],
+   [
+    10.6,
+    0.22
+   ],
+   [
+    11.45,
+    0.05
+   ],
+   [
+    11.5,
+    0.33
+   ],
+   [
+    13.6,
+    0.2
+   ],
+   [
+    18.4,
+    0.15
+   ],
+   [
+    20,
+    0.1
+   ]
+  ],
+  "drone_hz": [
+   [
+    0,
+    55.0
+   ],
+   [
+    1.5,
+    52.0
+   ],
+   [
+    4.8,
+    49.0
+   ],
+   [
+    7.9,
+    46.0
+   ],
+   [
+    11.5,
+    41.2
+   ],
+   [
+    13.6,
+    55.0
+   ],
+   [
+    20,
+    55.0
+   ]
+  ],
+  "events": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.4,
+    "dur": 0.3,
+    "lo": 300,
+    "hi": 2500
+   },
+   {
+    "type": "footsteps",
+    "t": 0.05,
+    "n": 3,
+    "step": 0.26,
+    "gain": 0.35
+   },
+   {
+    "type": "hit",
+    "t": 0.25,
+    "gain": 0.85,
+    "dur": 1.0,
+    "f": 70,
+    "click": 0.8
+   },
+   {
+    "type": "riser",
+    "t": 0.3,
+    "gain": 0.2,
+    "dur": 1.1
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 1.45,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "t": 3.15,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "piano",
+    "t": 3.3,
+    "until": 4.75,
+    "chords": [
+     [
+      60,
+      64,
+      67,
+      72
+     ]
+    ],
+    "per": 1.6,
+    "arp": 0.12,
+    "gain": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 4.75,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 4.95,
+    "gain": 0.7,
+    "dur": 1.0,
+    "f": 60,
+    "click": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 6.35,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "buzzer",
+    "t": 7.7,
+    "gain": 0.55,
+    "dur": 0.22,
+    "f": 170,
+    "pan": -0.3
+   },
+   {
+    "type": "buzzer",
+    "t": 7.98,
+    "gain": 0.55,
+    "dur": 0.22,
+    "f": 170,
+    "pan": -0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 8.05,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 8.25,
+    "gain": 0.85,
+    "dur": 1.2,
+    "f": 52,
+    "click": 0.5
+   },
+   {
+    "type": "heartbeat",
+    "t": 8.4,
+    "until": 9.9,
+    "period": 0.5,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 9.9,
+    "gain": 0.3,
+    "dur": 0.25,
+    "lo": 400,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "t": 10.1,
+    "gain": 0.6,
+    "dur": 0.9,
+    "f": 50,
+    "click": 0.4
+   },
+   {
+    "type": "heartbeat",
+    "t": 10.3,
+    "until": 11.45,
+    "period": 0.45,
+    "gain": 0.35
+   },
+   {
+    "type": "riser",
+    "t": 10.6,
+    "gain": 0.3,
+    "dur": 0.9
+   },
+   {
+    "type": "hit",
+    "t": 11.5,
+    "gain": 1.0,
+    "dur": 1.8,
+    "f": 48,
+    "click": 0.6
+   },
+   {
+    "type": "whoosh",
+    "t": 13.55,
+    "gain": 0.35,
+    "dur": 0.5,
+    "lo": 3000,
+    "hi": 300
+   },
+   {
+    "type": "thump",
+    "t": 13.6,
+    "gain": 0.45,
+    "dur": 0.3,
+    "f": 60
+   },
+   {
+    "type": "click",
+    "t": 18.4,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 19.45,
+    "gain": 0.4,
+    "dur": 0.5,
+    "lo": 300,
+    "hi": 3000
+   }
+  ]
+ },
+ "publish": {
+  "title": "She Said Sorry. Then His Cousin's Phone Lit Up | Table Four Ep 3",
+  "description": "You voted A: Priya said sorry. Marco held out the ring: it's for Jess's birthday on Friday. Jess still told Priya not to come. Then Jade's phone lit up again. A new text from M. But Marco's hands were full.\nTable Four, Episode 3. YOU decide what happens next.\nFictional story. Animated, original characters.\n\nWhat would YOU do? Comment A (show Jess) or B (ask Jade who M is). Most votes decides Episode 4 👇\n\n#storytime #animation #shorts",
+  "hashtags": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#fyp"
+  ],
+  "hashtags_instagram": [
+   "#storytime",
+   "#animation",
+   "#choices",
+   "#whatwouldyoudo",
+   "#reels"
+  ],
+  "tags": [
+   "table four",
+   "animated story",
+   "you decide",
+   "what would you do",
+   "best friend",
+   "cheating boyfriend",
+   "3d animation",
+   "short story",
+   "diner story"
+  ],
+  "genre": "Animated diner story.",
+  "hook": "Priya said sorry to her best friend. Her best friend still uninvited her. Then the 'cousin's' phone lit up with a text from M.",
+  "caption_opener": "Marco's hands were full. So who's \"M\"? Rewatch at 0:07. 👀",
+  "question": "She saw the text. What would YOU do?",
+  "options": {
+   "A": "SHOW JESS",
+   "B": "ASK JADE"
+  },
+  "cover_offset_ms": 12500,
+  "pinned_comment": "Rewatch at 0:07: Jade's phone lights up while Marco holds the ring box in BOTH hands 👀 So who's M? A = SHOW JESS, B = ASK JADE. Most votes decides Episode 4. Follow so you see it."
+ }
+}

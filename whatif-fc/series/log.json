@@ -400,6 +400,11 @@
      "ep": "tf02",
      "slug": "tf02-a-tell-her",
      "beat": "A: TELL HER (tf01 tied 0-0, tie-break A). Hook: Priya with the tray ('SHE TOLD HER. / JESS IS HERE.'). Priya on the phone: 'Jess, I'm so sorry. He's at table four.' Jess storms in: 'Where is he? Priya, where is he?' At table four: 'Studying, Marco? Really?' Marco: 'Jess, wait! It's not what you think!' Jade holds up the ring box: 'I'm his cousin! The ring's for you, Jess!' Jess to Priya: 'You nearly ruined it. Say sorry. Now.' Clue: Jade's phone, M + heart, 5:14 PM: JUST SAY YOU'RE MY COUSIN. Vote A SAY SORRY / B SHOW THE TEXT."
+    },
+    {
+     "ep": "tf03",
+     "slug": "tf03-a-say-sorry",
+     "beat": "A: SAY SORRY (tf02 tied 0-0, tie-break A). Hook: Priya with the tray ('SORRY, JESS. / THEN IT BUZZED.'). Priya: 'Jess, I'm sorry. I got it all wrong.' Marco holds out the ring box: 'It's for Friday. Your birthday, Jess.' Jess to Priya: 'Sorry's not enough. Don't come Friday.' Marco, box in both hands: 'No hard feelings, Priya.' Jade's phone lights up: M + heart, 5:31 PM: SHE SAID SORRY? LOL. FRIDAY. JUST US. Jade: 'Don't. You already said sorry once.' Clue: Marco's hands were full when M texted. Vote A SHOW JESS / B ASK JADE. Next: tf04 = finale vote."
     }
    ],
    "canon": [
@@ -3911,7 +3916,111 @@
      "permalink": "unknown (Windsor reads paused; read it next run)",
      "caption_test": "first line = mystery + clue ('Who's \"M\"? Read Jade's phone on table four at 0:18.'), vote line second"
     }
+   },
+   "vote": {
+    "A": 0,
+    "B": 0,
+    "result": "A",
+    "decided_by": "full tie, tie_break",
+    "per_platform": {
+     "youtube": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "tiktok": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     },
+     "instagram": {
+      "A": 0,
+      "B": 0,
+      "comments_read": 0,
+      "counted": false
+     }
+    },
+    "counted": "2027-01-01 17:36 UTC",
+    "options": {
+     "A": "SAY SORRY",
+     "B": "SHOW THE TEXT"
+    },
+    "note": "2027-01-01: no comments readable on any platform (Windsor reads paused on the Free plan, 8th day; YouTube/TikTok not posted through Buffer), so the tie-break picked A (SAY SORRY)."
    }
+  },
+  {
+   "ep": "tf03",
+   "slug": "tf03-a-say-sorry",
+   "arc": "s5-table-four",
+   "status": "ready",
+   "built": "2027-01-01",
+   "duration_s": 20.0,
+   "engine": "blender",
+   "branch_of": "tf02-a-tell-her",
+   "branch": "A",
+   "video": "whatif-fc/videos/tf03-a-say-sorry.mp4",
+   "choice": {
+    "question": "She saw the text. What would you do?",
+    "A": "SHOW JESS",
+    "B": "ASK JADE",
+    "keywords": {
+     "A": [
+      "SHOW JESS",
+      "SHOW HER",
+      "SHOW",
+      "TELL JESS",
+      "TELL HER",
+      "TELL",
+      "SHOW THE TEXT",
+      "SHOW THE PHONE",
+      "THE TEXT",
+      "EXPOSE",
+      "EXPOSE HIM",
+      "EXPOSE THEM",
+      "EXPOSE MARCO",
+      "GRAB THE PHONE",
+      "TAKE THE PHONE",
+      "TRUTH",
+      "TELL THE TRUTH",
+      "SHE DESERVES TO KNOW",
+      "DESERVES TO KNOW",
+      "HE'S CHEATING",
+      "HES CHEATING",
+      "CHEATER"
+     ],
+     "B": [
+      "ASK JADE",
+      "ASK HER",
+      "ASK",
+      "WHO IS M",
+      "WHO'S M",
+      "WHOS M",
+      "TALK TO JADE",
+      "TALK TO HER",
+      "ASK WHO M IS",
+      "FIND OUT",
+      "FIND OUT FIRST",
+      "INVESTIGATE",
+      "HANDS WERE FULL",
+      "HIS HANDS WERE FULL",
+      "NOT MARCO",
+      "IT'S NOT MARCO",
+      "ITS NOT MARCO",
+      "WAIT",
+      "STAY QUIET",
+      "KEEP QUIET",
+      "STAY OUT OF IT",
+      "DON'T RUIN IT",
+      "DONT RUIN IT"
+     ]
+    },
+    "tie_break": "A"
+   },
+   "analysis_changes": "analytics.analysis-2027-01-01",
+   "vote_count_on_or_after": "2027-01-02",
+   "note": "tf02 tied 0-0 (no comments readable: Windsor reads paused; YouTube/TikTok not posted), tie-break A (SAY SORRY). Blender, 228 rendered frames (10 samples, ~105 min; the 8.1-9.95 phone shot re-rendered with the phone higher in frame, clear of the captions). Rosa's Diner by day, same moment as tf02. Frame 1: Priya ALONE walks at the camera with the milkshake tray, looks into the lens at 0.25 s; hook 'SORRY, JESS. / THEN IT BUZZED.', badge 'EP 3 · OPTION A: SAY SORRY'. 1.5 s NEW over Jess's shoulder on Priya: 'Jess, I'm sorry. I got it all wrong.' 3.2 s over Jess's shoulder, Marco holds out the open ring box in both hands: 'It's for Friday. Your birthday, Jess.' 4.8 s NEW low front angle on Jess pointing at Priya: 'Sorry's not enough. Don't come Friday.' 6.4 s over Priya's shoulder: Marco (ring box in BOTH hands, Jess beside him) smirks: 'No hard feelings, Priya.'; 7.7 s Jade's phone on the table lights up (buzz). 8.1 s NEW top-down push-in on the phone: M + heart, 5:31 PM, SHE SAID SORRY? LOL. FRIDAY. JUST US. (narrator: 'Then Jade's phone lit up. M again.') 9.95 s NEW over Priya's shoulder on Jade: 'Don't. You already said sorry once.' 11.4 s Priya into the lens (A OR B? COMMENT NOW). 13.6 s vote card SHE SAW THE TEXT. WHAT WOULD YOU DO? A SHOW JESS / B ASK JADE + FOLLOW SO YOU SEE EP 4. 18.4 s clue: the booth at 7.95 s, Marco's hands full with the ring box while the phone is lit ('Rewatch. His hands were full.'). Loop. Cover 12.5 s. Next: Ep 4 is the finale vote."
   }
  ],
  "accounts": {
@@ -6034,6 +6143,18 @@
     "Keep the big-prop opener (Priya with the milkshake tray, skip 36-41% vs 45-52% empty-handed) and add a second walk-at-the-lens entrance at 3.2 s (Jess storming through the door) so the first 5 s carry two arrivals instead of one.",
     "Twist at 8.2 s (Jade: 'I'm his cousin! The ring's for you!') with no relief before 8 s (ak04 7.62 s avg watch vs 6.66 s), then the blame flips onto the hero at 10 s.",
     "A readable, time-stamped clue that argues for B (Jade's phone: 'M' + heart, 5:14 PM, JUST SAY YOU'RE MY COUSIN., two minutes after Priya's 5:12 call), visible on the table at 8-10 s and named in the caption opener and pinned comment (0 votes on 8+ episodes: give people something to argue about)."
+   ]
+  },
+  "analysis-2027-01-01": {
+   "findings": [
+    "No new numbers for tf02 (posted 2026-12-31, Instagram only): Windsor.ai still pauses every read ('3 accounts connected, Free plan includes 1'), 8th day without data or readable comments, so tf02's vote went to the tie-break (A: SAY SORRY).",
+    "Buffer upload_asset (url) still refuses with 'This connector requires additional permissions' (25th day): YouTube/TikTok still blocked; Buffer list_posts shows no YouTube/TikTok post since 2026-12-17 (no manual upload of any gp/tf episode).",
+    "Carried over (last real data): part-N episodes sat at 121-137 Instagram views; skip 32-41%, avg watch 6.7-7.9 s; best skip with a big prop in frame 1 (36-41% vs 45-52% empty-handed) and the mystery + clue caption opener (32-36%)."
+   ],
+   "changes_for_next": [
+    "Keep the big-prop opener (Priya with the milkshake tray, skip 36-41% vs 45-52% empty-handed) and show the vote's price by 5 s: Jess uninvites Priya from Friday at 4.9 s even after the apology, so saying sorry costs something before the twist.",
+    "Twist at 7.7-8.2 s with a sound cue (phone buzz at 7.7 s, then the text full-screen at 8.1 s) and no relief before 8 s (ak04 7.62 s avg watch vs 6.66 s).",
+    "A clue that argues for the OTHER option (0 votes on 9+ episodes: give people something to argue about): Jade's phone lights up while Marco holds the ring box in BOTH hands (so M may not be Marco), named in the caption opener ('Marco's hands were full. So who's M?'), the pinned comment and the rewatch line."
    ]
   }
  }
